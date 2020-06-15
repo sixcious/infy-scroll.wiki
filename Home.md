@@ -9,7 +9,7 @@ I'll be notified about it immediately and reply to you with a fix as soon as I c
 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/ea.png" width="180">
 
-# The #1 Most Important Tip: Finding a Selector or XPath Rule for the Next Link
+# How To Find a Selector or XPath Rule for the Next Link
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
 
 Infinite Scrolling is the next level of incrementing! But because infinite scrolling is more complicated than the tab updating that URLI was built for, I'm working on a new extension called "Infy Scroll" that will have this functionality, so please look out for it soon!
