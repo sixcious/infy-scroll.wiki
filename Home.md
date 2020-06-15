@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infinity.svg?sanitize=true" width="128" height="128" title="Infy Scroll" align="right">
 <br>
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="400" align="left" title="Infy">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="350" align="left" title="Infy">
 
 # Help and Support
 Is something not working right, or is there a feature that you'd like to see in Infy?
