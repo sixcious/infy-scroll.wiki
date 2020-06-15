@@ -9,6 +9,34 @@ I'll be notified about it immediately and reply to you with a fix as soon as I c
 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/ea.png" width="180">
 
+# Getting Started
+There's basically two components to understanding how Infy works: Actions and Append Modes.
+
+There are two types of problems new users run into.
+
+1. Finding the next page
+2. How the page should be appended
+
+# Actions
+In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the Next Link or Increment URL actions most of the time.
+
+Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set.
+
+Finding the next link is a bit more complicated, as Infy needs to parse the page and find the link using its built-in algorithm. The algorithm first attempts to look at the Next Rule (using either a Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the Next Keywords and trying to parse the page for a link that has one of those keywords.
+
+# Append Modes
+Infy features multiple append modes:
+1. Page
+2. Iframe
+3. Element (AutoPagerize)
+4. Media
+
+Page and Iframe modes are similar and will append the entire page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. If you notice broken HTML or images, you should refresh the page and try Iframe mode. The Iframe mode wraps the page in its own environment to try and keep the HTML from breaking for each appended page, but will run slower.
+
+The Element (AutoPagerize) mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience. You can find the rule by reading the How to Find Selector or XPath Rules section, but it's a bit more work. Alternatively, you can try downloading the AutoPagerize Database, and Infy will automatically use the rule if it finds one in the database.
+
+Media mode is for when you are viewing media/image files directly, e.g. the URL ends in 001.jpg and is pointing directly to the file. This mode can only be used when you are using the Increment URL or Decrement URL actions. Infy will attempt to fetch the next image (e.g. 002.jpg) and append it directly on the page, below the previous image. This can also be used when you are viewing files on your computer locally in a directory, e.g. navigating to Users/Me/Pictures/001.jpg.
+
 # How To Find a Selector or XPath Rule for the Next Link
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
 
