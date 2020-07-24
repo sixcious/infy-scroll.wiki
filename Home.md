@@ -2,7 +2,7 @@
 <br>
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="350" align="left" title="Infy">
 
-# Help and Support
+# Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
 ***Before*** leaving a low rating or review, please email me at the address (below) or [open an issue](https://github.com/roysix/infy-scroll/issues) on GitHub.
 I'll be notified about it immediately and reply to you with a fix as soon as I can!
