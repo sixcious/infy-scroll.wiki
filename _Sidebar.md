@@ -1,4 +1,4 @@
-- [Help and Support](#help-and-support)
+- [Report a Problem](#report-a-problem)
 - [Infinite Scrolling](#infinite-scrolling-scroll-incrementing)
 - [Auto Incrementing](#auto-incrementing)
 - [Download Incrementing](#download-incrementing)
