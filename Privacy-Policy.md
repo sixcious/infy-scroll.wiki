@@ -1,1 +1,1 @@
-Infy Scroll does _not_ collect or transmit any data from your device or computer. All data is saved locally on your device. Your data is _your_ data.
+Infy Scroll does _not_ collect or transmit any data from your device or computer. Your data is _your_ data.
