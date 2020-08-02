@@ -340,3 +340,6 @@ Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
 
 Base 64 (Modified URL Friendly -_ Version Without = Padding)  
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
+
+# Privacy Policy
+Infy Scroll does _not_ transmit any data from your device or computer. All data is saved locally on your device. Your data is _YOUR_ data!
