@@ -1,1 +1,1 @@
-Infy Scroll does _not_ transmit any data from your device or computer. All data is saved locally on your device. Your data is _YOUR_ data!
+Infy Scroll does _not_ transmit any data from your device or computer. All data is saved locally on your device. Your data is _YOUR_ data.
