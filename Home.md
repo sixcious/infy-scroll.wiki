@@ -1,13 +1,19 @@
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infinity.svg?sanitize=true" width="128" height="128" title="Infy Scroll" align="right">
-<br>
+
+
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="350" align="left" title="Infy">
 
 # Report a Problem
-Is something not working right, or is there a feature that you'd like to see in Infy?
-***Before*** leaving a low rating or review, please email me at the address (below) or [open an issue](https://github.com/roysix/infy-scroll/issues) on GitHub.
-I'll be notified about it immediately and reply to you with a fix as soon as I can!
+Hold Up! Is something not working right, or is there a feature that you'd like to see in Infy?
+***Please, before leaving a low rating or review***, email me at the address below or [open an issue](https://github.com/roysix/infy-scroll/issues) on GitHub. I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/ea.png" width="180">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/ea.png" width="180">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # Getting Started
 There's basically two components to understanding how Infy works: Actions and Append Modes.
