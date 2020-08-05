@@ -1,4 +1,5 @@
 - [Report a Problem](#report-a-problem)
+- [Getting Started](#getting-started)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
