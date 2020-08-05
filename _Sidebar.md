@@ -7,4 +7,4 @@
 - [Error Skipping](#error-skipping)
 - [Saving URLs](#saving-urls)
 - [Shuffle URLs](#shuffle-urls)
-- [Bases and Custom Bases](Home#bases-and-custom-bases)
+- [Bases and Custom Bases](#bases-and-custom-bases)
