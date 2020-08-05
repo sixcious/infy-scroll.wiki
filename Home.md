@@ -13,6 +13,9 @@ Hold Up! Is something not working right, or is there a feature that you'd like t
 <br>
 <br>
 
+# Work In Progress!
+As you can tell, this guide is still very unfinished and is still a work-in-progress, so my deepest apologies. If you are here and are catching this message, you probably are one of the very first few people to be using Infy Scroll! Thank you for your support and patience as this guide continues to get worked on, and don't hesitate to email me if there's any issue.
+
 # Getting Started
 There's basically two components to understanding how Infy works: Actions and Append Modes.
 
