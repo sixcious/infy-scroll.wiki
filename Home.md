@@ -35,7 +35,7 @@ In order to find the next page, Infy features multiple actions at your disposal.
 Finding the next link is a bit complicated, as Infy needs to parse the page and find the link using its built-in algorithm. The algorithm first attempts to look at the Next Rule (using either a Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the Next Keywords and trying to parse the page for a link that has one of those keywords. You can adjust the rule in the UI and Infy will re-try to find the next link.
 
 ##### Finding the Next Link Rule
-On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
+On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific.
 
 ### Increment URL and Decrement URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
@@ -65,14 +65,8 @@ The Element (AutoPagerize) mode only appends a specific element on the page (lik
 
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in 001.jpg and is pointing directly to the file. This mode can only be used when you are using the Increment URL or Decrement URL actions. Infy will attempt to fetch the next image (e.g. 002.jpg) and append it directly on the page, below the previous image. This can also be used when you are viewing files on your computer locally in a directory, e.g. navigating to Users/Me/Pictures/001.jpg.
 
-# How To Find a Selector or XPath Rule for the Next Link
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
-
-Infinite Scrolling is the next level of incrementing! But because infinite scrolling is more complicated than the tab updating that URLI was built for, I'm working on a new extension called "Infy Scroll" that will have this functionality, so please look out for it soon!
-<br>
-
 # Auto Incrementing
-Just toggle on `AUTO` in the bottom-left area of the Popup to start an auto-incrementing session!
+Just toggle on `AUTO` in the bottom-left area of the Popup to start an auto-appending session!
 You can have it repeat by clicking the `orange repeat` icon in the upper-right area of the Popup, and the URLs can be shuffled by clicking the `red crossed arrows` icon.
 Pause or resume Auto anytime by clicking the `orange pause/play` button or by using a shortcut.
 
@@ -82,39 +76,7 @@ Pause or resume Auto anytime by clicking the `orange pause/play` button or by us
 If `Show the times left in the icon` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
 Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you checked that feature in the Icon Options section).
 
-Auto can be used with a variety of other features including Next/Prev, Multi, Shuffle, and Download (Auto Incrementer Downloader).
-
-# Download Incrementing
-You must first enable Download in the Options to see the Download (`DL`) toggle in the UI.
-Also, make sure the *Ask where to save each file* option is unchecked in your Browser Settings (usually found in the Downloads section) and that you're aware of your browser's default Downloads folder location.
-
-First start by choosing a `Strategy` like `Download these file extensions`.
-URLI will dynamically generate the list of available extensions, tags, or attributes found on the page.
-But if one of the file extensions or tags you want isn't on the current page, you'll need to use a Custom JavaScript selector.
-Use optional filters like `URL Includes` and `URL Excludes` to add further restrictions on what URLI will download.
-You can also manually select/unselect files by clicking on the `green check` icons in the Download Preview table, but note that this only applies to the **current page** you are on.
-
-Enable both `AUTO` and `DL` toggles to use URLI's unique Auto Incrementer Downloader!
-The minimum Auto `Seconds` is 5 and it is highly recommended to have the Auto `Wait for the page to fully load` checked to ensure the DOM has fully loaded so URLI can find the URLs.
-
-By default, the downloads will be stored in your root Downloads folder as set in your browser settings.
-But you can optionally have each page's downloads stored in its own subfolder while incrementing.
-Just note that the file name and extension will be based verbatim on the URL (not dynamically handled by the server as usual), so make sure that the `Name` and `Ext` columns look right before choosing this option.
-
-
-# URLI's Toolkit
-This is my own special toolkit used for testing URLI that has been "unlocked" and made available to you as a non-standard feature!
-It lets you crawl URLs for response codes, open up to 100 incremented tabs at once, or generate a list of up to 10,000 incremented links.
-Click the `wrench` icon in the bottom-right area of the Popup to open or close it.
-The toolkit works with the URL and selection you have currently selected.
-
-Crawl URLs will open a new window (except on Firefox for Android).
-You can leave the window minimized and continue multi-tasking while crawling.
-Check/Uncheck the response types you want to, then download the table of links to see the results in full screen mode.
-Close the window anytime to stop crawling.
-Note that putting your device to sleep may "kill" URLI's background process and cause it to stop crawling.
-
-The Toolkit works with both Shuffle and Multi modes.
+Auto can be used with a variety of other features including Next/Prev, Multi, and Shuffle.
 
 # Multi Incrementing
 Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)!
@@ -263,50 +225,7 @@ You are on page=1 and increment with error skip set to 10. If the next 3 pages (
 2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
 
 # Saving URLs
-You can save your favorite `URLs` and Increment Decrement settings for each of them (such as selection, interval, and base).
-To save a URL, in the Popup, click the `heart <3` icon and click Accept after you're done. After you save a URL, you can jump straight to using shortcuts to increment on every subsequent visit, even after closing your browser.
-
-***Example***: If you save URL `https://www.example.com/page-1`, and chose to increment the `1` then any URL that is exactly like that URL (except for the `1` part) will be recognized.
-
-You can also save `Wildcards` to match multiple URLs. Wildcards are helpful, if for example, you wanted to match just the domain or a small substring of a URL. Wildcards can just be normal text or also be regular expressions.
-To save a Wildcard, in the Options under Saved URLs, click the `Add Wildcard...` button, enter the wildcard, adjust the Increment Decrement settings for it, then click Save.
-
-***Example***: Wildcard `example.com/posts/` with an Interval of `42` will match all URLs that contain `example.com/posts/` and increment them by 42 whenever you visit them.
-
-Saving is completely optional ("opt-in").
-
-
-## Saving URLs vs Saving Wildcards
-URLs are saved just like passwords, must match exactly for it to be recognized (except for the part/number you selected to increment).
-However, sometimes -- most especially on image boards or when you do searches -- sites will add tags and other parameters to the URL. In these cases, a **Wildcard** will work the best and allow you to match all the variances.
-For example, say you save a wildcard `example.com/posts` with an Increment of `42`, then both `https://example.com/posts/tags=abc&page=0` and `https://www.example.com/posts/tags=xyz&page=0` will both be "recognized" and allow you to increment the page=0 to 42.
-So long as any URL matches with your Wildcard `example.com/posts`, then whatever precedes or follows won't matter and it's considered a "match!"
-
-## How Are URLs Saved?
-To protect your privacy, URLs are saved just like the industry standard is for saving passwords: as cryptographic hashes.
-We use the PBKDF2 algorithm with an HMAC-SHA512, a randomly generated salt, and a high number of iterations.
-This is a *one-way* process, meaning it is impossible for anyone to "decrypt" the hashes.
-The only way anyone can figure out the URLs is if they used brute-force and checked every single possible URL in existence using the same cryptographic hash function and random salt and then checking if the hashes are equal.
-We also actually split the URL into two parts (replacing the selection with a different string) before hashing it, making even automated dictionary attempts to decipher them **extremely difficult!**
-
-Here's a real example of how a saved URL looks:
-`{hash: "", salt: **, selectionStart: 72, selectionEnd: -15, interval: 42, base: 10`
-
-When you view your saved URLs in Options, you'll see a small part of the hash (it's really super long) followed by the interval, base, and other formats.
-
-## How Are Wildcards Saved?
-Wildcards are stored as encrypted hashes with a random IV (initialization vector); they're never saved in the "plaintext" form you originally entered them in.
-But unlike the cryptographic hashed URLs, wildcard encrypted hashes can be decrypted if someone were to look at URLI's source code and then run the exact decrypt function and key it uses.
-In most cases though, providing this one small layer of protection will be sufficient for most people's needs.
-The wildcards will never be in clear view on your computer. For example, if someone were to search thru your extension storage space, they would only find encrypted hashes, and would need to put additional time and effort in to decrypting them.
-
-## Where Are The Cryptographic Hashes Saved?
-The cryptographic hashes are *only* saved to the local extension storage space on your device (**not** in a sync'd cloud storage space).
-You can always delete them in the Options > Saved URLs section or by clicking the Reset Options button.
-Also, if you uninstall the extension, all your saved data, including the hashes, are automatically deleted.
-
-## Your Data IS YOUR Data
-Many extensions do not bother at least hashing your saved URLs or even discussing this, but URLI really cares about your privacy and data!
+TODO
 
 # Shuffle URLs
 Click the `red crossed-arrows` icon in the upper-right area of the Popup to turn this mode on.
@@ -368,6 +287,3 @@ Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
 
 Base 64 (Modified URL Friendly -_ Version Without = Padding)  
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
-
-# Privacy Policy
-Infy Scroll does _not_ transmit any data from your device or computer. All data is saved locally on your device. Your data is _YOUR_ data!
