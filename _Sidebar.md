@@ -1,4 +1,6 @@
 - [Report a Problem](#report-a-problem)
+- [Actions](#actions)
+- [Append Modes](#append-modes)
 - [Auto](#auto)
 - [Multi Incrementing](#multi-incrementing)
 - [Date Time Incrementing](#date-time-incrementing)
