@@ -34,22 +34,22 @@ In order to find the next page, Infy features multiple actions at your disposal.
 5. Click Button (Special)
 6. URL List (Special)
 
-### Next Link and Prev Link
+# Next Link and Prev Link
 Finding the next link is a bit complicated, as Infy needs to parse the page and find the link using its built-in algorithm. The algorithm first attempts to look at the Next Rule (using either a Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the Next Keywords and trying to parse the page for a link that has one of those keywords. You can adjust the rule in the UI and Infy will re-try to find the next link.
 
 ##### Finding the Next Link Rule
 On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific.
 
-### Increment URL and Decrement URL
+# Increment URL and Decrement URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
 
-### Click Button
+# Click Button
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. Some websites have an annoying `Load More Button`, and Infy can click that button for you as you scroll. You'll need to provide the rule for the button the same way you did for finding the next link.
 
 ##### Finding the Button Rule
 Right-click the button > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML Button element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
 
-### URL List
+# URL List
 Already have a list of URLs you want Infy to append? Simply append them in the input and Infy will append each one. Just make sure the following requirements are met
 1. The page you are currently on matches the same domain of the pages in your list. Infy can only append URLs that belong to the same domain. In other words, your list can't feature URLs `google.com` and `microsoft.com`, it's only one or the other.
 2. The URLs must start with a protocol, like `https://`. This is so Infy doesn't get confused and treat your URLs like they're relative URLs.
