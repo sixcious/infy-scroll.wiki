@@ -65,18 +65,15 @@ The Element (AutoPagerize) mode only appends a specific element on the page (lik
 
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in 001.jpg and is pointing directly to the file. This mode can only be used when you are using the Increment URL or Decrement URL actions. Infy will attempt to fetch the next image (e.g. 002.jpg) and append it directly on the page, below the previous image. This can also be used when you are viewing files on your computer locally in a directory, e.g. navigating to Users/Me/Pictures/001.jpg.
 
-# Auto Incrementing
-Just toggle on `AUTO` in the bottom-left area of the Popup to start an auto-appending session!
-You can have it repeat by clicking the `orange repeat` icon in the upper-right area of the Popup, and the URLs can be shuffled by clicking the `red crossed arrows` icon.
-Pause or resume Auto anytime by clicking the `orange pause/play` button or by using a shortcut.
+# Auto
+Just toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
 
-`Times` can be between 1 and 10,000 and `Seconds` refers to how long it will wait on the page before incrementing again.
-5 seconds is good for a page with one image and 15 seconds is a good value for pages with many thumbnails.
-`Wait for the page to fully load` is recommended because it forces the auto timer to not start until the page has fully loaded (including images).
-If `Show the times left in the icon` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
-Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you checked that feature in the Icon Options section).
+`Times` is the number of Pages and can be between 1 and 10,000. `Seconds` refers to how long it will wait on the page before appending the next page. You may want to increase the seconds in order to not overburden a website's server.
 
-Auto can be used with a variety of other features including Next/Prev, Multi, and Shuffle.
+Infy can also do a `Slideshow Mode` and scroll down to each page automatically. If you want the scrolling effect to be smooth instead of instant, just make sure to switch that in the Options Page before hand.
+
+If `Show Times Left` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
+Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you have `Debug Mode` enabled in the Options).
 
 # Multi Incrementing
 Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)!
