@@ -54,7 +54,7 @@ Right-click the button > Inspect to go to Developer Tools. In Developer Tools > 
 
 # URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
-1. The page you are currently on matches the same domain of the pages in your list. Infy can only append URLs that belong to the same domain. In other words, your list can't feature URLs from two different domains like `google.com` and `microsoft.com`, it's only one or the other.
+1. The page you are currently on matches the same domain of all the pages in your list. Infy can only append URLs that belong to one domain, and you need to be already on that domain. In other words, your list can't feature URLs from two different domains like `google.com` and `microsoft.com`, it's only one or the other.
 2. The URLs must start with a protocol, like `https://`. This is so Infy doesn't get confused and treat your URLs like they're relative URLs.
 3. The URLs must be separated by line breaks.
 
