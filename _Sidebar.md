@@ -1,5 +1,7 @@
 - [Report a Problem](#report-a-problem)
 - [Getting Started](#getting-started)
+- [Importing the AutoPagerize Database](#importing-the-autopagerize-database)
+- [Saving Your First URLs](#saving-your-first-urls)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
