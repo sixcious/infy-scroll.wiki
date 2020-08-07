@@ -24,7 +24,7 @@ Infy understands XPath, so it can work out of the box on thousands of websites, 
 2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
 3. Click the `Import Database` button.
 
-If you want Infy to auto-activate on all Database URLs, check the `Auto-activate on all Database URLs` checkbox. You can also enter a blacklist of Database URLs that Infy won't activate on if desired.
+If you want Infy to auto-activate on all Database URLs, check the `Auto-activate on all Database URLs` checkbox. You can also enter a "blacklist" of `Database Excluded URLs` that Infy won't activate on, if desired.
 
 Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
 
