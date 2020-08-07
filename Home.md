@@ -20,7 +20,7 @@ The first couple of things you will want to do after installing Infy is to impor
 Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's recommended that you download the database and paste it in.
 
 ##### Steps
-1. [Download the AP Database](http://wedata.net/databases/AutoPagerize/items_all.json).
+1. [Download the AutoPagerize Database](http://wedata.net/databases/AutoPagerize/items_all.json).
 2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
 3. Click the `Import Database` button.
 
