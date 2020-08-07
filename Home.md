@@ -30,21 +30,21 @@ Apologies in advance for the inconvenience, but this was the best possible solut
 
 ### Saving Your First URLs
 In addition to supporting databases, Infy lets you save your own URLs in two ways:
-1. `Whitelist` - This uses Infy's Default Settings. You can enter the Whitelist inside the `SAVES` Option.
-2. `Individually` - This lets you save Site-Specific Settings. You can save individually URLs inside Infy's UI by clicking the Heart in the top-right corner.
+1. `Whitelist` - This list of URLs use Infy's Default Settings.
+2. `Individually` - This lets you save Custom Site-Specific Settings.
 
-If you want to get started quickly, it's recommended that you enter a few URLs inside the Whitelist and test how Infy's default settings work out. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
+If you want to get started quickly, it's recommended that you go into Infy's Options under `SAVES` and enter a few URLs inside the Whitelist and test how Infy's default settings work out for you. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
-After you feel more comfortable using Infy, you can save Individual URLs inside Infy's UI Window.
+After you feel more comfortable using Infy, you can start saving Individual URLs inside Infy's Window.
 
-### It's All About the Actions and Append Modes
-If you decide to use Infy manually (by clicking the toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes.
+### Using Infy Manually
+If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
 
-1. Finding the next page (Actions)
-2. How the page should be appended
+1. Actions - Lets Infy find the next page
+2. Append Modes - How the page should be appended
 
 # Actions
-In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the Next Link or Increment URL actions most of the time.
+In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
 
 1. Next Link
 2. Prev Link
@@ -54,7 +54,7 @@ In order to find the next page, Infy features multiple actions at your disposal.
 6. URL List (Special)
 
 # Next Link and Prev Link
-Finding the next link is a bit complicated, as Infy needs to parse the page and find the link using its built-in algorithm. The algorithm first attempts to look at the Next Rule (using either a Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the Next Keywords and trying to parse the page for a link that has one of those keywords. You can adjust the rule in the UI and Infy will re-try to find the next link.
+Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
 
 ##### Finding the Next Link Rule
 On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific.
