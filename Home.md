@@ -13,13 +13,30 @@ Hold Up! Is something not working right, or is there a feature that you'd like t
 <br>
 <br>
 
-# How to Import the Database
-Infy Scroll understands XPath, so it can work out of the box just like AutoPagerize-like extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's requested that you paste your own database (if you have your own) - or, if you can, get a copy of the AutoPagerize Database from the web (with some Google-fu, it shouldn't be *too* hard to find!). Open the database (the `.json` file), select all of it, copy and then paste everything into the input box in Infy (it can take a few seconds because it is rather large!) and click the `Import Database` button. Apologies in advance for the effort, but this was the best possible solution I could offer for the time being.
-
 # Getting Started
-There's basically two components to understanding how Infy works: Actions and Append Modes.
+The first couple of things you will want to do after installing Infy is to import the AutoPagerize Database, or save a list of URLs for Infy to auto-activate on.
 
-There are two types of problems you might run into.
+### Importing the AutoPagerize Database
+Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's requested that you download the database and paste it in (or if you already have your own database, paste that in).
+
+#### Steps
+1. [Download the AP Database](http://wedata.net/databases/AutoPagerize/items_all.json).
+2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
+3. Click the `Import Database` button. If you want Infy to auto-activate on all the URLs, check the `Auto-activate on all Database URLs` checkbox.
+
+Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
+
+### Saving Your First URLs
+In addition to supporting databases, Infy lets you save your own URLs in two ways:
+1. `Whitelist` - This uses Infy's Default Settings. You can enter the Whitelist inside the `SAVES` Option.
+2. `Individually` - This lets you save Site-Specific Settings. You can save individually URLs inside Infy's UI by clicking the Heart in the top-right corner.
+
+If you want to get started quickly, it's recommended that you enter a few URLs inside the Whitelist and test how Infy's default settings work out. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
+
+After you feel more comfortable using Infy, you can save Individual URLs inside Infy's UI Window.
+
+### It's All About the Actions and Append Modes
+If you decide to use Infy manually (by clicking the toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes.
 
 1. Finding the next page (Actions)
 2. How the page should be appended
@@ -220,7 +237,7 @@ This checks if the next URL will return an HTTP error code (like 404) and increm
 You may notice a minor delay (~1 second) when incrementing with error skipping due to the time it takes to wait for a response from a server.
 
 ## An Error-Skipping Example
-You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, URLI will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
+You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, the extensionwill "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
 ## Error Skipping: An Important Note!
 1. You **must** have Enhanced Mode enabled in the Options to use Error Skipping
@@ -244,13 +261,13 @@ Please note that the starting URL (page=1) is not included in the shuffled array
 You can also turn on `Auto Repeat` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
 
 Also, you can adjust the `Shuffle Limit` in the Options to set a max upper bound in Normal Incrementing mode, which will apply in both directions.
-For example, a `Shuffle Limit` of `1000` means URLI will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
+For example, a `Shuffle Limit` of `1000` means Infy will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
 In Auto or Toolkit modes, the shuffle limit value is not used since it is simply the Auto `Times` or Toolkit `Quantity` (see the above Auto example).
 
-URLI uses the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm) to perform the shuffling in an extremely efficient *O(n)* time.
+Infy uses the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm) to perform the shuffling in an extremely efficient *O(n)* time.
 
 # Bases and Custom Bases
-Bases are the "types" of numbers we can increment. Think of them like different alphabets. URLI can increment all sorts of bases, even your own made-up custom ones. :)
+Bases are the "types" of numbers we can increment. Think of them like different alphabets. Infy can increment all sorts of bases, even your own made-up custom ones. :)
 
 Some common bases are:
 - 2 Binary - 0s and 1s
