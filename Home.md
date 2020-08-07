@@ -17,12 +17,14 @@ Hold Up! Is something not working right, or is there a feature that you'd like t
 The first couple of things you will want to do after installing Infy is to import the AutoPagerize Database, or save a list of URLs for Infy to auto-activate on.
 
 ### Importing the AutoPagerize Database
-Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's requested that you download the database and paste it in (or if you already have your own database, paste that in).
+Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's recommended that you download the database and paste it in.
 
 #### Steps
 1. [Download the AP Database](http://wedata.net/databases/AutoPagerize/items_all.json).
 2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
-3. Click the `Import Database` button. If you want Infy to auto-activate on all the URLs, check the `Auto-activate on all Database URLs` checkbox.
+3. Click the `Import Database` button.
+
+If you want Infy to auto-activate on all Database URLs, check the `Auto-activate on all Database URLs` checkbox. You can also enter a blacklist of Database URLs that Infy won't activate on if desired.
 
 Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
 
