@@ -83,11 +83,35 @@ Infy features multiple append modes:
 3. Element (AutoPagerize)
 4. Media
 
-Page and Iframe modes are similar and will append the entire page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. If you notice broken HTML or images, you should refresh the page and try Iframe mode. The Iframe mode wraps the page in its own environment to try and keep the HTML from breaking for each appended page, but will run slower.
+# Page
+Both Page and Iframe modes are similar and will append the entire page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. However, you may notice some broken HTML or images, in which case you will want to try the Iframe mode instead.
 
-The Element (AutoPagerize) mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience. You can find the rule by reading the How to Find Selector or XPath Rules section, but it's a bit more work. Alternatively, you can try downloading the AutoPagerize Database, and Infy will automatically use the rule if it finds one in the database.
+# Iframe
+As mentioned, Iframe mode is similar to Page mode and appends the entire page. The difference is that the Iframe mode wraps *each* page in its own environment to try and keep the HTML from breaking, but it will run slower. If you notice broken HTML or images, you should definitely refresh the page and try Iframe mode.
 
-Media mode is for when you are viewing media/image files directly, e.g. the URL ends in 001.jpg and is pointing directly to the file. This mode can only be used when you are using the Increment URL or Decrement URL actions. Infy will attempt to fetch the next image (e.g. 002.jpg) and append it directly on the page, below the previous image. This can also be used when you are viewing files on your computer locally in a directory, e.g. navigating to Users/Me/Pictures/001.jpg.
+### A Quirk About Iframe Mode (Clicking Links):
+When you click a link one of the appended pages in Iframe mode, that one single page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing** won't refresh, so you'll still be able to scroll back up and down and view more appended pages.
+
+However, if the link you clicked on points to a different domain, you won't see the new page at all. For example, say you are on `Google Search` and have Iframe mode on. If you click on one of the search result links, and it points to, say, to `Amazon.com`, the new Amazon Page won't show up.
+
+To combat this click-link behavior, you can right-click the link and have it open in a new tab. This is a little annoying, but it's one of the few compromises in Iframe mode.
+
+# Element (AutoPagerize)
+The Element mode basically mimics the AutoPagerize extension. This mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience.
+
+You can find the rule by reading the How to Find Selector or XPath Rules section, but it's a bit more work. Alternatively, you can try downloading the AutoPagerize Database, and Infy will automatically use the rule if it finds one in the database.
+
+# Media
+Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following three actions:
+1. Increment URL
+2. Decrement URL
+3. URL List
+
+In other words, the URL must be sequential (either incrementable, or you provide the list yourself). The reason why you can't use Next Link, Prev Link, or Click Button is because those actions need to find an HTML element on the page (a link, or a button), and if you are directly viewing an image, there obviously won't be an HTML element besides the image.
+
+In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and append it directly on the page, below the previous image, and keep doing so as you scroll down
+
+**Tip:** This mode can also be used when you are viewing images on your computer locally in a directory. For example, you can navigate to `Users/Me/Pictures/001.jpg` in your browser and use Infy there. Just ensure you have `Allow access to file URLs` toggled on in your Browser's Extensions Options for Infy Scroll
 
 # Auto
 Just toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
