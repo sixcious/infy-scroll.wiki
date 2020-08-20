@@ -105,7 +105,7 @@ Infy features multiple append modes:
 Both Page and Iframe modes are similar and will append the entire page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. This will simply append the next page's HTML to the existing document as is. However, you may notice some broken HTML or images, in which case you will want to try the Iframe mode instead.
 
 # Iframe
-As mentioned, Iframe mode is similar to Page mode and appends the entire page. The difference is that the Iframe mode wraps *each* page in its own environment to try and keep the HTML from breaking, but it will run slower. If you notice broken HTML or images, you should definitely refresh the page and try Iframe mode.
+As mentioned, Iframe mode is similar to Page mode and appends the entire page. The difference is that the Iframe mode wraps *each* page in its own environment to try and keep the HTML from breaking, but it will run slower. If you notice broken HTML or images when using Page mode, you should refresh the page and try Iframe mode instead.
 
 ### A Quirk About Iframe Mode (Clicking Links):
 When you click a link one of the appended pages in Iframe mode, that one single page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing** won't refresh, so you'll still be able to scroll back up and down and view more appended pages.
