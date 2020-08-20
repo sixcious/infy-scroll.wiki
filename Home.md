@@ -53,12 +53,12 @@ If you want Infy to work in Incognito/Private Windows or on your own local files
 
 ##### Edge
 1. Navigate your browser to `edge://extensions`
-2. Click **Infy Scroll Detail**'
+2. Click **Infy Scroll Detail**
 3. Check `Allow in InPrivate` or `Allow access to file URLs`
 
 ##### Firefox
 1. Navigate your browser to `about:addons`
-2. Click **Infy Scroll Detail**'
+2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
 # Actions
