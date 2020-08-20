@@ -43,6 +43,24 @@ If you decide to use Infy manually (by clicking its toolbar icon), there's basic
 1. Actions - Lets Infy find the next page
 2. Append Modes - How the page should be appended
 
+### Supporting Local Files and Incognito (Private) Windows
+If you want Infy to work in Incognito/Private Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Extension Options. The steps differ depending on the browser you are using:
+
+##### Chrome
+1. Navigate your browser to `chrome://extensions`
+2. **Click Infy Scroll Detail**
+3. Toggle on `Allow in Incognito` or `Allow access to file URLs`
+
+##### Edge
+1. Navigate your browser to `edge://extensions`
+2. Click **Infy Scroll Detail**'
+3. Check `Allow in InPrivate` or `Allow access to file URLs`
+
+##### Firefox
+1. Navigate your browser to `about:addons`
+2. Click **Infy Scroll Detail**'
+3. Check `Run in Private Windows`
+
 # Actions
 In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
 
