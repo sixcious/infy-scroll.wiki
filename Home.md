@@ -48,12 +48,12 @@ If you want Infy to work in Incognito/Private Windows or on your own local files
 
 ##### Chrome
 1. Navigate your browser to `chrome://extensions`
-2. Find Infy Scroll in the Extension List and click the **Details** Button
+2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Toggle on `Allow in Incognito` or `Allow access to file URLs`
 
 ##### Edge
 1. Navigate your browser to `edge://extensions`
-2. Find Infy Scroll in the Extension List and click the **Details** Button
+2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Check `Allow in InPrivate` or `Allow access to file URLs`
 
 ##### Firefox
