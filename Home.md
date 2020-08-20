@@ -44,7 +44,7 @@ If you decide to use Infy manually (by clicking its toolbar icon), there's basic
 2. Append Modes - How the page should be appended
 
 ### Supporting Local Files and Incognito (Private) Windows
-If you want Infy to work in Incognito/Private Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Extension Options. The steps differ depending on the browser you are using:
+If you want Infy to work in Incognito/Private Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ##### Chrome
 1. Navigate your browser to `chrome://extensions`
