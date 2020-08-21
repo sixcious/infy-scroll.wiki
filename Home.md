@@ -61,6 +61,13 @@ If you want Infy to work in Incognito/Private Windows or on your own local files
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
+# "Heads up! Infy is already activated..."
+If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that you shouldn't make major changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
+
+That said, the extension will always allow you to try to make the change, and it might just work out fine.
+
+If the change you are trying to make isn't working, it's preferred that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL wont' auto-activate.
+
 # Actions
 In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
 
