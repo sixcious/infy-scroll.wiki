@@ -19,14 +19,14 @@ The first couple of things you will want to do after installing Infy is to impor
 ### Importing the AutoPagerize Database
 Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's recommended that you download the database and paste it in.
 
+Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being:
+
 ##### Steps
 1. [Download the AutoPagerize Database](http://wedata.net/databases/AutoPagerize/items_all.json).
 2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
 3. Click the `Import Database` button.
 
 If you want Infy to auto-activate on all Database URLs, check the `Auto-activate on all Database URLs` checkbox. You can also enter a "blacklist" of `Database Excluded URLs` that Infy won't activate on, if desired.
-
-Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
 
 ### Saving Your First URLs
 In addition to supporting databases, Infy lets you save your own URLs in two ways:
@@ -115,9 +115,9 @@ Both Page and Iframe modes are similar and will append the entire page (includin
 As mentioned, Iframe mode is similar to Page mode and appends the entire page. The difference is that the Iframe mode wraps *each* page in its own environment to try and keep the HTML from breaking, but it will run slower. If you notice broken HTML or images when using Page mode, you should refresh the page and try Iframe mode instead.
 
 ### A Quirk About Iframe Mode (Clicking Links):
-When you click a link one of the appended pages in Iframe mode, that one single page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing** won't refresh, so you'll still be able to scroll back up and down and view more appended pages.
+If you click a link from one of the appended pages in Iframe mode, that one single appended page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing won't refresh**, so you'll still be able to scroll back up and down and view more appended pages.
 
-However, if the link you clicked on points to a different domain, you won't see the new page at all. For example, say you are on `Google Search` and have Iframe mode on. If you click on one of the search result links, and it points to, say, to `Amazon.com`, the new Amazon Page won't show up.
+However, if the link you clicked on points to a different domain, **you won't see the new page at all.** For example, say you are on `Google Search` and have Iframe mode on. If you click on one of the search result links, and it points to, say, `Amazon.com`, the new Amazon Page won't show up. This is because we can't serve content from two different domains on the same "tab page." If the Google Search link had instead pointed to a page on `Google.com`, the page would load fine.
 
 To combat this click-link behavior, you can right-click the link and have it open in a new tab. This is a little annoying, but it's one of the few compromises in Iframe mode.
 
