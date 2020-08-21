@@ -1,6 +1,6 @@
 - [Report a Problem](#report-a-problem)
 - [Getting Started](#getting-started)
-- [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
+- [Heads up! Infy is already activated...](#heads-up-infy-is-already-activated)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
