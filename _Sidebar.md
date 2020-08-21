@@ -2,6 +2,7 @@
 - [Getting Started](#getting-started)
 - [Importing the AutoPagerize Database](#importing-the-autopagerize-database)
 - [Saving Your First URLs](#saving-your-first-urls)
+- [Heads up! Infy is already activated..](#heads-up-infy-is-already-activated)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
