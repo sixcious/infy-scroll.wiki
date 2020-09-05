@@ -2,7 +2,7 @@
 - [Getting Started](#getting-started)
 - [AutoPagerize Database](#importing-the-autopagerize-database)
 - [Private Windows Local Files](#supporting-private-incognito-windows-and-local-files)
-- [Heads up! Infy is already activated...](#heads-up-infy-is-already-activated)
+- [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
