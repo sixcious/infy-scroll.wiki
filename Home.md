@@ -16,7 +16,7 @@ Is something not working right, or is there a feature that you'd like to see in 
 # Getting Started
 The first couple of things you will want to do after installing Infy is to import the AutoPagerize Database, or save a list of URLs for Infy to auto-activate on.
 
-### Importing the AutoPagerize Database
+# Importing the AutoPagerize Database
 Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's recommended that you download the database and paste it in.
 
 ##### Steps
@@ -28,7 +28,7 @@ If you want Infy to auto-activate on all Database URLs, check the `Auto-activate
 
 Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
 
-### Saving Your First URLs
+# Saving Your First URLs
 In addition to supporting databases, Infy lets you save your own URLs in two ways:
 1. `Whitelist` - This list of URLs use Infy's Default Settings.
 2. `Individually` - This lets you save Custom Site-Specific Settings.
@@ -37,13 +37,13 @@ If you want to get started quickly, it's recommended that you go into Infy's Opt
 
 After you feel more comfortable using Infy, you can start saving Individual URLs inside Infy's Window.
 
-### Using Infy Manually
+# Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
 
 1. Actions - Lets Infy find the next page
 2. Append Modes - How the page should be appended
 
-### Supporting Private (Incognito) Windows and Local Files
+# Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ##### Chrome
