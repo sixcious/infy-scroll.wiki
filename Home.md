@@ -151,7 +151,7 @@ After spending several hours testing several websites, I found this strategy to 
 This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
 
 #### Overriding The Algorithm
-That said, if you really want Infy to override this, you can manually enter Infy's Window and check the "Fall back to using Keywords" checkbox if you're sure the website has more pages that can be found using the keywords.
+That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Fall back to look for links using the Keywords` checkbox.
 
 # Auto
 Just toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
