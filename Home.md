@@ -139,6 +139,20 @@ In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and app
 ### Viewing Local Media Files
 This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](#supporting-local-files-and-incognito-private-windows) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
+# Next Prev Link Algorithm (Rules and Keywords)
+Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
+
+#### An Example
+For example, say Infy found the next link using the rule initially (on page 1), and then fails to find the next link using the rule on page 2. Infy **won't** fall back on the keywords in that situation and will give up. **In other words, Infy will only try using Keywords if it failed to find the next page the very first time on page 1** (but it will continue to keep using the keywords on subsequent pages since it knows it failed to do it using the rule on page 1).
+
+After spending several hours testing several websites, I found this strategy to hit that "just right" Goldilocks approach and keep it from being too aggressive.
+
+#### Database URLs
+This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
+
+#### Overriding The Algorithm
+That said, if you really want Infy to override this, you can manually enter Infy's Window and check the "Fall back to using Keywords" checkbox if you're sure the website has more pages that can be found using the keywords.
+
 # Auto
 Just toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
 
