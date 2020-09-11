@@ -14,19 +14,19 @@ Is something not working right, or is there a feature that you'd like to see in 
 <br>
 
 # Getting Started
-The first couple of things you will want to do after installing Infy is to import the AutoPagerize Database, or save a list of URLs for Infy to auto-activate on.
+The first couple of things you will want to do after installing Infy is to configure what AutoPagerize Database URLs it should activate on, and optionally save a list of your own non-Database URLs for Infy to auto-activate on.
 
-# Importing the AutoPagerize Database
-Infy understands XPath, so it can work out of the box on thousands of websites, just like AutoPagerize extensions that rely on a database. Unfortunately, Infy isn't able to download the database on your behalf, so it's recommended that you download the database and paste it in.
+# Setting Up the AutoPagerize Database
+After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. If you wish to, you can filter which Database URLs you want it to auto-activate on, or even have it never auto-activate on any URL. This is controlled solely by the `Auto-activate on all Database URLs` Checkbox, which is checked on by default. There are two types of "filters" you can have depending on how it is checked: a blacklist or a whitelist.
 
-##### Steps
-1. [Download the AutoPagerize Database](http://wedata.net/databases/AutoPagerize/items_all.json).
-2. Open the `items_all.json` file in a text editor like Notepad. **Select All**, **Copy** and then **Paste** everything into the Database input inside Infy's Options (it can take a few seconds to paste in because it is rather large!).
-3. Click the `Import Database` button.
+#### Database Blacklist ("Allow all URLs except these ones...")
+When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you allow all URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on. For example, if you like Infy to auto-activate on all URLs, but there's just a few certain ones you definitely don't want it to activate on, you should use this option. Simply enter the list of URLs in your Blacklist and Infy will never activate on them.
 
-If you want Infy to auto-activate on all Database URLs, check the `Auto-activate on all Database URLs` checkbox. You can also enter a "blacklist" of `Database Excluded URLs` that Infy won't activate on, if desired.
+#### Database Whitelist ("Disallow all URLs except these ones...")
+When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you disallow all URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. For example, if you only wanted Infy to auto-activate on Google Search (and nothing else), you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. Or you could enter nothing in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
-Apologies in advance for the inconvenience, but this was the best possible solution I could offer for the time being.
+#### Database Auto-Update Schedule
+Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days as websites can change their settings at any time. You can set to 0 to disable auto-updating.
 
 # Saving Your First URLs
 In addition to supporting databases, Infy lets you save your own URLs in two ways:
