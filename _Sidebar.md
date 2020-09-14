@@ -1,6 +1,6 @@
 - [Report a Problem](#report-a-problem)
 - [Getting Started](#getting-started)
-- [AutoPagerize Database](#importing-the-autopagerize-database)
+- [AutoPagerize Database](#setting-up-the-autopagerize-database)
 - [Private Windows Local Files](#supporting-private-incognito-windows-and-local-files)
 - [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
 - [Actions](#actions)
