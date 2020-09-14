@@ -23,7 +23,7 @@ The first couple things you will want to do after adding Infy are to:
 3. Optional: Allow Access to Incognito/Private Windows or Local File Access
 
 # Setting Up the AutoPagerize Database
-After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to deciding on the single-most important setting in Infy:
+After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to setting the single-most important setting in Infy:
 
 #### The Most Important Setting: "Auto-activate on all Database URLs"
 The single-most important setting in Infy Scroll is that little itty bitty checkbox called `Auto-activate on all Database URLs`, which is checked on by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
@@ -71,6 +71,17 @@ If Infy is already activated on a page, and you try clicking the Extension Icon 
 That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
 
 If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
+
+# Images Not Loading
+By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
+
+#### Solution
+Although this is a hassle, for now, the best way to solve this is to change the Append Mode to `Iframe`. This will force each appended page to run its scripts and set the images. If that fixes it, you can then Save the URL so it will auto-activate in Iframe mode the next time you visit.
+
+#### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
+For some popular websites, Infy has some `Custom Scripts` (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe`. For example, there are two scripts already included just for Google Search and Bing Search.
+
+If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
 
 # Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
