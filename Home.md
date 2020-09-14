@@ -150,6 +150,9 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 ##### Finding the Page Element Rule
 Right-click somewhere on the page > Inspect to go to Developer Tools. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the children (for example, the parent div or table that contains all the child image thumbnails or data rows you want appended) > Right-click the HTML page element you found > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
 
+##### What About the Insert Before Rule?
+The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply adjusts the insertion point of when the children get inserted into the parent page element. It's useful for keeping some annoying footers/paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
+
 # Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following three actions:
 1. Increment URL
