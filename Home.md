@@ -65,13 +65,6 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
-# "Heads up! Infy is already activated..."
-If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you shouldn't make major changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
-
-That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
-
-If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
-
 # Images Not Loading
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
 
@@ -82,6 +75,15 @@ Although this is a hassle, for now, the best way to solve this is to change the 
 For some popular websites, Infy has some `Custom Scripts` (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe`. For example, there are two scripts already included just for Google Search and Bing Search.
 
 If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
+
+# "Heads up! Infy is already activated..."
+First, if you find this message annoying, you can disable it from ever showing up again by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
+
+If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you shouldn't make major changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
+
+That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
+
+If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
 
 # Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
