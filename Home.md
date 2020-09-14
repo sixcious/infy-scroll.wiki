@@ -147,10 +147,8 @@ To combat this click-link behavior, you can right-click the link and have it ope
 # Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience.
 
-#### Finding the Page Element Rule
+##### Finding the Page Element Rule
 Right-click somewhere on the page > Inspect to go to Developer Tools. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the children (for example, the parent div or table that contains all the child image thumbnails or data rows you want appended) > Right-click the HTML page element you found > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
-
-You can find the rule by reading the How to Find Selector or XPath Rules section, but it's a bit more work. Alternatively, you can try downloading the AutoPagerize Database, and Infy will automatically use the rule if it finds one in the database.
 
 # Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following three actions:
