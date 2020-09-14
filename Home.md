@@ -17,16 +17,22 @@ Is something not working right, or is there a feature that you'd like to see in 
 <br>
 
 # Getting Started
-The first couple of things you will want to do after installing Infy is to configure what AutoPagerize Database URLs it should activate on, and optionally save a list of your own non-Database URLs for Infy to auto-activate on.
+The first couple things you will want to do after adding Infy are to:
+1. Setup the AutoPagerize Database
+2. Optional: Save Custom URLs
+3. Optional: Allow Access to Incognito/Private Windows or Local File Access
 
 # Setting Up the AutoPagerize Database
-After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. If you wish to, you can filter which Database URLs you want it to auto-activate on, or even have it never auto-activate on any URL. This is controlled solely by the `Auto-activate on all Database URLs` Checkbox, which is checked on by default. There are two types of "filters" you can have depending on how it is checked: a blacklist or a whitelist.
+After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to deciding on the single-most important setting in Infy:
 
-#### Database Blacklist ("Allow all URLs except these ones...")
-When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you allow all URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on. For example, if you like Infy to auto-activate on all URLs, but there's just a few certain ones you definitely don't want it to activate on, you should use this option. Simply enter the list of URLs in your Blacklist and Infy will never activate on them.
+#### The Most Important Setting: "Auto-activate on all Database URLs"
+The single-most important setting in Infy Scroll is that little itty bitty checkbox called `Auto-activate on all Database URLs`, which is checked on by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
 
-#### Database Whitelist ("Disallow all URLs except these ones...")
-When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you disallow all URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. For example, if you only wanted Infy to auto-activate on Google Search (and nothing else), you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. Or you could enter nothing in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
+#### Database Blacklist ("Allow all Database URLs except these ones...")
+When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you allow all URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on. For example, if you like Infy to auto-activate on all URLs, but there's just a few certain ones you definitely don't want it to activate on, you should use this option. Simply enter the list of URLs in your Blacklist and Infy will never activate on them. This is useful for entering in sites that have outdated Database settings, or where the websites no longer work right in AutoPagerize mode (e.g. missing images).
+
+#### Database Whitelist ("Disallow all Database URLs except these ones...")
+When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you disallow all URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. For example, if you only wanted Infy to only auto-activate on Google Search (and nothing else), you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. Or you could enter nothing in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days as websites can change their settings at any time. You can set to 0 to disable auto-updating.
@@ -36,15 +42,10 @@ In addition to supporting databases, Infy lets you save your own URLs in two way
 1. `Whitelist` - This list of URLs use Infy's Default Settings.
 2. `Individually` - This lets you save Custom Site-Specific Settings.
 
+#### Whitelist
 If you want to get started quickly, it's recommended that you go into Infy's Options under `SAVES` and enter a few URLs inside the Whitelist and test how Infy's default settings work out for you. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
 After you feel more comfortable using Infy, you can start saving Individual URLs inside Infy's Window.
-
-# Using Infy Manually
-If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
-
-1. Actions - Lets Infy find the next page
-2. Append Modes - How the page should be appended
 
 # Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -70,6 +71,12 @@ If Infy is already activated on a page, and you try clicking the Extension Icon 
 That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
 
 If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
+
+# Using Infy Manually
+If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
+
+1. Actions - Lets Infy find the next page
+2. Append Modes - How the page should be appended
 
 # Actions
 In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
