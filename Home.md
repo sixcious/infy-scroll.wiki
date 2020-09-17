@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="400" align="left" title="Infy">
 
-# Report a Problem
+## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
 ***Please, before leaving a low rating or review***, email me at the address below or [open an issue](https://github.com/roysix/infy-scroll/issues) on GitHub. I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
@@ -16,13 +16,13 @@ Is something not working right, or is there a feature that you'd like to see in 
 <br>
 <br>
 
-# Getting Started
+## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
 2. Optional: Save Custom URLs
 3. Optional: Allow Access to Incognito/Private Windows or Local File Access
 
-# Setting Up the AutoPagerize Database
+## Setting Up the AutoPagerize Database
 After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to setting the single-most important setting in Infy:
 
 #### The Most Important Setting: "Auto-activate on all Database URLs"
@@ -37,17 +37,23 @@ When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database W
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days as websites can change their settings at any time. You can set to 0 to disable auto-updating.
 
-# Saving Your First URLs
-In addition to supporting databases, Infy lets you save your own URLs in two ways:
-1. `Whitelist` - This list of URLs use Infy's Default Settings.
-2. `Individually` - This lets you save Custom Site-Specific Settings.
+## Saving Your First URLs
+If there's a website that's not supported by the AutoPagerize Database, you can manually save it instead and have Infy auto-activate using the settings you save. Infy lets you save your own custom URLs in two ways:
+1. `Saved URLs` - This lets you save Custom Site-Specific Settings
+2. `Whitelist` - This list of URLs use's Infy's Default Settings
+
+#### Saved URLs
+You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types:
+1. `Pattern` - Matches a URL against *anything* you enter. For example, if you just entered the word `google`, then any URL that has the word `google` in it will match. For most URLs, you want to be as specific as possible, but trim off some parts of the actual URL you are on so that it will auto-activate on multiple URLs that use the same pattern. Normally, this means trimming off URL parameters like search terms, and just entering the domain followed by a few subdirectories/paths in the URL. For example, if you wanted to save a URL pattern for Google Search, you would want to save `https://www.google.com/search` and not `https://www.google.com/search?q=my-search-term`.
+2. `Regular Expression` - Like pattern, except this is just using a regular expression to match against, giving you greater flexibility. You must escape certain characters like the dots in URLs with backslash characters, e.g. `\.com`
+3. `Exact` - This is only used to match an exact URL (single URL) or, more commonly, when using Increment URL or Decrement URL actions and when you manually changed the selection in the URL to increment. In the latter case, Infy will remember the exact URL and ignore the selection you selected, so it will match against multiple URLs. For example, say you waned to save a URL like `https://www.google.com/1?id=1` and you had to manually change the selection from the 1 in id=1 to the /1. You can keep the URL exactly like this, and Infy will know that it should auto-activate on any URL that is ilke `https://www.google.com/?/id=1` where the `?` can be any number.
+
+Note: In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
 
 #### Whitelist
-If you want to get started quickly, it's recommended that you go into Infy's Options under `SAVES` and enter a few URLs inside the Whitelist and test how Infy's default settings work out for you. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
+Don't need to save each custom URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the Whitebox checkbox to enable this. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
-After you feel more comfortable using Infy, you can start saving Individual URLs inside Infy's Window.
-
-# Supporting Private (Incognito) Windows and Local Files
+## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ##### Chrome
@@ -65,7 +71,7 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
-# Images Not Loading
+## Images Not Loading
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
 
 #### Solution
@@ -76,7 +82,7 @@ For some popular websites, Infy has some `Custom Scripts` (unique only to Infy S
 
 If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
 
-# "Heads up! Infy is already activated..."
+## "Heads up! Infy is already activated..."
 First, if you find this message annoying, you can disable it from ever showing up again by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
 
 If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you shouldn't make major changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
@@ -85,13 +91,13 @@ That said, the extension will always allow you to click Accept again and make th
 
 If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
 
-# Using Infy Manually
+## Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
 
 1. Actions - Lets Infy find the next page
 2. Append Modes - How the page should be appended
 
-# Actions
+## Actions
 In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
 
 1. Next Link
@@ -101,22 +107,22 @@ In order to find the next page, Infy features multiple actions at your disposal.
 5. Click Button (Special)
 6. URL List (Special)
 
-# Next Link and Prev Link
+## Next Link and Prev Link
 Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
 
 ##### Finding the Next Link Rule
 On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific.
 
-# Increment URL and Decrement URL
+## Increment URL and Decrement URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
 
-# Click Button
+## Click Button
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. Some websites have an annoying `Load More Button`, and Infy can click that button for you as you scroll. You'll need to provide the rule for the button the same way you did for finding the next link.
 
 ##### Finding the Button Rule
 Right-click the button > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML Button element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
 
-# URL List
+## URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
 1. The page you are currently on matches the same domain of all the pages in your list. Infy can only append URLs that belong to one domain, and you need to be already on that domain. In other words, your list can't feature URLs from two different domains like `google.com` and `microsoft.com`, it's only one or the other.
 2. The URLs must be full URLs and start with a protocol, like `https://`. This is so Infy doesn't get confused and treat your URLs like they're relative URLs. For example, a full URL should look something like: `https://www.google.com/page1`, *not* `www.google.com/page1` or `google.com/page1`.
@@ -124,27 +130,27 @@ Already have a list of URLs you want Infy to append? Simply paste them in the in
 
 Infy can also auto-append all the URLs if you toggle on `Auto`. In this case, you can put any value in the `Times` input since Infy will automatically use the length of your URL List as the `Times`.
 
-# Append Modes
+## Append Modes
 Infy features multiple append modes:
 1. Page
 2. Iframe
 3. Element (AutoPagerize)
 4. Media
 
-# Page
+## Page
 Both Page and Iframe modes are similar and will append the full page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. This will simply append the next page's HTML to the existing document as is. However, you may notice some broken HTML or images, in which case you will want to try the Iframe mode instead.
 
-# Iframe
+## Iframe
 As mentioned, Iframe mode is similar to Page mode and appends the full page. The difference is that the Iframe mode wraps *each* page in its own environment to try and keep the HTML or images from breaking, but it will run slower. If you notice broken HTML or images when using Page mode, you should try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
-### A Quirk About Iframe Mode (Clicking Links):
+#### A Quirk About Iframe Mode (Clicking Links):
 If you click a link from one of the appended pages in Iframe mode, that one single appended page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing won't refresh**, so you'll still be able to scroll back up and down and view more appended pages.
 
 However, if the link you clicked on points to a different domain, **you won't see the new page at all.** For example, say you are on `Google Search` and have Iframe mode on. If you click on one of the search result links, and it points to, say, `Amazon.com`, the new Amazon Page won't show up. This is because we can't serve content from two different domains on the same "tab page." If the Google Search link had instead pointed to a page on `Google.com`, the page would load fine.
 
 To combat this click-link behavior, you can right-click the link and have it open in a new tab. This is a little annoying, but it's one of the few compromises in Iframe mode.
 
-# Element (AutoPagerize)
+## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience.
 
 ##### Finding the Page Element Rule
@@ -153,7 +159,7 @@ Right-click somewhere on the page > Inspect to go to Developer Tools. In Develop
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply adjusts the insertion point of when the children get inserted into the parent page element. It's useful for keeping some annoying footers/paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
-# Media
+## Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following three actions:
 1. Increment URL
 2. Decrement URL
@@ -163,10 +169,10 @@ In other words, the URL must be sequential (either incrementable, or you provide
 
 In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and append it directly on the page, below the previous image, and keep doing so as you scroll down
 
-### Viewing Local Media Files
+#### Viewing Local Media Files
 This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](#supporting-local-files-and-incognito-private-windows) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
-# Next Prev Link Algorithm (Rules and Keywords)
+## Next Prev Link Algorithm (Rules and Keywords)
 Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
 
 #### An Example
@@ -180,8 +186,8 @@ This principle also applies to Database URLs, which are always designed to have 
 #### Overriding The Algorithm
 That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Fall back to look for links using the Keywords` checkbox.
 
-# Auto
-Just toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
+## Auto
+Toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
 
 `Times` is the number of Pages and can be between 1 and 10,000. `Seconds` refers to how long it will wait on the page before appending the next page. You may want to increase the seconds in order to not overburden a website's server.
 
@@ -190,7 +196,7 @@ Infy can also do a `Slideshow Mode` and scroll down to each page automatically. 
 If `Show Times Left` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
 Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you have `Debug Mode` enabled in the Options).
 
-# Multi Incrementing
+## Multi Incrementing
 Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)!
 Select the part as normal and optionally adjust the interval or base, then click the Multi `+++` button near Selection.
 Repeat for each additional part, then click Accept.
@@ -200,19 +206,19 @@ Note: You can always reset the multi parts by just clicking on the `+++` button 
 
 Here are some of the neat things you can do with Multi:
 
-## Multi Selections (Most Common)
+#### Multi Selections (Most Common)
 This is the most common use for multi.
 Select the different parts in the URL to increment and you will have a set of + - buttons for each selection.
 Each pair of buttons will be labeled  by a `1`, `2`, or `3` depending on the order of your selections.
 
-## Multi Intervals
+#### Multi Intervals
 Select the **same** part multiple times, but change the interval each time before clicking the `+++` button. This will let you have multiple buttons that can increment/decrement the selection by different amounts (e.g. a +1 Button, a +10 Button, and a +100 button)!
 
-## Multi-Simultaneous Incrementing
+#### Multi-Simultaneous Incrementing
 A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click.
 If you use Multi with AUTO or the Toolkit or use your regular Increment/Decrement shortcuts, by default all the parts will be incremented simultaneously as well!
 
-## Multi-Range Incrementing
+#### Multi-Range Incrementing
 The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO and the Toolkit.
 
 **Example**
@@ -249,7 +255,7 @@ This will perform a compounded increment, such that it starts from 1/1/1 and end
 
 You can use Multi Incrementing with AUTO and the Toolkit to generate links or open tabs. In these modes, it will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
 
-# Date Time Incrementing
+## Date Time Incrementing
 Increment dates and times in URLs by changing the `Base` to `Date Time` and providing a date format that is based on the selection!
 The "smallest" part of the date you selected will then be incremented.
 For example, if you selected a pattern like month/day/year, then day will be incremented by the interval.
@@ -258,7 +264,7 @@ Important: Each part of the date needs to be separated by a non date-format char
 
 *The following formats are variable-width and are **not** allowed without separators: `mmmm`, `Mmmm`, `MMMM`, `m`, `d`, `h`, `i`, `s`,`l`.*
 
-## Date Selection / Format Examples
+#### Date Selection / Format Examples
 
 **Valid Examples**
 
@@ -280,7 +286,7 @@ Important: Each part of the date needs to be separated by a non date-format char
 | 1252018     | mddyyyy    | Uses a non fixed-width date part without separators ("m" instead of "mm") |
 | Sept-2018   | Mmm-yyyy   | "Sept" not in supported short month names ("Sep" only is)                 |
 
-## Date Formats
+#### Date Formats
 This is a table of all the allowable parts you can use in the format.
 
 | Format | Component   | Presentation | Examples   |
@@ -308,7 +314,7 @@ This is a table of all the allowable parts you can use in the format.
 
 * For the `yy` format (2 Digit Year), if the year is less than 70, we assume the 2000s (2000 - 2069). Otherwise, we assume the 1900s (1970-1999).
 
-## Short and Long Month Names
+#### Short and Long Month Names
 Only the the en-US language is currently supported.
 
 - Jan - January
@@ -324,22 +330,19 @@ Only the the en-US language is currently supported.
 - Nov - November
 - Dec - December
 
-# Error Skipping
+## Error Skipping
 This checks if the next URL will return an HTTP error code (like 404) and increments again, skipping it up to 100 times, or until it finds the next good URL. If an error is encountered, the extension icon will flash with the error code (or flash \"RED\" for redirects). Set it to 0 to disable it. Important: This will make a request to the server each time to check the status code, and setting this value too high might cause the server to issue a \"Too Many Requests\" response. A value of 10 or less should be reasonably OK.
 
 You may notice a minor delay (~1 second) when incrementing with error skipping due to the time it takes to wait for a response from a server.
 
-## An Error-Skipping Example
-You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, the extensionwill "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
+#### An Error-Skipping Example
+You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, the extension will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
-## Error Skipping: An Important Note!
+#### Error Skipping: An Important Note!
 1. You **must** have Enhanced Mode enabled in the Options to use Error Skipping
 2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
 
-# Saving URLs
-TODO
-
-# Shuffle URLs
+## Shuffle URLs
 Click the `red crossed-arrows` icon in the upper-right area of the Popup to turn this mode on.
 You can turn on Shuffle in Normal, Auto, or Toolkit modes (Shuffle does not work when using Next Prev actions).
 
@@ -359,7 +362,7 @@ In Auto or Toolkit modes, the shuffle limit value is not used since it is simply
 
 Infy uses the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm) to perform the shuffling in an extremely efficient *O(n)* time.
 
-# Bases and Custom Bases
+## Bases and Custom Bases
 Bases are the "types" of numbers we can increment. Think of them like different alphabets. Infy can increment all sorts of bases, even your own made-up custom ones. :)
 
 Some common bases are:
@@ -373,8 +376,7 @@ Some common bases are:
 
 For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
 
-
-## Custom Bases
+#### Custom Bases
 Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
 The alphabet can contain special characters, including !@#$%^&*()_+=-.
 You can even use normal alphabets and just exclude certain letters.
