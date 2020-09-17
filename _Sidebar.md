@@ -10,6 +10,5 @@
 - [Multi Incrementing](#multi-incrementing)
 - [Date Time Incrementing](#date-time-incrementing)
 - [Error Skipping](#error-skipping)
-- [Saving URLs](#saving-urls)
 - [Shuffle URLs](#shuffle-urls)
 - [Bases and Custom Bases](#bases-and-custom-bases)
