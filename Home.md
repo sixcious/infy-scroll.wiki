@@ -85,7 +85,7 @@ If there's a very popular website whose images aren't loading, please feel free 
 ## "Heads up! Infy is already activated..."
 First, if you find this message annoying, you can disable it from ever showing up again by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
 
-If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you shouldn't make major changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
+If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you might not able to make some changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
 
 That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
 
