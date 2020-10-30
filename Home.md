@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infinity.svg?sanitize=true" width="128" height="128" alt="Infy Scroll" title="Infy Scroll">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infinity.svg?sanitize=true" width="128" height="128" align="left" alt="Infy Scroll" title="Infy Scroll">
+
+# Infy Scroll
+
 <br><br>
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="372" align="left" title="Infy">
