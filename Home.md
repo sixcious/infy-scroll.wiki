@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infinity.svg?sanitize=true" width="128" height="128" align="left" alt="Infy Scroll" title="Infy Scroll">
 
-# Infy Scroll
+# Infy Scroll Guide
 
 <br><br>
 
