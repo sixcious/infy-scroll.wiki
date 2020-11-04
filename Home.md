@@ -25,8 +25,8 @@ Is something not working right, or is there a feature that you'd like to see in 
 ## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
-2. Optional: Save Custom URLs
-3. Optional: Allow Access to Incognito/Private Windows or Local File Access
+2. Save some Custom URLs
+3. Allow Access to Incognito/Private Windows or Local File Access
 
 ## Setting Up the AutoPagerize Database
 After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to setting the single-most important setting in Infy:
@@ -82,11 +82,16 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 ## Images Not Loading
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
 
-#### Solution
+#### The Best Solution - Append Iframe Mode
 Although this is a hassle, for now, the best way to solve this is to change the Append Mode to `Iframe`. This will force each appended page to run its scripts and set the images. If that fixes it, you can then Save the URL so it will auto-activate in Iframe mode the next time you visit.
 
+#### The Next-Best Solution - Append Scripts and Styles
+Normally when Infy appends pages, it strips out the scripts, noscripts, and styles because they are almost never needed and tend to cause problems. However, on some websites, appending these may actually be helpful in fixing missing images. So give this option a try if you don't want to use the Iframe mode.
+
+Just Note: Appending Scripts and Styles will only apply to the following Append Modes: Page and Element.
+
 #### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
-For some popular websites, Infy has some `Custom Scripts` (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe`. For example, there are two scripts already included just for Google Search and Bing Search.
+For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe` or append the scripts yourself. For example, there are two scripts already included just for Google Search and Bing Search.
 
 If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
 
@@ -97,7 +102,26 @@ If Infy is already activated on a page, and you try clicking the Extension Icon 
 
 That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
 
-If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will want to make sure that Infy doesn't auto-activate when you refresh the page, so if it's a Saved URL, you will need to delete the Saved or Whitelisted URL by clicking the Red (X) Button twice or via Options. If this is a Database URL, you will either want to uncheck the `Auto-activate` in Options or add that URL to the `Database Blacklist`, so that specific URL won't auto-activate. You can then go ahead and refresh the page and start with a clean slate.
+If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will need to first click the `Red Turn Off Button` in the Controls UI. This will turn off Infy so it won't auto-activate when you refresh the page, allowing you to start with a "clean slate" and make your changes.
+
+## Turning Infy off and on
+Beginning in Version 0.4, Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to.
+
+Important Note: When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function.
+
+Important Note 2: When you turn Infy off, it will still "remember" its current state of what you were doing on that page. So as long as you don't refresh the tab and then try turning it back on, it will pick up right where you last left off (except in the case of AUTO)! So, don't be scared of that Red Turn Off Button, and use it when you need to.
+
+#### Turning Infy off
+There are three ways to turn Infy off:
+1. Click the `Red Turn Off Button` in the Controls UI
+2. Enter the `Off` shortcut command via your browser shortcuts
+3. Click the Toggle Switch in the UI section of Infy's Options
+
+#### Turning Infy on
+There's two ways to turn Infy back on:
+1. Click the `Accept Button` in the Setup UI
+2. Click the Toggle Switch in the UI section of Infy's Options
+
 
 ## Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
