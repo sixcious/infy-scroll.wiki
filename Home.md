@@ -107,7 +107,7 @@ If the change you are trying to make isn't working, it's recommended that you re
 ## Turning Infy off and on
 Beginning in Version 0.4, Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to.
 
-Important Note: When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function.
+Important Note: When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function. (However, when you turn Infy back on, it does not send a message to the other tabs telling them to start again. You'll need to go to the tab and turn it back on again or refresh the page.)
 
 Important Note 2: When you turn Infy off, it will still "remember" its current state of what you were doing on that page. So as long as you don't refresh the tab and then try turning it back on, it will pick up right where you last left off (except in the case of AUTO)! So, don't be scared of that Red Turn Off Button, and use it when you need to.
 
