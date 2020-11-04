@@ -25,8 +25,8 @@ Is something not working right, or is there a feature that you'd like to see in 
 ## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
-2. Save some Custom URLs
-3. Allow Access to Incognito/Private Windows or Local File Access
+2. Save some Custom URLs **(Optional)**
+3. Allow Access to Incognito/Private Windows or Local File Access **(Optional)**
 
 ## Setting Up the AutoPagerize Database
 After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to setting the single-most important setting in Infy:
