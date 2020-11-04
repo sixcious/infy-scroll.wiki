@@ -4,7 +4,7 @@
 - [Private Windows Local Files](#supporting-private-incognito-windows-and-local-files)
 - [Images Not Loading](#images-not-loading)
 - [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
-- [Turning Infy on and off](#turning-infy-on-and-off)
+- [Turning Infy off and on](#turning-infy-off-and-on)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
