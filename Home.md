@@ -190,21 +190,21 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 ##### Finding the Page Element Rule
 1. Right-click somewhere on the page
 2. Inspect to go to Developer Tools
-3. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the child elements that you want to append. For example, the parent div or table that contains all the child image thumbnails or data rows you want appended
-4. Right-click the HTML page element you found
+3. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
+4. Right-click the HTML "parent" element you found
 5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific like before
-6. You can simply add `> *` (Selector) or `//*` (XPath) to the rule for the parent to target all its child elements
+6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
 
 ##### Page Element Rule - A Real Example
 URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
 
-On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the following Selector or XPath:
+On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the following Selector and XPath:
 - Parent Selector: `#post-list > div.content > div:nth-child(1)`
 - Parent XPath: `//*[@id="post-list"]/div[2]/div[1]`
 
-We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` or `//*` to the parent and get our final page element rule:
-- Final Page Element Selector: `#post-list > div.content > div:nth-child(1) > *`
-- Final Page Element XPath: `//*[@id="post-list"]/div[2]/div[1]//*`
+We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` (Selector) or `/*` (XPath) to the parent rule and get our final page element rule:
+- Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
+- Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply adjusts the insertion point of when the children get inserted into the parent page element. It's useful for keeping some annoying footers/paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
