@@ -108,7 +108,7 @@ That said, the extension will always allow you to click Accept again and make th
 If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will need to first click the `Red Turn Off Button` in the Controls UI. This will turn off Infy so it won't auto-activate when you refresh the page, allowing you to start with a "clean slate" and make your changes.
 
 ## Turning Infy off and on
-Beginning in Version 0.4, Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to.
+Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to, without having to delete your saves or uncheck the Database Auto-activate checkbox.
 
 Important Note: When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function. (However, when you turn Infy back on, it does not send a message to the other tabs telling them to start again. You'll need to go to the tab and turn it back on again or refresh the page.)
 
@@ -117,7 +117,7 @@ Important Note 2: When you turn Infy off, it will still "remember" its current s
 #### Turning Infy off
 There are three ways to turn Infy off:
 1. Click the `Red Turn Off Button` in the Controls UI
-2. Click the Toggle Switch in the UI section of Infy's Options
+2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 3. Enter the `Off` keyboard shortcut (See the `Shortcuts` section in the Options)
 
 #### Turning Infy on
@@ -185,10 +185,26 @@ However, if the link you clicked on points to a different domain, **you won't se
 To combat this click-link behavior, you can right-click the link and have it open in a new tab. This is a little annoying, but it's one of the few compromises in Iframe mode.
 
 ## Element (AutoPagerize)
-The Element mode basically mimics the AutoPagerize extension. This mode only appends a specific element on the page (like a div or a table) instead of the entire page. This should only be used if you know the rule for the specific page element you are trying to append, but it provides the most seamless appending experience.
+The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
 ##### Finding the Page Element Rule
-Right-click somewhere on the page > Inspect to go to Developer Tools. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the children (for example, the parent div or table that contains all the child image thumbnails or data rows you want appended) > Right-click the HTML page element you found > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
+1. Right-click somewhere on the page
+2. Inspect to go to Developer Tools
+3. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the child elements that you want to append. For example, the parent div or table that contains all the child image thumbnails or data rows you want appended
+4. Right-click the HTML page element you found
+5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific like before
+6. You can simply add `> *` (Selector) or `//*` (XPath) to the rule for the parent to target all its child elements
+
+##### Page Element Rule - A Real Example
+URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
+
+On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the following Selector or XPath:
+- Parent Selector: `#post-list > div.content > div:nth-child(1)`
+- Parent XPath: `//*[@id="post-list"]/div[2]/div[1]`
+
+We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` or `//*` to the parent and get our final page element rule:
+- Final Page Element Selector: `#post-list > div.content > div:nth-child(1) > *`
+- Final Page Element XPath: `//*[@id="post-list"]/div[2]/div[1]//*`
 
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply adjusts the insertion point of when the children get inserted into the parent page element. It's useful for keeping some annoying footers/paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
