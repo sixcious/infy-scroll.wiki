@@ -145,7 +145,10 @@ In order to find the next page, Infy features multiple actions at your disposal.
 Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
 
 ##### Finding the Next Link Rule
-On the page you are viewing, look for the next link. Right click the link > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML link element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific.
+1. On the page you are viewing, right click on the link
+2. Inspect to go to Developer Tools
+3. In Developer Tools, Right-click the HTML link element you found
+5. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
 ## Increment URL and Decrement URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
@@ -154,7 +157,10 @@ Incrementing a URL is fairly straightforward: simply select the part of the URL 
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. Some websites have an annoying `Load More Button`, and Infy can click that button for you as you scroll. You'll need to provide the rule for the button the same way you did for finding the next link.
 
 ##### Finding the Button Rule
-Right-click the button > Inspect to go to Developer Tools. In Developer Tools > Right-click the HTML Button element > Copy selector or Copy Xpath to get the rule. You may want to alter the rule if it seems too verbose/specific like before.
+1. On the page you are viewing, right click on the button
+2. Inspect to go to Developer Tools
+3. In Developer Tools, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
+5. `Copy selector` or `Copy Xpath` to get the rule for the buttonelement. You may want to alter the rule if it seems too verbose/specific
 
 ## URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
@@ -192,7 +198,7 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 2. Inspect to go to Developer Tools
 3. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
 4. Right-click the HTML "parent" element you found
-5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific like before
+5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific
 6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
 
 ##### Page Element Rule - A Real Example
