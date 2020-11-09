@@ -116,7 +116,7 @@ Important Note 2: When you turn Infy off, it will still "remember" its current s
 
 #### Turning Infy off
 There are three ways to turn Infy off:
-1. Click the `Red Turn Off Button` in the Controls UI
+1. Click the `Red Turn Off Button` in the Button Controls UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 3. Enter the `Off` keyboard shortcut (See the `Shortcuts` section in the Options)
 
