@@ -25,7 +25,7 @@ Is something not working right, or is there a feature that you'd like to see in 
 ## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
-2. Save some Custom URLs **(Optional)**
+2. Save a few URLs **(Optional)**
 3. Allow Access to Incognito/Private Windows or Local File Access **(Optional)**
 
 ## Setting Up the AutoPagerize Database
@@ -59,7 +59,7 @@ You can save URLs by clicking the Heart Button in the top-right corner of Infy's
 Important: In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
 
 #### Whitelist
-Don't need to save each custom URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the Whitebox checkbox to enable this. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
+Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
