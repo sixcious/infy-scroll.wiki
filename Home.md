@@ -1,7 +1,7 @@
 # Infy Scroll Help Guide
 <br>
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="450" align="left" title="Infy">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="500" align="left" title="Infy">
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
