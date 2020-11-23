@@ -1,5 +1,3 @@
-# Infy Scroll
-<br>
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/app/infy.png" height="500" align="left" title="Infy">
 
