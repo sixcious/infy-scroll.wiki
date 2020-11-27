@@ -137,7 +137,7 @@ In order to find the next page, Infy features 4 different actions at your dispos
 ## Next Link
 Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
 
-#### Link Type
+#### Prev Link
 Need to follow the Previous Link instead? You can change the `Link Type` from Next to Prev and Infy will start using the Prev Rule and Keywords.
 
 ##### Finding the Next Link Rule
@@ -212,15 +212,14 @@ We now have our parent element. Since we simply want all the child elements of t
 - Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
 ##### What About the Insert Before Rule?
-The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply adjusts the insertion point of when the children get inserted into the parent page element. It's useful for keeping some annoying footers/paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
+The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
 ## Media
-Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following three actions:
+Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following actions:
 1. Increment URL
-2. Decrement URL
-3. URL List
+2. URL List
 
-In other words, the URL must be sequential (either incrementable, or you provide the list yourself). The reason why you can't use Next Link, Prev Link, or Click Button is because those actions need to find an HTML element on the page (a link, or a button), and if you are directly viewing an image, there obviously won't be an HTML element besides the image.
+In other words, the URL must be sequential (either incrementable, or you provide the list yourself). The reason why you can't use Next Link or Click Button is because those actions need to find an HTML element on the page (a link or a button), and if you are directly viewing an image, there obviously won't be an HTML element besides the image.
 
 In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and append it directly on the page, below the previous image, and keep doing so as you scroll down
 
