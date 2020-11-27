@@ -127,17 +127,18 @@ If you decide to use Infy manually (by clicking its toolbar icon), there's basic
 2. Append Modes - How the page should be appended
 
 ## Actions
-In order to find the next page, Infy features multiple actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
+In order to find the next page, Infy features 4 different actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
 
 1. Next Link
-2. Prev Link
-3. Increment URL
-4. Decrement URL
-5. Click Button (Special)
-6. URL List (Special)
+2. Increment URL
+3. Click Button
+4. URL List
 
-## Next Link and Prev Link
+## Next Link
 Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
+
+#### Link Type
+Need to follow the Previous Link instead? You can change the `Link Type` from Next to Prev and Infy will start using the Prev Rule and Keywords.
 
 ##### Finding the Next Link Rule
 1. On the page you are viewing, right click on the link
@@ -145,8 +146,11 @@ Finding the next link requires an algorithm. Infy's algorithm first attempts to 
 3. In Developer Tools, Right-click the HTML link element you found
 5. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
-## Increment URL and Decrement URL
+## Increment URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
+
+#### Decrementing URLs
+Need to decrement instead? Just negate the `Interval` and use a negative number like -1.
 
 ## Click Button
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. Some websites have an annoying `Load More Button`, and Infy can click that button for you as you scroll. You'll need to provide the rule for the button the same way you did for finding the next link.
@@ -166,7 +170,7 @@ Already have a list of URLs you want Infy to append? Simply paste them in the in
 Infy can also auto-append all the URLs if you toggle on `Auto`. In this case, you can put any value in the `Times` input since Infy will automatically use the length of your URL List as the `Times`.
 
 ## Append Modes
-Infy features multiple append modes:
+Infy features the following 4 append modes:
 1. Page
 2. Iframe
 3. Element (AutoPagerize)
