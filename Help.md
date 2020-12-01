@@ -44,11 +44,7 @@ Infy lets you specify how often it should auto-update the database, from 1-7 Day
 ## Saving Your First URLs
 If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs always have higher priority over Database URLs.
 
-Infy lets you save your own custom URLs in two ways:
-1. `Saved URLs` (More Common) - This lets you save Custom Site-Specific Settings
-2. `Whitelist` (Less Common) - This list of URLs use's Infy's Default Settings
-
-#### Saved URLs
+#### Saving URLs
 You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types:
 1. `Pattern` - Matches a URL against *anything* you enter. For example, if you just entered the word `google`, then any URL that has the word `google` in it will match. For most URLs, you want to be as specific as possible, but trim off some parts of the actual URL you are on so that it will auto-activate on multiple URLs that use the same pattern. Normally, this means trimming off URL parameters like search terms, and just entering the domain followed by a few subdirectories/paths in the URL. For example, if you wanted to save a URL pattern for Google Search, you would want to save `https://www.google.com/search` and not `https://www.google.com/search?q=my-search-term`.
 2. `Regular Expression` - Like pattern, except this is just using a regular expression to match against, giving you greater flexibility. You must escape certain characters like the dots in URLs with backslash characters, e.g. `\.com`
@@ -57,7 +53,7 @@ You can save URLs by clicking the Heart Button in the top-right corner of Infy's
 Important: In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
 
 #### Whitelist
-Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
+Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -94,9 +90,9 @@ For some popular websites, Infy has some `Custom Scripts` built into it (unique 
 If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
 
 ## "Heads up! Infy is already activated..."
-First, if you find this message annoying, you can disable it from ever showing up again by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
+First, if you find this message annoying, you can disable it from ever showing up again by clicking `Don't show this again` or by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
 
-If Infy is already activated on a page, and you try clicking the Extension Icon followed by the **Pen Icon** to try and edit the settings, you will see this message indicating that Infy is already activated and that you might not able to make some changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
+If Infy is already activated on a page, you will see this message indicating that Infy is already activated and that you might not able to make some changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
 
 That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
 
@@ -105,9 +101,11 @@ If the change you are trying to make isn't working, it's recommended that you re
 ## Turning Infy off and on
 Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to, without having to delete your saves or uncheck the Database Auto-activate checkbox.
 
-Important Note: When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function. (However, when you turn Infy back on, it does not send a message to the other tabs telling them to start again. You'll need to go to the tab and turn it back on again or refresh the page.)
+##### Turning Infy Off - Important Note 1
+When you turn Infy off, **Infy sends a message to all other tabs telling them to stop.** This includes other tabs that may be running in Auto mode. Therefore, think of this as a "global" on/off switch, and not as an individual tab function. (However, when you turn Infy back on, it does not send a message to the other tabs telling them to start again. You'll need to go to the tab and turn it back on again or refresh the page.)
 
-Important Note 2: When you turn Infy off, it will still "remember" its current state of what you were doing on that page. So when you try turning it back on, it will pick up right where you last left off on the last page (except in the case of AUTO)! So, don't be scared of that Red Turn Off Button, and use it when you need to.
+##### Turning Infy Off - Important Note 2
+When you turn Infy off, it will still "remember" its current state of what you were doing on that page. So when you try turning it back on, it will pick up right where you last left off on the last page (except in the case of AUTO)! So, don't be scared of that Red Turn Off Button, and use it when you need to.
 
 #### Turning Infy off
 There are three ways to turn Infy off:
@@ -159,7 +157,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 1. On the page you are viewing, right click on the button
 2. Inspect to go to Developer Tools
 3. In Developer Tools, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
-5. `Copy selector` or `Copy Xpath` to get the rule for the buttonelement. You may want to alter the rule if it seems too verbose/specific
+5. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
 
 ## URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
@@ -195,7 +193,7 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 ##### Finding the Page Element Rule
 1. Right-click somewhere on the page
 2. Inspect to go to Developer Tools
-3. In Developer Tools, observe the HTML structure of the page and try to find the "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
+3. In Developer Tools, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
 4. Right-click the HTML "parent" element you found
 5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific
 6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
@@ -203,9 +201,9 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 ##### Page Element Rule - A Real Example
 URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
 
-On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the following Selector and XPath:
-- Parent Selector: `#post-list > div.content > div:nth-child(1)`
-- Parent XPath: `//*[@id="post-list"]/div[2]/div[1]`
+On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the `div` with the following Selector and XPath:
+- Parent Element Rule (Selector): `#post-list > div.content > div:nth-child(1)`
+- Parent Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]`
 
 We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` (Selector) or `/*` (XPath) to the parent rule and get our final page element rule:
 - Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
@@ -238,12 +236,12 @@ After spending several hours testing several websites, I found this strategy to 
 This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
 
 #### Overriding The Algorithm
-That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Fall back to look for links using the Keywords` checkbox.
+That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
 
 ## Auto
 Toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
 
-`Times` is the number of Pages and can be between 1 and 10,000. `Seconds` refers to how long it will wait on the page before appending the next page. You may want to increase the seconds in order to not overburden a website's server.
+`Times` is the number of Pages you want appended. `Seconds` refers to how long it will wait on the page before appending the next page. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to at least 5-10 seconds is a good starting point for most websites.
 
 Infy can also do a `Slideshow Mode` and scroll down to each page automatically. If you want the scrolling effect to be smooth instead of instant, just make sure to switch that in the Options Page before hand.
 
