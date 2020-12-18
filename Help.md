@@ -87,8 +87,6 @@ Just Note: Appending Scripts and Styles will only apply to the following Append 
 #### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
 For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe` or append the scripts yourself. For example, there are two scripts already included just for Google Search and Bing Search.
 
-If there's a very popular website whose images aren't loading, please feel free to report it to me and I'll try my best to add a custom script for it in the next update!
-
 ## "Heads up! Infy is already activated..."
 First, if you find this message annoying, you can disable it from ever showing up again by clicking `Don't show this again` or by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
 
@@ -118,6 +116,21 @@ There's two ways to turn Infy back on:
 1. Click the `Accept Button` in the Setup UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 
+## Selectors and XPath: How To Find the Next Link / Page Element / Button Rules
+
+##### Using DevTools
+1. On the page you are viewing, right click on the link and click `Inspect` from the Context Menu to enter DevTools
+
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/help/devtools1.png" height="auto" title="DevTools - Inspect Element">
+
+2. In DevTools, under `Elements` Right-click the HTML link element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
+
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/help/devtools2.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
+
+##### A Note About Generated Selector and XPath Rules
+You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
+
+
 ## Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
 
@@ -141,8 +154,8 @@ Need to follow the Previous Link instead? You can change the `Link Type` from Ne
 ##### Finding the Next Link Rule
 1. On the page you are viewing, right click on the link
 2. Inspect to go to Developer Tools
-3. In Developer Tools, Right-click the HTML link element you found
-5. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
+3. In Developer Tools, under `Elements` Right-click the HTML link element you found
+4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
 ## Increment URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
@@ -157,7 +170,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 1. On the page you are viewing, right click on the button
 2. Inspect to go to Developer Tools
 3. In Developer Tools, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
-5. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
+4. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
 
 ## URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
