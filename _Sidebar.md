@@ -5,6 +5,7 @@
 - [Images Not Loading](#images-not-loading)
 - [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
 - [Turning Infy off and on](#turning-infy-off-and-on)
+- [Selector and XPath Rules](#selectors-and-xpath-how-to-find-the-next-link--page-element--button-rules)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
