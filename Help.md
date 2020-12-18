@@ -117,14 +117,14 @@ There's two ways to turn Infy back on:
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 
 ## Selector and XPath Rules
-This section describes how to find the Selector or XPath Rule for the Next Link, Page Element, or Button.
+This section describes how to find the Selector or XPath for the `Next Rule`, `Page Element Rule`, or `Button Rule`.
 
 #### Using DevTools
-1. On the page you are viewing, right click on the link and click `Inspect` from the Context Menu to enter DevTools
+1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter DevTools
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/help/devtools1.png" height="auto" title="DevTools - Inspect Element">
 
-2. In DevTools, under `Elements` Right-click the HTML link element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
+2. In DevTools, under `Elements` Right-click the next link HTML element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/help/devtools2.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
