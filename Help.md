@@ -116,9 +116,10 @@ There's two ways to turn Infy back on:
 1. Click the `Accept Button` in the Setup UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 
-## Selectors and XPath: How To Find the Next Link / Page Element / Button Rules
+## Selector and XPath Rules
+This section describes how to find the Selector or XPath Rule for the Next Link, Page Element, or Button.
 
-##### Using DevTools
+#### Using DevTools
 1. On the page you are viewing, right click on the link and click `Inspect` from the Context Menu to enter DevTools
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/help/devtools1.png" height="auto" title="DevTools - Inspect Element">
@@ -129,7 +130,6 @@ There's two ways to turn Infy back on:
 
 ##### A Note About Generated Selector and XPath Rules
 You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
-
 
 ## Using Infy Manually
 If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
