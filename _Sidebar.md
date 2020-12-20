@@ -1,6 +1,7 @@
 - [Report a Problem](#report-a-problem)
 - [Getting Started](#getting-started)
 - [AutoPagerize Database](#setting-up-the-autopagerize-database)
+- [Saving URLs](#saving-your-first-urls)
 - [Private Windows Local Files](#supporting-private-incognito-windows-and-local-files)
 - [Images Not Loading](#images-not-loading)
 - [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
