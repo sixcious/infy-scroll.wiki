@@ -32,10 +32,14 @@ After you install Infy, it should automatically download the AutoPagerize Databa
 The single-most important setting in Infy Scroll is that little itty bitty checkbox called `Auto-activate on all Database URLs`, which is checked on by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
 
 #### Database Blacklist ("Allow all Database URLs except these ones...")
-When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you allow all URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on. For example, if you like Infy to auto-activate on all URLs, but there's just a few certain ones you definitely don't want it to activate on, you should use this option. Simply enter the list of URLs in your Blacklist and Infy will never activate on them. This is useful for entering in sites that have outdated Database settings, or where the websites no longer work right in AutoPagerize mode (e.g. missing images).
+When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you **allow all Database URLs by default**, but specify a small "blacklist" of URLs that Infy should never auto-activate on. This is useful for entering in sites that have outdated Database settings, or where the websites no longer work right in AutoPagerize mode (e.g. missing images).
 
 #### Database Whitelist ("Disallow all Database URLs except these ones...")
-When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you disallow all URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. For example, if you wanted Infy to only auto-activate on Google Search (and nothing else), you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. Or you could enter nothing in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
+When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you **disallow all Database URLs by default**, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
+
+#### Example Blacklist/Whitelist URLs
+1. `google.com/search` - This `Pattern` will disallow (or allow) any URL that has the substring `google.com/search` in it
+2. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, gives a more fine-tuned restriction of the above Pattern
 
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
