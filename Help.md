@@ -35,10 +35,10 @@ The single-most important setting in Infy Scroll is that little itty bitty check
 When you have the `Auto-activate` checkbox checked, you'll have a `Database Blacklist.` This lets you **allow all Database URLs by default**, but specify a small "blacklist" of URLs that Infy should never auto-activate on. This is useful for entering in sites that have outdated Database settings, or where the websites no longer work right in AutoPagerize mode (e.g. missing images).
 
 #### Database Whitelist ("Disallow all Database URLs except these ones...")
-When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you **disallow all Database URLs by default**, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
+When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. This lets you **disallow all Database URLs by default**, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on. This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `www.google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
 #### Example Blacklist/Whitelist URLs
-1. `google.com/search` - This `Pattern` will disallow (or allow) any URL that has the substring `google.com/search` in it
+1. `www.google.com/search` - This `Pattern` will disallow (or allow) any URL that has the substring `www.google.com/search` in it
 2. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, gives a more fine-tuned restriction of the above Pattern
 
 #### Database Auto-Update Schedule
