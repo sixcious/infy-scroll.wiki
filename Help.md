@@ -47,15 +47,42 @@ Infy lets you specify how often it should auto-update the database, from 1-7 Day
 ## Saving Your First URLs
 If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs always have higher priority over Database URLs.
 
-#### Saving URLs
-You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types:
-1. `Pattern` - Matches a URL against *anything* you enter. For example, if you just entered the word `google`, then any URL that has the word `google` in it will match. For most URLs, you want to be as specific as possible, but trim off some parts of the actual URL you are on so that it will auto-activate on multiple URLs that use the same pattern. Normally, this means trimming off URL parameters like search terms, and just entering the domain followed by a few subdirectories/paths in the URL. For example, if you wanted to save a URL pattern for Google Search, you would want to save `https://www.google.com/search` and not `https://www.google.com/search?q=my-search-term`.
-2. `Regular Expression` - Like pattern, except this is just using a regular expression to match against, giving you greater flexibility. You must escape certain characters like the dots in URLs with backslash characters, e.g. `\.com`
-3. `Exact` - This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using Increment URL or Decrement URL actions and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/2/page=1` and Infy pre-selected the 1, but you wanted to increment the 2 instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/?/page=1` where the `?` can be any number.
+### Saving URLs
+You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types: `Pattern`, `Regular Expression`, and `Exact`.
 
-Important: In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
+#### Pattern
+Matches a URL against *anything* you enter. For example, if you just entered the word `google`, then any URL that has the substring `google` in it will match. For most URLs, you want to be as specific as possible, but trim off some parts of the actual URL you are on so that it will auto-activate on multiple URLs that use the same pattern. Normally, this means trimming off URL parameters like search terms, and just entering the domain followed by a few subdirectories/paths in the URL. For example, if you wanted to save a URL pattern for Google Search, you would want to save `https://www.google.com/search` and not `https://www.google.com/search?q=my-search-term`.
 
-#### Whitelist
+#### Regular Expression
+Save a regular expression for more fine-tuned matching and wildcard matching.
+
+Important: When entering Regular Expressions, you must escape (prepend) the following special characters with a backslash character `\` if you want to match them literally:
+
+`. ? \ ^ $ * + | ( ) [ ] { }`
+
+For example, if you wanted to match `.com` literally you would need to write it as `\.com` and not `.com` because `.` is a special regex character and is assumed to mean "any character" unless you escape it.
+
+##### An Example Regular Expression
+`^https?://www\.example\.com/.*/`
+
+This Example Regular Expression will match any URL that is like `https://www.example.com/*/`.
+
+Here are some notes explaining the regex:
+
+1. The `^` at the beginning indicates the URL must start with `http`
+2. The `?` after the `s` indicates that the preceding `s` character is optional (i.e. `http://` or `https://` would both match)
+3. We escaped the dots in the URL with a backslash character i.e `\.example` and `\.com`
+4. Finally we then used the dot in `.*` as a regex special character (not escaped) so we can use the `.` to mean "any character" followed by the `*` (0 or more "any characters").
+
+Regular Expressions can be some complex stuff! If you need help practicing regular expressions, the following website is very helpful (just make sure you set the Flavor to JavaScript): [https://regex101.com](https://regex101.com)
+
+#### Exact
+This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/2/page=1` and Infy pre-selected the 1, but you wanted to increment the 2 instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/?/page=1` where the `?` can be any number.
+
+##### Save URL Important Reminder
+In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
+
+### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
 ## Supporting Private (Incognito) Windows and Local Files
