@@ -79,8 +79,8 @@ Regular Expressions can be some complex stuff! If you need help practicing regul
 #### Exact
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/2/page=1` and Infy pre-selected the 1, but you wanted to increment the 2 instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/?/page=1` where the `?` can be any number.
 
-##### Save URL Important Reminder
-In order to actually save the URL, you must click the `Yes` in the dialog and then also click the `Accept` Button to finalize the save.
+#### Saving URLs - An Important Reminder
+In order to actually save the URL, you must click the `YES` in the dialog and then also click the `ACCEPT` Button to finalize the save.
 
 ### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
