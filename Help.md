@@ -148,9 +148,10 @@ There are three ways to turn Infy off:
 3. Enter the `Off` keyboard shortcut (See the `Shortcuts` section in the Options)
 
 #### Turning Infy on
-There's two ways to turn Infy back on:
+Likewise, there are three ways to turn Infy back on:
 1. Click the `Accept Button` in the Setup UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
+3. Enter the `Down` keyboard shortcut (See the `Shortcuts` section in the Options)
 
 ## Selector and XPath Rules
 This section describes how to find the Selector or XPath for the `Next Rule`, `Page Element Rule`, or `Button Rule`.
