@@ -72,9 +72,15 @@ Here are some notes explaining the regex:
 1. The `^` at the beginning indicates the URL must start with `http`
 2. The `?` after the `s` indicates that the preceding `s` character is optional (i.e. `http://` or `https://` would both match)
 3. We escaped the dots in the URL with a backslash character so we can match them literally as dots i.e `\.example` and `\.com`
-4. Finally we then used the dot in `.*` as a regex special character (not escaped) so we can use the `.` to mean "any character" followed by the `*` (0 or more "any characters").
+4. Finally we then used the dot in `.*` as a regex special character (not escaped) so we can use the `.` to mean "any character" followed by the `*` (0 or more "any characters")
 
-Regular Expressions can be some complex stuff! If you need help practicing regular expressions, the following website is very helpful (just make sure you set the Flavor to JavaScript): [https://regex101.com](https://regex101.com)
+##### Regular Expression Practice
+Regular Expressions can be some complex stuff! If you need help practicing regular expressions, the following website is very helpful: [https://regex101.com](https://regex101.com).
+
+Here are two important things to keep in mind when using it:
+
+1. Make sure you set the `Flavor` to `ECMAScript (JavaScript)`
+2. Normally, you also need to escape the forward slash `/` character with a `\` (i.e. `https?:\/\/`, but you don't have to escape those forward slash characters in Infy Scroll because Infy uses the [RegExp Constructor](https://javascript.info/regexp-escaping#new-regexp) instead of the [Literal / Slash](https://javascript.info/regexp-escaping#a-slash) method to compile your regular expressions, which doesn't require this character to be escaped
 
 #### Exact
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
