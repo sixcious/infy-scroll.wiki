@@ -2,11 +2,13 @@
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
-***Please, before leaving a low rating or review***, email me at the address below or [open an issue](https://github.com/roysix/infy-scroll/issues) on GitHub. I'll be notified about it immediately and reply to you with a fix as soon as I can!
+***Please, before leaving a low rating or review***, you can:
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/x.png" width="180" valign="bottom">
-<br>
-<br>
+1. [Open an Issue on GitHub](https://github.com/roysix/infy-scroll/issues)
+2. Or email me at <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/x.png" width="180" valign="bottom">
+
+I'll be notified about it immediately and reply to you with a fix as soon as I can!
+
 <br>
 <br>
 <br>
