@@ -7,7 +7,6 @@
 - [Heads up! Infy is already...](#heads-up-infy-is-already-activated)
 - [Turning Infy Off and On](#turning-infy-off-and-on)
 - [Selector and XPath Rules](#selector-and-xpath-rules)
-- [Case Study: pixiv.net](#case-study-pixiv)
 - [Actions](#actions)
 - [Append Modes](#append-modes)
 - [Auto](#auto)
