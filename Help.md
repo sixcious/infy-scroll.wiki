@@ -21,6 +21,43 @@ I'll be notified about it immediately and reply to you with a fix as soon as I c
 <br>
 <br>
 
+## No Toolbar Icon
+After installing Infy, you should see its `Infinity` icon show up on your toolbar. If you aren't seeing the icon show up on your toolbar, please follow these steps (depending on your browser).
+
+##### Chrome
+1. Click the `Puzzle Piece` icon on your toolbar next to the browser's menu
+2. Find the extension in the list and click the `Pin` button
+
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-chrome.png" height="auto" title="Chrome Toolbar">
+
+##### Firefox
+1. From the main `Browser Menu`, click `Customize (Paintbrush Icon)`
+2. You will be taken to a new tab (`Customize Firefox`) containing the `Overflow Menu`, which contains various browser icons and extension icons mixed in
+3. Drag the extension icon to your toolbar
+4. Click the `Done` button
+
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-customize.png" height="auto" title="Firefox Toolbar - Customize">
+<br><br>
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-overflow-menu.png" height="auto" title="Firefox Toolbar - Overflow Menu">
+
+## Supporting Private (Incognito) Windows and Local Files
+If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
+
+##### Chrome
+1. Navigate your browser to `chrome://extensions`
+2. Find **Infy Scroll** in the Extension List and click the **Details** Button
+3. Toggle on `Allow in Incognito` or `Allow access to file URLs`
+
+##### Edge
+1. Navigate your browser to `edge://extensions`
+2. Find **Infy Scroll** in the Extension List and click the **Details** Button
+3. Check `Allow in InPrivate` or `Allow access to file URLs`
+
+##### Firefox
+1. Navigate your browser to `about:addons`
+2. Click **Infy Scroll** and then click the **Details** Tab
+3. Check `Run in Private Windows`
+
 ## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
@@ -92,24 +129,6 @@ In order to actually save the URL, you must click the `YES` in the dialog and th
 
 ### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
-
-## Supporting Private (Incognito) Windows and Local Files
-If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
-
-##### Chrome
-1. Navigate your browser to `chrome://extensions`
-2. Find **Infy Scroll** in the Extension List and click the **Details** Button
-3. Toggle on `Allow in Incognito` or `Allow access to file URLs`
-
-##### Edge
-1. Navigate your browser to `edge://extensions`
-2. Find **Infy Scroll** in the Extension List and click the **Details** Button
-3. Check `Allow in InPrivate` or `Allow access to file URLs`
-
-##### Firefox
-1. Navigate your browser to `about:addons`
-2. Click **Infy Scroll** and then click the **Details** Tab
-3. Check `Run in Private Windows`
 
 ## Images Not Loading
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
