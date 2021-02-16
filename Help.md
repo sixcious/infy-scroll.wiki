@@ -161,11 +161,11 @@ This section describes how to find the Selector or XPath for the `Next Rule`, `P
 #### Using DevTools
 1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter DevTools
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools1.png" height="auto" title="DevTools - Inspect Element">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
 
 2. In DevTools, under `Elements` Right-click the next link HTML element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools2.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
 ##### A Note About Generated Selector and XPath Rules
 You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
