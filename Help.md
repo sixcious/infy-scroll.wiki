@@ -35,6 +35,7 @@ After installing Infy, you should see its `Infinity` icon show up on your toolba
 2. You will be taken to a new tab (`Customize Firefox`) containing the `Overflow Menu`, which contains various browser icons and extension icons mixed in
 3. Drag the extension icon to your toolbar
 4. Click the `Done` button
+5. Note: You may also have to click the `>>` (Overflow Menu Icon) to find the extension and right click it and select `Unpin from Overflow Menu`
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-customize.png" height="auto" title="Firefox Toolbar - Customize">
 <br><br>
