@@ -22,7 +22,7 @@ I'll be notified about it immediately and reply to you with a fix as soon as I c
 <br>
 
 ## No Toolbar Icon
-After installing Infy, you should see its `Infinity` icon show up on your toolbar. If you aren't seeing the icon show up on your toolbar, please follow these steps (depending on your browser).
+After installing Infy, you should see its `Infinity` icon show up on your toolbar. If you aren't seeing it, please follow these steps (depending on your browser).
 
 ##### Chrome
 1. Click the `Puzzle Piece` icon on your toolbar next to the browser's menu
