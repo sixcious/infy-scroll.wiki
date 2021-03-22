@@ -162,20 +162,6 @@ In order to actually save the URL, you must click the `YES` in the dialog and th
 ### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
-## Images Not Loading
-By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
-
-#### The Best Solution - Append Iframe Mode
-Although this is a hassle, for now, the best way to solve this is to change the Append Mode to `Iframe`. This will force each appended page to run its scripts and set the images. If that fixes it, you can then Save the URL so it will auto-activate in Iframe mode the next time you visit.
-
-#### The Next-Best Solution - Append Scripts and Styles
-Normally when Infy appends pages, it strips out the scripts, noscripts, and styles because they are almost never needed and tend to cause problems. However, on some websites, appending these may actually be helpful in fixing missing images. So give this option a try if you don't want to use the Iframe mode.
-
-Just Note: Appending Scripts and Styles will only apply to the following Append Modes: Page and Element.
-
-#### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
-For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe` or append the scripts yourself. For example, there are two scripts already included just for Google Search and Bing Search.
-
 ## "Heads up! Infy is already activated..."
 First, if you find this message annoying, you can disable it from ever showing up again by clicking `Don't show this again` or by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
 
