@@ -2,10 +2,10 @@
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
-***Please, before leaving a low rating or review***, you can:
+Please, before leaving a low rating or review, you can:
 
 1. [Open an Issue on GitHub](https://github.com/roysix/infy-scroll/issues)
-2. Or email me at <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/x.png" width="180" valign="bottom">
+2. Or email me at sixdevelops@gmail.com
 
 I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
@@ -41,35 +41,34 @@ After installing Infy, you should see its `Infinity` icon show up on your toolba
 4. Click the `Done` button
 5. **Note:** If that doesn't work, you may have to click the `>>` (Overflow Menu Icon) to find the extension and right click it and select `Unpin from Overflow Menu`
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-customize.png" height="400px" title="Firefox Toolbar - Customize">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-overflow-menu.png" height="400px" title="Firefox Toolbar - Overflow Menu">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-overflow-menu.png" height="auto" title="Firefox Toolbar - Overflow Menu">
 
 ## Missing Images and Broken HTML
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will almost only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/images-not-loading.png" height="400px" title="Images Not Loading">
+Here's an example:
 
-#### The Best Solution - Scripts and Styles
-Normally when Infy appends pages, it strips out the scripts, noscripts, and styles because they are almost never needed and tend to cause problems. However, on some websites, appending these may actually be helpful in fixing missing images. So give these settings a try first.
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/images-not-loading.png" height="auto" title="Images Not Loading">
 
-The Scripts and Styles settings can fix missing images and broken HTML. Try each one of these settings one at a time (separately):
+### The Best Solution - Scripts and Styles
+The Scripts and Styles settings can be accessed by clicking the `</> Button` in the bottom-right corner of Infy's Window. These settings can help fix missing images and broken HTML.
 
-1. Fix lazily loaded images and media (Automatically will work most of the time)
-2. Append each page's scripts (JavaScript)
+Try each one of these settings one at a time (separately):
+1. `Fix lazily loaded images and media` (`Automatically` will work most of the time)
+2. `Append each page's scripts (JavaScript)`
 
-The Append each page's styles (CSS) option is almost never needed, so you can ignore that setting.
+(The `Append each page's styles (CSS)` option is almost never needed, so you can ignore that setting.)
 
-Just Note: Script and Style changes will only take effect on the next page that is appended. You can save the URL so that Infy will auto-activate with the setting on the next time you reload the page.
+**Just Note:** Script and Style changes will only take effect on the **next page** that is appended. You can `Save` the URL so that Infy will auto-activate with the setting on the next time you reload the page.
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/scripts-and-styles.png" height="400px" title="Scripts and Styles">
+<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/scripts-and-styles.png" height="auto" title="Scripts and Styles">
 
-#### The Next-Best Solution - Iframe and Hybrid Iframe Modes
+### The Next-Best Solution - Iframe and Hybrid Iframe Modes
 If the Scripts and Styles settings didn't help, the next best solutioln is to change the Append Mode to `Iframe` or `Hybrid Iframe` (if in Append Element mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/iframe-and-hybrid-iframe.png" height="400px" title="Iframe and Hybrid Iframe">
 
-#### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
+### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
 For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe` or append the scripts yourself. For example, there are two scripts already included just for Google Search and Bing Search.
 
 ## Supporting Private (Incognito) Windows and Local Files
