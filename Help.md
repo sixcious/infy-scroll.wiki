@@ -122,7 +122,14 @@ If there's a website that's not supported by the AutoPagerize Database, or if yo
 You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types: `Pattern`, `Regular Expression`, and `Exact`.
 
 #### Pattern
-Matches a URL against *anything* you enter. For example, if you just entered the word `google`, then any URL that has the substring `google` in it will match. For most URLs, you want to be as specific as possible, but trim off some parts of the actual URL you are on so that it will auto-activate on multiple URLs that use the same pattern. Normally, this means trimming off URL parameters like search terms, and just entering the domain followed by a few subdirectories/paths in the URL. For example, if you wanted to save a URL pattern for Google Search, you would want to save `https://www.google.com/search` and not `https://www.google.com/search?q=my-search-term`.
+Saving a Pattern lets you match multiple URLs easily in two ways:
+
+1. As `Substring Patterns`
+2. Or as `Wildcard Patterns`
+
+For example, you could save a `Substring Pattern` like `www.example.com/pictures/` to match all URLs that have the characters `www.example.com/pictures/` included anywhere in them (hence, as a substring). This allows you to easily shorten a URL to match multiple URLs. For example, say you're on `https://www.google.com/search?q=my-cool-search-term`. You could shorten the URL to the substring `https://www.google.com/search?` to match all Google Search URLs.
+
+If you include at least one `*` character, your pattern will be treated as a `Wildcard Pattern.` For example, you could save a `Wildcard Pattern` like `*www.example.com/*/*` to match both `https://www.example.com/pictures/` and `https://www.example.com/videos/`.
 
 #### Regular Expression
 Save a regular expression for more fine-tuned matching and wildcard matching.
