@@ -67,7 +67,7 @@ The `Append each page's styles (CSS)` option is almost never needed, so you can 
 If the Scripts and Styles settings didn't help, the next best solution is to change the Append Mode to `Iframe` or `Hybrid Iframe` (if already on `Element` mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
 ### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
-For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to change the Append Mode to `Iframe` or append the scripts yourself. For example, there are two scripts already included just for Google Search and Bing Search.
+For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to go into `Scripts and Styles` or change the Append Mode to `Iframe` yourself. For example, there are two scripts already included just for Google Search and Bing Search.
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -106,8 +106,11 @@ When you have the `Auto-activate` checkbox checked, you'll have a `Database Blac
 When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. **This lets you disallow all Database URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on.** This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `www.google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
 #### Example Blacklist/Whitelist URLs
-1. `www.google.com/search` - This `Pattern` will disallow (or allow) any URL that has the substring `www.google.com/search` in it
-2. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, gives a more fine-tuned restriction of the above Pattern
+1. `www.google.com/search` - This `Substring Pattern` will disallow (or allow) any URL that has the substring `www.google.com/search` in it
+2. `*google.com/*` - This `Wildcard Pattern` is a more general form of the above
+3. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, gives a more fine-tuned restriction of the above Patterns
+4. `"https://www.google.com/search?q=this-exact-url"` - This `Exact` URL, as indicated by the surrounding `"` characters, will only match this one (single) URL
+5. `(^https?://.)` - This `Database` URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
 
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
