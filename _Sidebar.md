@@ -4,6 +4,7 @@
 - [Private Windows Local Files](https://github.com/roysix/infy-scroll/wiki/Help#supporting-private-incognito-windows-and-local-files)
 - [Getting Started](https://github.com/roysix/infy-scroll/wiki/Help#getting-started)
 - [AutoPagerize Database](https://github.com/roysix/infy-scroll/wiki/Help#setting-up-the-autopagerize-database)
+- [Contributing to the AP DB](https://github.com/roysix/infy-scroll/wiki/Help#contributing-to-the-autopagerize-database)
 - [Saving URLs](https://github.com/roysix/infy-scroll/wiki/Help#saving-your-first-urls)
 - [Heads up! Infy is already...](https://github.com/roysix/infy-scroll/wiki/Help#heads-up-infy-is-already-activated)
 - [Turning Infy Off and On](https://github.com/roysix/infy-scroll/wiki/Help#turning-infy-off-and-on)
