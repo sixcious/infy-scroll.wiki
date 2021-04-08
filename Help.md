@@ -54,7 +54,7 @@ Here's an example:
 The `Scripts and Styles` settings can help fix missing images and broken HTML. Click the `</> Button` in the bottom-right corner of Infy's Window to access these settings.
 
 Try each one of these settings one at a time (separately):
-1. `Fix lazily loaded images and media (Automatically)`
+1. `Fix lazily loaded images and media (Automatically or Manually)`
 2. `Append each page's scripts (JavaScript)`
 
 The `Append each page's styles (CSS)` option is almost never needed, so you can ignore that setting.
@@ -63,11 +63,11 @@ The `Append each page's styles (CSS)` option is almost never needed, so you can 
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/scripts-and-styles.png" height="auto" title="Scripts and Styles">
 
-### The Next-Best Solution - Iframe and Hybrid Iframe Modes
-If the Scripts and Styles settings didn't help, the next best solution is to change the Append Mode to `Iframe` or `Hybrid Iframe` (if already on `Element` mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
+### The Next-Best Solution - Iframe and Element Iframe Modes
+If the Scripts and Styles settings didn't help, the next best solution is to change the Append Mode to `Iframe` or `Element Iframe` (if already on `Element` mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
 ### Introducing Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
-For some popular websites, Infy has some `Custom Scripts` built into it (unique only to Infy Scroll) that will fix the images so you don't have to go into `Scripts and Styles` or change the Append Mode to `Iframe` yourself. For example, there are two scripts already included just for Google Search and Bing Search.
+For some popular websites, Infy has some `Custom Scripts` built into it that will fix the images so you don't have to go into `Scripts and Styles` or change the Append Mode to `Iframe` yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search.
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -114,6 +114,11 @@ When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database W
 
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
+
+## Contributing to the AutoPagerize Database
+The AP Database is located at: [http://wedata.net/databases/AutoPagerize/items](http://wedata.net/databases/AutoPagerize/items).
+
+Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. If you know a little XPath and would like to help out, please do email me at the address at the top of this page and I can send you a link to a provider where you can register. I hope you'll consider it!
 
 ## Saving Your First URLs
 If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs always have higher priority over Database URLs.
