@@ -115,10 +115,18 @@ The AP Database is located at: [http://wedata.net/databases/AutoPagerize/items](
 Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. If you know a little XPath and would like to help out, please do email me at the address at the top of this page and I can send you a link to a provider where you can register. I hope you'll consider it!
 
 ## Saving Your First URLs
-If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs always have higher priority over Database URLs.
+If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs.
 
 ### Saving URLs
-You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window. You can then enter the URL to save, and choose between three types: `Pattern`, `Regular Expression`, and `Exact`.
+You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window.
+
+You can then enter the URL to save, and choose between three types:
+1. `Pattern`
+2. `Regular Expression`
+3. `Exact`
+
+#### Saving URLs - An Important Reminder
+In order to actually save the URL, you must click the `YES` in the dialog and then also click the `ACCEPT` Button in the UI Window to finalize the save.
 
 #### Pattern
 Saving a Pattern lets you match multiple URLs easily in two ways:
@@ -161,9 +169,6 @@ Here are two important things to keep in mind when using it:
 
 #### Exact
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
-
-#### Saving URLs - An Important Reminder
-In order to actually save the URL, you must click the `YES` in the dialog and then also click the `ACCEPT` Button to finalize the save.
 
 ### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
