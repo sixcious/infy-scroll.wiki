@@ -370,9 +370,9 @@ This mode can also be useful when you are viewing images on your computer locall
 ## Custom Scripts (JavaScript)
 Sometimes you might want to execute custom JavaScript code when Infy appends a new page. For example, you may want to write custom code that fixes missing images.
 
-There's three ways to write a custom script:
+There's three ways to write a custom script.
 
-### Built-in Custom Scripts (TBD?)
+### Built-in Custom Scripts (TBD)
 The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, we are currently taking a wait-and-see approach to see if they will permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
 
 ### Custom Events (Coming Soon)
@@ -409,7 +409,7 @@ Since "built-in" scripts are not currently possible, you'll need to write your c
 
 From simplest to complex:
 1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code
-2. Add a new user script via a User Script Manager extension like `ViolentMonkey` or `TamperMonkey`
+2. Add a new user script via a User Script Manager extension like `Violentmonkey` or `Tampermonkey`
 3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll
 
 ## Auto
