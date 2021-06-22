@@ -272,6 +272,21 @@ Need to follow the Previous Link instead? You can change the `Link Type` from Ne
 3. In Developer Tools, under `Elements` Right-click the HTML link element you found
 4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
+
+#### Next Prev Link Algorithm (Rules and Keywords)
+Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
+
+#### An Example
+For example, say Infy found the next link using the rule initially (on page 1), and then fails to find the next link using the rule on page 2. Infy **won't** fall back on the keywords in that situation and will give up. **In other words, Infy will only try using Keywords if it failed to find the next page the very first time on page 1** (but it will continue to keep using the keywords on subsequent pages since it knows it failed to do it using the rule on page 1).
+
+After spending several hours testing several websites, I found this strategy to hit that "just right" Goldilocks approach and keep it from being too aggressive.
+
+#### Database URLs
+This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
+
+#### Overriding The Algorithm
+That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
+
 ## Increment URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
 
@@ -352,19 +367,50 @@ In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and app
 #### Viewing Local Media Files
 This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](#supporting-private-incognito-windows-and-local-files) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
-## Next Prev Link Algorithm (Rules and Keywords)
-Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
+## Custom Scripts (JavaScript)
+Sometimes you might want to execute custom JavaScript code when Infy appends a new page. For example, you may want to write custom code that fixes missing images.
 
-#### An Example
-For example, say Infy found the next link using the rule initially (on page 1), and then fails to find the next link using the rule on page 2. Infy **won't** fall back on the keywords in that situation and will give up. **In other words, Infy will only try using Keywords if it failed to find the next page the very first time on page 1** (but it will continue to keep using the keywords on subsequent pages since it knows it failed to do it using the rule on page 1).
+There's three ways to write a custom script:
 
-After spending several hours testing several websites, I found this strategy to hit that "just right" Goldilocks approach and keep it from being too aggressive.
+### Built-in Custom Scripts (TBD?)
+The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, we are currently taking a wait-and-see approach to see if they will permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
 
-#### Database URLs
-This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
+### Custom Events (Coming Soon)
+It's possible to write a custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several custom events like `AutoPagerize_DOMNodeInserted`. Currently, custom events aren't implemented in Infy Scroll, but once they are, they will be documented here with an example on how to use them.
 
-#### Overriding The Algorithm
-That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
+### MutationObserver
+Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
+
+This is a bit of a generic and rough example, but here's an outline to start with:
+
+```
+// 1. Create the MutationObserver
+const observer = new MutationObserver(callback);
+
+// 2. Create the callback function the MutationObserver will call
+function callback(mutations, observer) {
+  for (const mutation of mutations) {
+    if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
+      const node = mutation.target;
+      // Do something with this node and/or its child nodes e.g. change all the child images to have an opacity of 0.5:
+      node.querySelectorAll("img").forEach(img => {
+        img.style.opacity = "0.5";
+      });
+    }
+  }
+}
+
+// 3. Start observing the document
+observer.observe(document.body, { childList: true, subtree: true });
+```
+
+### Executing External Custom Scripts
+Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
+
+From simplest to complex:
+1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code
+2. Add a new user script via a User Script Manager extension like `ViolentMonkey` or `TamperMonkey`
+3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll
 
 ## Auto
 Toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
