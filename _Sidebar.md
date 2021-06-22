@@ -11,6 +11,7 @@
 - [Selector and XPath Rules](https://github.com/roysix/infy-scroll/wiki/Help#selector-and-xpath-rules)
 - [Actions](https://github.com/roysix/infy-scroll/wiki/Help#actions)
 - [Append Modes](https://github.com/roysix/infy-scroll/wiki/Help#append-modes)
+- [Custom Scripts (JavaScript)](https://github.com/roysix/infy-scroll/wiki/Help#custom-scripts-javascript)
 - [Auto](https://github.com/roysix/infy-scroll/wiki/Help#auto)
 - [Multi Incrementing](https://github.com/roysix/infy-scroll/wiki/Help#multi-incrementing)
 - [Date Time Incrementing](https://github.com/roysix/infy-scroll/wiki/Help#date-time-incrementing)
