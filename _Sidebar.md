@@ -3,7 +3,6 @@
 - [Missing Images](https://github.com/roysix/infy-scroll/wiki/Help#missing-images-and-broken-html)
 - [Getting Started](https://github.com/roysix/infy-scroll/wiki/Help#getting-started)
 - [AutoPagerize Database](https://github.com/roysix/infy-scroll/wiki/Help#setting-up-the-autopagerize-database)
-- [Contributing to the AP DB](https://github.com/roysix/infy-scroll/wiki/Help#contributing-to-the-autopagerize-database)
 - [Saving URLs](https://github.com/roysix/infy-scroll/wiki/Help#saving-your-first-urls)
 - [Private Windows Local Files](https://github.com/roysix/infy-scroll/wiki/Help#supporting-private-incognito-windows-and-local-files)
 - [Heads up! Infy is already...](https://github.com/roysix/infy-scroll/wiki/Help#heads-up-infy-is-already-activated)
