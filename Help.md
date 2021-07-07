@@ -439,20 +439,18 @@ Select the **same** part multiple times, but change the interval each time befor
 #### Multi-Simultaneous Incrementing
 This will increment all the parts of the URL simultaneously. A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click (the `S` labeled buttons do not apply to Infy Scroll; the `Down` and `Up` buttons will assume you are doing a simultaneous increment).
 
-**Example**
-
-`https://www.example.com/1/1/1`
+##### Multi-Simultaneous Incrementing Example
+URL: `https://www.example.com/1/1/1`
 
 If you start on the above URL and selected all three 1s to increment, the next page will go to `https://www.example.com/2/2/2`.
 
 #### Multi-Range Incrementing
 The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO.
 
-**Example**
+##### Multi-Range Incrementing Example
+URL: `https://www.example.com/1/1/1`
 
-`https://www.example.com/1/1/1`
-
-Say you want to increment all three of the `1`s in this URL in different ranges (2, 3, 4 from left to right).
+Say you want to increment all three of the `1`s in the above URL in different ranges (2, 3, 4 from left to right).
 First, you would edit the URL to be:
 
 `https://www.example.com/[1-2]/[1-3]/[1-4]`
@@ -566,7 +564,8 @@ You may notice a minor delay (~1 second) when incrementing with error skipping d
 You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, it will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
 #### Error Skipping: An Important Note!
-Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
+1. You must have `Enhanced Mode` enabled in the `Options` to use Error Skipping (Does not apply to Infy Scroll)
+2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
 
 ## Shuffle URLs
 In the `Increment URL` Action settings, click the `red crossed-arrows` icon to turn this mode on.
