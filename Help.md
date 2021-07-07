@@ -417,44 +417,45 @@ Toggle on `AUTO` in the bottom-left area of the Window to start an auto-appendin
 
 `Times` is the number of Pages you want appended. `Seconds` refers to how long it will wait on the page before appending the next page. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere between `2` and `5` is a good starting point for most websites.
 
-Infy can also perform a little `Slideshow Mode` and scroll down to each page automatically and repeat from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
+You can also enable the `Auto Repeat/Slideshow` checkbox and scroll down to each page automatically and repeat from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
 
 If `Show times left` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
 Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you have `Debug Mode` enabled in the Options).
 
 ## Multi Incrementing
-Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)!
-Select the part as normal and optionally adjust the interval or base, then click the Multi `+++` button near Selection.
-Repeat for each additional part, then click Accept.
-You'll then see a new set of color-coded Increment Decrement buttons allowing you to increment just that one part or simultaneously increment all parts.
+Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)! Select the part as normal and optionally adjust the interval or base, then click the Multi `+++` button near Selection. Repeat for each additional part, then click `ACCEPT`. You'll then see a new set of color-coded Increment Decrement buttons allowing you to increment just that one part or simultaneously increment all parts.
 
 Note: You can always reset the multi parts by just clicking on the `+++` button again (after three parts have been selected).
 
 Here are some of the neat things you can do with Multi:
 
-#### Multi Selections (Most Common)
-This is the most common use for multi.
-Select the different parts in the URL to increment and you will have a set of + - buttons for each selection.
+#### Multi Selections (Does not apply to Infy Scroll)
+This is the most common use for multi. Select the different parts in the URL to increment and you will have a set of + - buttons for each selection.
 Each pair of buttons will be labeled  by a `1`, `2`, or `3` depending on the order of your selections.
 
-#### Multi Intervals
+#### Multi Intervals (Does not apply to Infy Scroll)
 Select the **same** part multiple times, but change the interval each time before clicking the `+++` button. This will let you have multiple buttons that can increment/decrement the selection by different amounts (e.g. a +1 Button, a +10 Button, and a +100 button)!
 
 #### Multi-Simultaneous Incrementing
-A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click.
-If you use Multi with AUTO or the Toolkit or use your regular Increment/Decrement shortcuts, by default all the parts will be incremented simultaneously as well!
-
-#### Multi-Range Incrementing
-The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO and the Toolkit.
+This will increment all the parts of the URL simultaneously. A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click (the `S` labeled buttons do not apply to Infy Scroll; the `Down` and `Up` buttons will assume you are doing a simultaneous increment).
 
 **Example**
 
-`https://www.google.com/1/1/1`
+`https://www.example.com/1/1/1`
+
+If you start on the above URL and selected all three 1s to increment, the next page will go to `https://www.example.com/2/2/2`.
+
+#### Multi-Range Incrementing
+The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO.
+
+**Example**
+
+`https://www.example.com/1/1/1`
 
 Say you want to increment all three of the `1`s in this URL in different ranges (2, 3, 4 from left to right).
 First, you would edit the URL to be:
 
-`https://www.google.com/[1-2]/[1-3]/[1-4]`
+`https://www.example.com/[1-2]/[1-3]/[1-4]`
 
 Note that the format is `[selection-times]` (using `[]` bracket characters).
 This way you can even use this with non-number objects like dates and custom bases.
@@ -463,7 +464,7 @@ For example, a date could be edited to be `[12/25/2018-7]` and would start at 12
 Next, you would highlight and select each part fully (e.g. `[1-2]`) and click on the `+++` button one by one.
 Note that you must finish all your edits to the URL and then start to click the `+++` button to do your selections (do not edit, click, edit, click ...).
 Note also that your selections' order matters. You usually want to select them in left-to-right order.
-This will perform a compounded increment, such that it starts from 1/1/1 and ends at 2/3/4, performing 2 * 3 * 4 = 24 total increments:
+This will perform a compounded increment, such that it starts from `1/1/1`, and goes to `1/1/2`, `1/1/3`, `1/1/4`, `1/2/1`, ... and finally ends at `2/3/4`, performing 2 * 3 * 4 = 24 total increments:
 
     1/1/1 1/1/2 1/1/3 1/1/4
 
@@ -478,8 +479,8 @@ This will perform a compounded increment, such that it starts from 1/1/1 and end
     2/3/1 2/3/2 2/3/3 2/3/4
 
 
-
-You can use Multi Incrementing with AUTO and the Toolkit to generate links or open tabs. In these modes, it will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
+#### Multi + Auto
+You can use Multi Incrementing with AUTO as well. It will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
 
 ## Date Time Incrementing
 Increment dates and times in URLs by changing the `Base` to `Date Time` and providing a date format that is based on the selection!
@@ -562,34 +563,34 @@ This checks if the next URL will return an HTTP error code (like 404) and increm
 You may notice a minor delay (~1 second) when incrementing with error skipping due to the time it takes to wait for a response from a server.
 
 #### An Error-Skipping Example
-You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, the extension will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
+You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, it will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
 #### Error Skipping: An Important Note!
-1. You **must** have Enhanced Mode enabled in the Options to use Error Skipping
-2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
+Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
 
 ## Shuffle URLs
-Click the `red crossed-arrows` icon in the upper-right area of the Popup to turn this mode on.
-You can turn on Shuffle in Normal, Auto, or Toolkit modes (Shuffle does not work when using Next Prev actions).
+In the `Increment URL` Action settings, click the `red crossed-arrows` icon to turn this mode on.
+You can enable Shuffling with `AUTO` toggled on as well, but note that Shuffle only works when using the `Increment URL` Action (i.e. you can't shuffle next links).
 
-Think of this feature like how you would shuffle a deck of cards.
-It shuffles the URLs you'll see next.
-For example, say you start Auto Incrementing at page=1 with a `Times` of `9`; every page from page=2 to page=10 will be shuffled randomly and you will be guaranteed to see each page only once -- just in a random order.
+Think of this feature like how you would shuffle a deck of cards. It shuffles the URLs you'll see next. For example, say you start Auto Incrementing at page=1 with a `Times` of `9`; every page from page=2 to page=10 will be shuffled randomly and you will be guaranteed to see each page only once -- just in a random order.
+
 Here's an example:
 
     page=5,4,9,10,7,2,8,3,6
 
 Please note that the starting URL (page=1) is not included in the shuffled array; just the incremented URLs.
-You can also turn on `Auto Repeat` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
+
+You can also turn on `Auto Repeat/Slideshow` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
 
 Also, you can adjust the `Shuffle Limit` in the Options to set a max upper bound in Normal Incrementing mode, which will apply in both directions.
-For example, a `Shuffle Limit` of `1000` means Infy will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
-In Auto or Toolkit modes, the shuffle limit value is not used since it is simply the Auto `Times` or Toolkit `Quantity` (see the above Auto example).
+For example, a `Shuffle Limit` of `1000` means it will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
 
-Infy uses the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm) to perform the shuffling in an extremely efficient *O(n)* time.
+In Auto mode, the shuffle limit value is not used since it is simply the Auto `Times` value you set (see the above Auto example).
+
+We use the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm) to perform the shuffling in an extremely efficient *O(n)* time.
 
 ## Bases and Custom Bases
-Bases are the "types" of numbers we can increment. Think of them like different alphabets. Infy can increment all sorts of bases, even your own made-up custom ones. :)
+Bases are the "types" of numbers we can increment. Think of them like different alphabets. You can increment all sorts of bases, even your own made-up custom ones. :)
 
 Some common bases are:
 - 2 Binary - 0s and 1s
@@ -619,11 +620,11 @@ Say you have defined a 5-character custom `Alphabet` of `aB!9?`. This is how it 
     
 Here are some common bases you can copy/paste into the `Alphabet` input:
 
-Base 62  
+##### Base 62
 `0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
 
-Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)  
+##### Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
 
-Base 64 (Modified URL Friendly -_ Version Without = Padding)  
+##### Base 64 (Modified URL Friendly -_ Version Without = Padding)
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
