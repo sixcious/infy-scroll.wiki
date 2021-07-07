@@ -109,7 +109,7 @@ Here's a selected list of the Generic Database URL Patterns you may want to excl
 #### Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
 
-## Contributing to the AutoPagerize Database
+#### Contributing to the AutoPagerize Database
 The AP Database is located at: [http://wedata.net/databases/AutoPagerize/items](http://wedata.net/databases/AutoPagerize/items).
 
 Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. If you know a little XPath and would like to help out, please do email me at the address at the top of this page and I can send you a link to a provider where you can register. I hope you'll consider it!
