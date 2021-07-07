@@ -439,7 +439,7 @@ Select the **same** part multiple times, but change the interval each time befor
 #### Multi-Simultaneous Incrementing
 This will increment all the parts of the URL simultaneously. A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click (the `S` labeled buttons do not apply to Infy Scroll; the `Down` and `Up` buttons will assume you are doing a simultaneous increment).
 
-##### Multi-Simultaneous Incrementing Example
+_Example_
 URL: `https://www.example.com/1/1/1`
 
 If you start on the above URL and selected all three 1s to increment, the next page will go to `https://www.example.com/2/2/2`.
@@ -447,7 +447,7 @@ If you start on the above URL and selected all three 1s to increment, the next p
 #### Multi-Range Incrementing
 The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO.
 
-##### Multi-Range Incrementing Example
+_Example_
 URL: `https://www.example.com/1/1/1`
 
 Say you want to increment all three of the `1`s in the above URL in different ranges (2, 3, 4 from left to right).
