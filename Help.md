@@ -46,10 +46,10 @@ After installing Infy, you should see its `Infinity` icon show up on your toolba
 ## Getting Started
 The first couple things you will want to do after adding Infy are to:
 1. Setup the AutoPagerize Database
-2. Save a few URLs **(Optional)**
+2. Learn how to Save a few URLs **(Optional)**
 3. Allow Access to Incognito/Private Windows or Local File Access **(Optional)**
 
-## Setting Up the AutoPagerize Database
+## AutoPagerize Database
 After you install Infy, it should automatically download the AutoPagerize Database, allowing it to work out of the box on thousands of websites. You can then proceed to setting the single-most important setting in Infy:
 
 #### The Most Important Setting: "Auto-activate on all Database URLs"
@@ -164,8 +164,8 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
-### Appending Local HTML Files (using Append Page or Element)
-In addition to appending local media files on your computer, it's also technically possible to load local HTML files, but you need to tell your browser it's OK. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
+### Appending Local HTML Files
+In addition to appending local media files on your computer, it's also technically possible to load local HTML files (using the Append `Page` or `Element` Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
 
 So, the way you tell your browser to disable the security constraint is:
 
