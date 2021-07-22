@@ -5,7 +5,7 @@
 - [Saving URLs](https://github.com/roysix/infy-scroll/wiki/Help#saving-urls)
 - [Private Windows Local Files](https://github.com/roysix/infy-scroll/wiki/Help#supporting-private-incognito-windows-and-local-files)
 - [Heads up! Infy is already...](https://github.com/roysix/infy-scroll/wiki/Help#heads-up-infy-is-already-activated)
-- [Turning Infy Off and On](https://github.com/roysix/infy-scroll/wiki/Help#turning-infy-off-and-on)
+- [Turning Infy On and Off](https://github.com/roysix/infy-scroll/wiki/Help#turning-infy-on-and-off)
 - [Selector and XPath Rules](https://github.com/roysix/infy-scroll/wiki/Help#selector-and-xpath-rules)
 - [Actions](https://github.com/roysix/infy-scroll/wiki/Help#actions)
 - [Append Modes](https://github.com/roysix/infy-scroll/wiki/Help#append-modes)
