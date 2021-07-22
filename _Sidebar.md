@@ -9,7 +9,7 @@
 - [Selector and XPath Rules](https://github.com/roysix/infy-scroll/wiki/Help#selector-and-xpath-rules)
 - [Actions](https://github.com/roysix/infy-scroll/wiki/Help#actions)
 - [Append Modes](https://github.com/roysix/infy-scroll/wiki/Help#append-modes)
-- [Case Study Example](https://github.com/roysix/infy-scroll/wiki/Help#case-study-example)
+- [Example Website](https://github.com/roysix/infy-scroll/wiki/Help#example-website)
 - [Blank Pages](https://github.com/roysix/infy-scroll/wiki/Help#blank-pages)
 - [Missing Images](https://github.com/roysix/infy-scroll/wiki/Help#missing-images)
 - [Custom Scripts (JavaScript)](https://github.com/roysix/infy-scroll/wiki/Help#custom-scripts-javascript)
