@@ -192,13 +192,13 @@ When you turn Infy off, **Infy sends a message to all other tabs telling them to
 ##### Turning Infy Off - Important Note 2
 When you turn Infy off, it will still "remember" its current state of what you were doing on that page. So when you try turning it back on, it will pick up right where you last left off on the last page (except in the case of AUTO)! So, don't be scared of that Red Turn Off Button, and use it when you need to.
 
-#### Turning Infy off
+#### Turning Infy Off
 There are three ways to turn Infy off:
 1. Click the `Red Turn Off Button` in the Button Controls UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
 3. Enter the `Off` keyboard shortcut (See the `Shortcuts` section in the Options)
 
-#### Turning Infy on
+#### Turning Infy On
 Likewise, there are three ways to turn Infy back on:
 1. Click the `Accept Button` in the Setup UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
