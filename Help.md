@@ -183,7 +183,7 @@ That said, the extension will always allow you to click Accept again and make th
 
 If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will need to first click the `Red Turn Off Button` in the Controls UI. This will turn off Infy so it won't auto-activate when you refresh the page, allowing you to start with a "clean slate" and make your changes.
 
-## Turning Infy off and on
+## Turning Infy On and Off
 Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to, without having to delete your saves or uncheck the Database Auto-activate checkbox.
 
 ##### Turning Infy Off - Important Note 1
@@ -359,7 +359,7 @@ In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and app
 #### Viewing Local Media Files
 This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](#supporting-private-incognito-windows-and-local-files) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
-## Missing Images and Broken HTML
+## Missing Images
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. This will usually only happen when the Append Mode is either `Element (AutoPagerize)` or `Page`.
 
 Here's an example:
@@ -382,11 +382,17 @@ The `Append each page's styles (CSS)` option is almost never needed, so you can 
 ### The Next-Best Solution - Iframe and Element Iframe Modes
 If the Scripts and Styles settings didn't help, the next best solution is to change the Append Mode to `Iframe` or `Element Iframe` (if already on `Element` mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
-### Infy's Custom Scripts - An Attempt to Fix Broken Images So You Don't Have To
+### Infy's Custom Scripts - An Attempt to Fix Missing Images So You Don't Have To
 For some popular websites, Infy has some `Custom Scripts` built into it that will fix the images so you don't have to go into `Scripts and Styles` or change the Append Mode to `Iframe` yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search. If you wish, you can disable these scripts in Infy's Options Page under the `Extra` section.
 
+## Blank Pages
+.
+
+## Case Study
+.
+
 ## Custom Scripts (JavaScript)
-Sometimes you might want to execute custom JavaScript code when Infy appends a new page. For example, you may want to write custom code that fixes missing images.
+Sometimes you might want to execute custom JavaScript code when Infy appends a new page. For example, you may want to write custom code that fixes missing images or manipulate elements that are being appended to each page.
 
 There's three ways to write a custom script.
 
