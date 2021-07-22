@@ -232,9 +232,16 @@ Likewise, there are three ways to turn Infy back on:
 3. Enter the `Down` keyboard shortcut (See the `Shortcuts` section in the Options)
 
 ## Selector and XPath Rules
-This section describes how to find the Selector or XPath for the `Next Rule`, `Page Element Rule`, or `Button Rule`.
+Selector and XPath rules let you tell Infy how to find an element on the page (such as a Next Link).
+
+You can specify rules to find the following elelments in Infy:
+1. The Next Link Action's `Next Rule` (or `Prev Rule`)
+2. The Element Append Mode's `Page Element Rule`
+3. The Click Button Action's `Button Rule`
 
 #### Using DevTools
+Your Browser comes equipped with a neat little toolkit called DevTools, which allows you to generate Selector and XPath rules. Here's how to use it:
+
 1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter DevTools
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
@@ -323,6 +330,14 @@ Both Page and Iframe modes are similar and will append the full page (including 
 ## Iframe
 As mentioned, Iframe mode is similar to Page mode and appends the full page. The difference is that the Iframe mode wraps *each* page in an [Inline Frame](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). This puts each page in its own separate "environment" so that styles and scripts work properly for each appended page. The net effect is that this will *usually* help keep the HTML or images from breaking, but it will run a bit slower and consume more memory. If you notice broken HTML or images when using Page mode, you should try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
+#### Iframe Height Wait
+This setting is unique to Iframes only. What this does is it will wait and calculate the iframe page's height after waiting the specified milliseconds. This is needed because when Infy creates and appends the iframe, it needs to manually give it a height at that time. The issue is that, sometimes, the full height isn't totally known at append-time because some content hasn't fully loaded yet at the bottom of the iframe (think lazily loaded images that you haven't yet scrolled to). So, setting a value like 3000 ms (3 seconds), will let Infy calculate the height again and prevent content from appearing cropped (or cutoff) at the bottom.
+
+So why not always just set this to a really high value? Unfortunately, there are instances where we don't want to calculate the height after the initial append time (or 0 ms), because sometimes the website fools us into thinking there is a lot more height when there isn't. The end result is you get a page that ends up having a lot more blank space. So, only set the Iframe Height Wait if you need to (you see pages being cutoff).
+
+#### Sites that don't support Iframes
+Some websites unfortunately won't work in Iframe mode. Infy will let you know by displaying a message in red on the bottom of the page if this is the case. This is almost always because they cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`, which is generally safe. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. If there is demand for it, I can create such an extension as well.
+
 #### A Quirk About Iframe Mode (Clicking Links):
 If you click a link from one of the appended pages in Iframe mode, that one single appended page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing won't refresh**, so you'll still be able to scroll back up and down and view more appended pages.
 
@@ -351,6 +366,11 @@ On Safebooru, we'd like to append just the thumbnail image elements. Following t
 We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` (Selector) or `/*` (XPath) to the parent rule and get our final page element rule:
 - Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
 - Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
+
+##### Element Iframe
+The Element Iframe Checkbox lets you append the specific elements in an iframe. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
+
+Just remember that you may want to set the Iframe `Height Wait` value if you notice content that appears cropped or cut-off. This setting is found under the Iframe Append Mode. Simply change to the Iframe Append Mode, adjust the Height Wait value, then switch back to the Element Append Mode, and the setting will take effect.
 
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
