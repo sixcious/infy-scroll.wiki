@@ -302,13 +302,13 @@ Both Page and Iframe modes are similar and will append the full page (including 
 ## Iframe
 As mentioned, Iframe mode is similar to Page mode and appends the full page. The difference is that the Iframe mode wraps *each* page in an [Inline Frame](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). This puts each page in its own separate "environment" so that styles and scripts work properly for each appended page. The net effect is that this will *usually* help keep the HTML or images from breaking, but it will run a bit slower and consume more memory. If you notice broken HTML or images when using Page mode, you should try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
+#### Wrapping Page 1 in an Iframe
+This setting is useful on some websites where there may be a sticky header or nav bar that keeps following you as you scroll the page. Wrapping Page 1 in an Iframe will encapsulate it so that Page 1 will not affect the other appended pages as you scroll. Note though that this setting will only work if Infy hasn't yet been enabled ("ON") on the page, so you may need to turn it off and then refresh the page first before enabling it.
+
 #### Iframe Height Wait
 This setting is unique to Iframes only. What this does is it will wait and calculate the iframe page's height after waiting the specified milliseconds. This is needed because when Infy creates and appends the iframe, it needs to manually give it a height at that time. The issue is that, sometimes, the full height isn't totally known at append-time because some content hasn't fully loaded yet at the bottom of the iframe (think lazily loaded images that you haven't yet scrolled to). So, setting a value like 3000 ms (3 seconds), will let Infy calculate the height again and prevent content from appearing cropped (or cutoff) at the bottom.
 
 So why not always just set this to a really high value? Unfortunately, there are instances where we don't want to calculate the height after the initial append time (or 0 ms), because on some websites, calculating the height later on sometimes produces a bigger and bigger value. The end result is you get a page that ends up having a lot more blank/white space. So, only set the Iframe Height Wait if you need to and if you see pages are being cropped (or cutoff).
-
-#### Sites that don't support Iframes
-Some websites unfortunately won't work in Iframe mode. Infy will let you know by displaying a message in red on the bottom of the page if this is the case. This is almost always because they cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`, which is generally safe. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. If there is demand for it, I can create such an extension as well.
 
 #### A Quirk About Iframe Mode (Clicking Links):
 If you click a link from one of the appended pages in Iframe mode, that one single appended page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing won't refresh**, so you'll still be able to scroll back up and down and view more appended pages.
@@ -316,6 +316,9 @@ If you click a link from one of the appended pages in Iframe mode, that one sing
 However, if the link you clicked on points to a different domain, **you won't see the new page at all.** For example, say you are on `Google Search` and have Iframe mode on. If you click on one of the search result links, and it points to, say, `Amazon.com`, the new Amazon Page won't show up. This is because we can't serve content from two different domains on the same "tab page." If the Google Search link had instead pointed to a page on `Google.com`, the page would load fine.
 
 To combat this click-link behavior, you can right-click the link and have it open in a new tab. This is a little annoying, but it's one of the few compromises in Iframe mode.
+
+#### Sites that don't support Iframes
+Unfortunately, some websites won't work in Iframe mode. Infy will try and let you know when this happens by displaying a message in red on the bottom of the page. This is almost always because the site cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. If there is demand for it, I can create such a separate extension that can do this.
 
 ## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
