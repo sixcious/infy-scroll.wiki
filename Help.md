@@ -114,10 +114,9 @@ The AP Database is located at: [http://wedata.net/databases/AutoPagerize/items](
 
 Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. If you know a little XPath and would like to help out, please do email me at the address at the top of this page and I can send you a link to a provider where you can register. I hope you'll consider it!
 
-## Saving Your First URLs
+## Saving URLs
 If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs.
 
-### Saving URLs
 You can save URLs by clicking the Heart Button in the top-right corner of Infy's Window.
 
 You can then enter the URL to save, and choose between three types:
