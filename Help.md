@@ -213,13 +213,13 @@ You can enter rules to find the following elements in Infy:
 3. The Click Button Action's `Button Rule`
 
 #### Using DevTools
-Your Browser comes equipped with a neat little toolkit called DevTools, which allows you to generate Selector and XPath rules. Here's how to use it:
+Your Browser comes equipped with a neat little toolkit called `DevTools`, which allows you to generate Selector and XPath rules. Here's how to use it:
 
-1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter DevTools
+1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter `DevTools`
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
 
-2. In DevTools, under `Elements` Right-click the next link HTML element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
+2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
@@ -246,14 +246,14 @@ Finding the next link requires an algorithm. Infy's algorithm first attempts to 
 #### Prev Link
 Need to follow the Previous Link instead? You can change the `Link Type` from Next to Prev and Infy will start using the Prev Rule and Keywords.
 
-##### Finding the Next Link Rule
+#### Finding the Next Link Rule
 1. On the page you are viewing, right click on the link
 2. `Inspect` to open your Browser's `DevTools`
-3. In DevTools, under the `Elements` tab, Right-click the HTML link element you found
+3. In `DevTools`, under the `Elements` tab, Right-click the HTML link element you found
 4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
-###### A Note on Generated Next Links
-If you generated the rule using DevTools and it uses `nth-child` (Selector) or `[Number]` (XPath), this rule may fail to find the link on the next page in the HTML Markup. For example, imagine a paginated list of numbered links like `Page 1, Page 2, Page 3, ...`. Now, say you're on Page 1 and the generated Selector rule found `Page 2` to be the 2nd element in the list and therefore used `nth-child(2)`. While this will work to find Page 2, it won't work to find Page 3 (and future pages) because Page 3 is the 3rd element, or `nth-child(3)`, and your rule, which was using `nth-child(2)`, won't work anymore. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
+##### A Note on Generated Next Links
+If you generated the rule using `DevTools` and it uses `nth-child` (Selector) or `[Number]` (XPath), this rule may fail to find the link on the next page in the HTML Markup. For example, imagine a paginated list of numbered links like `Page 1, Page 2, Page 3, ...`. Now, say you're on Page 1 and the generated Selector rule found `Page 2` to be the 2nd element in the list and therefore used `nth-child(2)`. While this will work to find Page 2, it won't work to find Page 3 (and future pages) because Page 3 is the 3rd element, or `nth-child(3)`, and your rule, which was using `nth-child(2)`, won't work anymore. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
 
 #### Next Prev Link Algorithm (Rules and Keywords)
 Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
@@ -280,8 +280,8 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 
 ##### Finding the Button Rule
 1. On the page you are viewing, right click on the button
-2. Inspect to go to Developer Tools
-3. In Developer Tools, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
+2. `Inspect` to open your Browser's `DevTools`
+3. In `DevTools` under the `Elements` tab, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
 4. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
 
 ## URL List
@@ -328,8 +328,8 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 
 ##### Finding the Page Element Rule
 1. Right-click somewhere on the page
-2. Inspect to go to Developer Tools
-3. In Developer Tools, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
+2. `Inspect` to open your Browser's `DevTools`
+3. In `DevTools`, under the `Elements` tab, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
 4. Right-click the HTML "parent" element you found
 5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific
 6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
