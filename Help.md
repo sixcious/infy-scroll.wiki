@@ -207,7 +207,7 @@ Likewise, there are three ways to turn Infy back on:
 ## Selector and XPath Rules
 Selector and XPath rules let you tell Infy how to find an element on the page (such as a Next Link).
 
-You can specify rules to find the following elelments in Infy:
+You can enter rules to find the following elements in Infy:
 1. The Next Link Action's `Next Rule` (or `Prev Rule`)
 2. The Element Append Mode's `Page Element Rule`
 3. The Click Button Action's `Button Rule`
@@ -250,20 +250,22 @@ Need to follow the Previous Link instead? You can change the `Link Type` from Ne
 1. On the page you are viewing, right click on the link
 2. Inspect to go to Developer Tools
 3. In Developer Tools, under `Elements` Right-click the HTML link element you found
-4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
+4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific*
+
+* This is especially true for links if the generated rule uses `nth-child`. This may fail to find the link on the next page if the link position changes in the HTML Markup. For example, say the generated rule found Page 2 to be the 2nd element and used `nth-child(2)`, then Page 3 is the 3rd element (`nth-child(3)`) and your rule (which was using `nth-child(2)`) won't work. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
 
 #### Next Prev Link Algorithm (Rules and Keywords)
 Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
 
-#### An Example
+##### Next Link Algorithm: An Example
 For example, say Infy found the next link using the rule initially (on page 1), and then fails to find the next link using the rule on page 2. Infy **won't** fall back on the keywords in that situation and will give up. **In other words, Infy will only try using Keywords if it failed to find the next page the very first time on page 1** (but it will continue to keep using the keywords on subsequent pages since it knows it failed to do it using the rule on page 1).
 
 After spending several hours testing several websites, I found this strategy to hit that "just right" Goldilocks approach and keep it from being too aggressive.
 
-#### Database URLs
+##### Database URLs Won't Default to Keywords
 This principle also applies to Database URLs, which are always designed to have an XPath rule to find the next link. You'll never see Infy fall back to using keywords on these URLs.
 
-#### Overriding The Algorithm
+##### Overriding The Algorithm
 That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
 
 ## Increment URL
