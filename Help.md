@@ -248,11 +248,12 @@ Need to follow the Previous Link instead? You can change the `Link Type` from Ne
 
 ##### Finding the Next Link Rule
 1. On the page you are viewing, right click on the link
-2. Inspect to go to Developer Tools
-3. In Developer Tools, under `Elements` Right-click the HTML link element you found
-4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific*
+2. `Inspect` to open your Browser's `DevTools`
+3. In DevTools, under the `Elements` tab, Right-click the HTML link element you found
+4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
-* This is especially true for links if the generated rule uses `nth-child`. This may fail to find the link on the next page if the link position changes in the HTML Markup. For example, say the generated rule found Page 2 to be the 2nd element and used `nth-child(2)`, then Page 3 is the 3rd element (`nth-child(3)`) and your rule (which was using `nth-child(2)`) won't work. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
+###### A Note on Generated Next Links
+If you generated the rule using DevTools and it uses `nth-child` (Selector) or `[Number]` (XPath), this rule may fail to find the link on the next page in the HTML Markup. For example, imagine a paginated list of numbered links like `Page 1, Page 2, Page 3, ...`. Now, say you're on Page 1 and the generated Selector rule found `Page 2` to be the 2nd element in the list and therefore used `nth-child(2)`. While this will work to find Page 2, it won't work to find Page 3 (and future pages) because Page 3 is the 3rd element, or `nth-child(3)`, and your rule, which was using `nth-child(2)`, won't work anymore. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
 
 #### Next Prev Link Algorithm (Rules and Keywords)
 Infy's algorithm is designed to try to find the next or prev link first via the Selector or XPath rule, and then fall back to parsing the page using the Keywords. However, this "test" on whether to use the keywords is only done the first time it tries to find the link.
