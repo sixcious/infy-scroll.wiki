@@ -128,7 +128,7 @@ This Example Regular Expression will match any URL that is like `https://www.exa
 Here are some notes explaining the regex:
 
 1. The `^` at the beginning indicates the URL must start with `http`
-2. The `?` after the `s` indicates that the preceding `s` character is optional (i.e. `http://` or `https://` would both match)
+2. The `?` after the `s` indicates that the preceding `s` character is optional (i.e. `http` or `https` would both match)
 3. We escaped the dots in the URL with a backslash character so we can match them literally as dots i.e `\.example` and `\.com`
 4. Finally we then used the dot in `.*` as a regex special character (not escaped) so we can use the `.` to mean "any character" followed by the `*` (0 or more "any characters")
 
