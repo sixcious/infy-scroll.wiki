@@ -1,5 +1,6 @@
 - [Report a Problem](https://github.com/roysix/infy-scroll/wiki/Help#report-a-problem)
 - [No Toolbar Icon](https://github.com/roysix/infy-scroll/wiki/Help#no-toolbar-icon)
+- [Android Support](https://github.com/roysix/infy-scroll/wiki/Help#android-support)
 - [Getting Started](https://github.com/roysix/infy-scroll/wiki/Help#getting-started)
 - [AutoPagerize Database](https://github.com/roysix/infy-scroll/wiki/Help#autopagerize-database)
 - [Saving URLs](https://github.com/roysix/infy-scroll/wiki/Help#saving-urls)
