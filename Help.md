@@ -250,7 +250,7 @@ Your Browser comes equipped with a neat little toolkit called `DevTools`, which 
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
 
-2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found (next links are usually an `a` element) and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
+2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found (next links are usually inside an `a` element) and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
 
 <img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
@@ -280,7 +280,7 @@ Need to follow the Previous Link instead? You can change the `Link Type` from Ne
 #### Finding the Next Link Rule
 1. On the page you are viewing, right click on the link
 2. `Inspect` to open your Browser's `DevTools`
-3. In `DevTools`, under the `Elements` tab, Right-click the HTML link element you found. Hint: next links are usually `a` elements
+3. In `DevTools`, under the `Elements` tab, Right-click the HTML link element you found. Hint: next links are usually inside an `a` element
 4. `Copy selector` or `Copy Xpath` to get the rule for the link element. You may want to alter the rule if it seems too verbose/specific
 
 ##### A Note on Generated Next Links
