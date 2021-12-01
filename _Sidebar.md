@@ -4,7 +4,7 @@
 - [Getting Started](https://github.com/roysix/infy-scroll/wiki/Help#getting-started)
 - [AutoPagerize Database](https://github.com/roysix/infy-scroll/wiki/Help#autopagerize-database)
 - [Saving URLs](https://github.com/roysix/infy-scroll/wiki/Help#saving-urls)
-- [Backing Up and Restoring Data](https://github.com/roysix/infy-scroll/wiki/Help#backing-up-and-restoring-data)
+- [Backing Up and Restoring Data](https://github.com/roysix/infy-scroll/wiki/Help#exporting-and-importing-backing-up-and-restoring-data)
 - [Private Windows Local Files](https://github.com/roysix/infy-scroll/wiki/Help#supporting-private-incognito-windows-and-local-files)
 - [Heads up! Infy is already...](https://github.com/roysix/infy-scroll/wiki/Help#heads-up-infy-is-already-activated)
 - [Turning Infy On and Off](https://github.com/roysix/infy-scroll/wiki/Help#turning-infy-on-and-off)
