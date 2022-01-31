@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/infy.png" height="600" align="left" title="Infy">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/infy.png" height="600" align="left" title="Infy">
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
@@ -31,7 +31,7 @@ After installing Infy, you should see its `Infinity` icon show up on your toolba
 1. Click the `Puzzle Piece` icon on your toolbar next to the browser's menu
 2. Find the extension in the list and click the `Pin` button
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-chrome.png" height="auto" title="Chrome Toolbar">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/toolbar-chrome.png" height="auto" title="Chrome Toolbar">
 
 ##### Firefox
 1. From the main `Browser Menu`, click `Customize (Paintbrush Icon)`
@@ -40,7 +40,7 @@ After installing Infy, you should see its `Infinity` icon show up on your toolba
 4. Click the `Done` button
 5. **Note:** If that doesn't work, you may have to click the `>>` (Overflow Menu Icon) to find the extension and right click it and select `Unpin from Overflow Menu`
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/toolbar-firefox-overflow-menu.png" height="auto" title="Firefox Toolbar - Overflow Menu">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/toolbar-firefox-overflow-menu.png" height="auto" title="Firefox Toolbar - Overflow Menu">
 
 ## Android Support
 Chrome and Edge for Android currently don't support extensions; however, Infy can work on Android using the Firefox Nightly browser!
@@ -247,11 +247,11 @@ Your Browser comes equipped with a neat little toolkit called `DevTools`, which 
 
 1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter `DevTools`
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
 
 2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found (next links are usually inside an `a` element) and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
 ##### A Note About Generated Selector and XPath Rules
 You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
@@ -398,7 +398,7 @@ This mode can also be useful when you are viewing images on your computer locall
 ## Scripts and Styles
 The `Scripts and Styles` settings can help fix missing images and broken HTML. Click the `</> Button` in the bottom-right corner of Infy's Window to access these settings.
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/scripts-and-styles.png" height="auto" title="Scripts and Styles">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/scripts-and-styles.png" height="auto" title="Scripts and Styles">
 
 These settings allow you to append each individual page's scripts or styles or fix lazily loaded images. Unfortunately, built-in Custom Scripts are currently not yet supported, but the Custom Scripts section provides a workaround.
 
@@ -410,7 +410,7 @@ By far, the most common problem you'll run across is when image thumbnails or vi
 
 Here's an example:
 
-<img src="https://raw.githubusercontent.com/roysix/infy-scroll/master/assets/help/images-not-loading.png" height="auto" title="Images Not Loading">
+<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/images-not-loading.png" height="auto" title="Images Not Loading">
 
 ### The Best Solution - Scripts and Styles
 The `Scripts and Styles` settings can help fix missing images and broken HTML. Click the `</> Button` in the bottom-right corner of Infy's Window to access these settings.
