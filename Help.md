@@ -338,11 +338,6 @@ As mentioned, Iframe mode is similar to Page mode and appends the full page. The
 #### Wrapping Page 1 in an Iframe
 This setting is useful on some websites where there may be a sticky header or nav bar that keeps following you as you scroll the page. Wrapping Page 1 in an Iframe will encapsulate it so that Page 1 will not affect the other appended pages as you scroll. Note though that this setting will only work if Infy hasn't yet been enabled ("ON") on the page, so you may need to turn it off and then refresh the page first before enabling it.
 
-#### Iframe Height Wait
-This setting is unique to Iframes only. What this does is it will wait and calculate the iframe page's height after waiting the specified milliseconds. This is needed because when Infy creates and appends the iframe, it needs to manually give it a height at that time. The issue is that, sometimes, the full height isn't totally known at append-time because some content hasn't fully loaded yet at the bottom of the iframe (think lazily loaded images that you haven't yet scrolled to). So, setting a value like 3000 ms (3 seconds), will let Infy calculate the height again and prevent content from appearing cropped (or cutoff) at the bottom.
-
-So why not always just set this to a really high value? Unfortunately, there are instances where we don't want to calculate the height after the initial append time (or 0 ms), because on some websites, calculating the height later on sometimes produces a bigger and bigger value. The end result is you get a page that ends up having a lot more blank/white space. So, only set the Iframe Height Wait if you need to and if you see pages are being cropped (or cutoff).
-
 #### A Quirk About Iframe Mode (Clicking Links):
 If you click a link from one of the appended pages in Iframe mode, that one single appended page will navigate to the linked page, without affecting your other appended pages. In other words, the **entire browser tab you are viewing won't refresh**, so you'll still be able to scroll back up and down and view more appended pages.
 
@@ -375,10 +370,8 @@ We now have our parent element. Since we simply want all the child elements of t
 - Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
 - Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
-##### Element Iframe
-The Element Iframe Checkbox lets you append the specific elements in an iframe. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
-
-Just remember that you may want to set the Iframe `Height Wait` value if you notice content that appears cropped or cut-off. This setting is found under the Iframe Append Mode. Simply change to the Iframe Append Mode, adjust the Height Wait value, then switch back to the Element Append Mode, and the setting will take effect.
+##### Element Iframe Mode
+The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
 
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
@@ -440,8 +433,57 @@ There's three ways to write a custom script.
 ### Built-in Custom Scripts (TBD)
 The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, we are currently taking a wait-and-see approach to see if they will permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
 
-### Custom Events (Coming Soon)
-It's possible to write a custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several custom events like `AutoPagerize_DOMNodeInserted`. Currently, custom events aren't implemented in Infy Scroll, but once they are, they will be documented here with an example on how to use them.
+### Custom Events
+It's possible to write an external custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several events like `AutoPagerize_DOMNodeInserted`.
+
+Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same, in case there's a userscript that you want to use (like for lazy loading assistance). Here's an example from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
+
+##### Events
+1. AutoPagerize_DOMNodeInserted
+2. GM_AutoPagerizeNextPageLoaded
+3. GM_AutoPagerizeLoaded
+
+##### AutoPagerize_DOMNodeInserted
+This event is probably the most useful of the three, as it gives you access to the actual node that was appended.
+
+Example:
+````
+document.addEventListener("AutoPagerize_DOMNodeInserted", function(event) {
+  const node = event.target;
+  const detail = event.detail;
+  console.log("AutoPagerize_DOMNodeInserted - A new " + node.nodeName + " node was inserted and it belongs to the URL: " + detail.url);
+  // Do something with this specific node, e.g. fix lazy loading or make it have a border:
+  node.style.setProperty("border", "4px solid purple", "important");
+}, false);
+````
+
+##### GM_AutoPagerizeNextPageLoaded
+This event is useful if you want to write a script that does something special when all the nodes have been appended to the page, but you won't have direct access to the individual nodes unless you can query for them specifically.
+
+Example:
+````
+document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
+  console.log("GM_AutoPagerizeNextPageLoaded - A new page has been appended.");
+  // Do something with the nodes, e.g. remove a class or modify their opacity (for demonstration purposes)
+  const doc = event.target || document;
+  doc.querySelectorAll(".ajax-hide").forEach(node => {
+    node.classList.remove("ajax-hide");
+    node.style.setProperty("opacity", "1", "important");
+  });
+}, false);
+````
+
+##### GM_AutoPagerizeLoaded
+This event simply fires whenever Infy turns itself `ON`, in case you need to execute a custom script for that type of situation.
+
+Example:
+````
+document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
+  console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
+  // Not really useful, but:
+  document.title = "It's now on";
+}, false);
+````
 
 ### MutationObserver
 Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
@@ -457,7 +499,7 @@ function callback(mutations, observer) {
   for (const mutation of mutations) {
     if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
       const node = mutation.target;
-      // Do something with this node and/or its child nodes e.g. change all the child images to have an opacity of 0.5:
+      // Do something with this node and/or its child nodes e.g. change the opacity
       node.querySelectorAll("img").forEach(img => {
         img.style.opacity = "0.5";
       });
