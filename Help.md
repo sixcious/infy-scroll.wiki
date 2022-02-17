@@ -207,15 +207,6 @@ So, the way you tell your browser to disable the security constraint is:
 
 (Note: I obviously can't recommend leaving this setting on permanently!)
 
-## "Heads up! Infy is already activated..."
-First, if you find this message annoying, you can disable it from ever showing up again by clicking `Don't show this again` or by going to `Options` > `UI` > and unchecking the `UI Messages` Checkbox.
-
-If Infy is already activated on a page, you will see this message indicating that Infy is already activated and that you might not able to make some changes. No worries - you *can* still make a lot of changes, including toggling on `AUTO`. It's just that you should be aware that more substantial changes may be difficult to make. For example, changing the Append Mode or Action may produce unpredictable results, as Infy is already appending pages in a different way and the DOM has already been modified significantly.
-
-That said, the extension will always allow you to click Accept again and make the change, and it might just work out fine.
-
-If the change you are trying to make isn't working, it's recommended that you refresh the page and start with a "clean" slate. However, if Infy auto-activated itself, you are likely on a Database URL with Auto-activate set to on, or you may have already Saved this URL (or Whitelisted it). In this case, you will need to first click the `Red Turn Off Button` in the Controls UI. This will turn off Infy so it won't auto-activate when you refresh the page, allowing you to start with a "clean slate" and make your changes.
-
 ## Turning Infy On and Off
 Infy has a "global" on/off state. This lets you basically turn the extension on/off without having to disable it through your browser. When Infy is off, it will never auto-activate on Saved URLs or Database URLs. This is useful so you can refresh the page and keep it from auto-activating when you don't want it to, without having to delete your saves or uncheck the Database Auto-activate checkbox.
 
