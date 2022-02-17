@@ -155,26 +155,29 @@ This is the least commonly used option and is only used to match an exact URL (s
 ### Whitelist
 Don't need to save each URL individually with its own settings? You can go into Infy's Options under `SAVES` and check the `Whitelist Checkbox` to enable this. Infy will auto-activate itself using the Default Infinite Scroll (Action and Append) settings. The URLs in your Whitelist can be full URLs like `https://www.google.com/search` or even shortened URLs like `google.com/search`. Just note that Infy will activate on any URL that matches what you enter!
 
-## Exporting and Importing (Backing Up and Restoring) Data
-You may wish to export (back up) your data if you're transferring to another device or as a general precaution. Unfortunately, Infy is still in beta and so save data still hasn't quite been finalized. As well, new features/properties are being added in each new release, and this in turn means new things to save in each new version.
+## Backup and Restore Data
+You may wish to backup (export) and restore (import) your data if you're transferring to another device, another browser, or as a general precaution. Starting in Version 0.7, you may backup your data by going to `Options` > `Backup`. You will see two buttons:
+1. Backup Data ...
+2. Restore Data ....
 
-The good news is that a built-in export/import feature is being planned, but I'm not sure when (or if) it will be available. In the mean time, if you need to export/import save data, and you are going to be transferring them between the **same exact version** of Infy, you can try the following. Note though that when importing saves, it will completely overwrite any existing saves with the save data you are importing. (It will not just "add" the imported saves to the existing saves; it's all or nothing. If you're just importing saves to another device with a new install of Infy, this won't be an issue.)
+#### Backup Data
+Click the `Backup Data ...` button to open a dialog that can let you download your data to a text file in JSON format. If for some reason you can't download the file, copy and paste the data from the text input into a text file manually. (Be sure that the data starts with `{` and ends with `}`.
 
-### Exporting Saves (Backing Up)
-1. Go to Infy Scroll's `Options` Screen
-2. `Right Click > Inspect` to enter `DevTools` and click the `Console` tab (or simply enter the `Ctrl+Shift+J` Keyboard Shortcut)
-3. On the `Console`, type and enter: `JSON.stringify(await Promisify.storageGet("saves"));`
-4. This will output your saves in JSON text format on the Console. Go to the bottom of the output and click `Copy` to copy the output to your clipboard (or you can manually copy the output with your mouse if it's small enough)
-5. Paste the output in a text file and save it on your device. Note: The output should start with `"[{` and end with `}]"`
+#### Restore Data
+Click the `Restore Data ...` button to open a dialog that can let you upload your data. Select, copy, and paste the entire contents of the backup text file into the text input and click the button. This will restore your data.
 
-### Importing Saves (Restoring)
-1. Go to Infy Scroll's `Options` Screen
-2. `Right Click > Inspect` to enter `DevTools` and click the `Console` tab (or simply enter the `Ctrl+Shift+J` Keyboard Shortcut)
-3. On the `Console`, type and enter: `var mySaves = MY_SAVES;` where `MY_SAVES` is your pasted save data output from the export. Remember, it should start with `"[{` and end with `}]"`
-4. On the `Console`, type and enter: `await Promisify.storageSet({"saves": JSON.parse(mySaves)});` where `mySaves` was the new variable you declared and initialized in the previous step. This will import your saves into Infy Scroll
-5. You can now refresh the `Options` Screen and go to the `Saves` section to confirm if the saves have successfully been imported or not. Note that this will override all your saves with the imported data
+#### Backup and Restore FAQ
+Q: Can I backup/restore data between different browsers (e.g. Chrome to Edge)?
 
-**Importing Reminder:** This will only work when exporting and importing saves in the same exact version of Infy. If you import a different version's save data, this may introduce errors or bugs as older version saves will likely be missing new/renamed properties in the newer version.
+A: Yes.
+
+Q: Can I restore an older version's data into a newer version (e.g. Version 0.7 to Version 0.8)?
+
+A: Yes.
+
+Q: Can I do a combination of 1 and 2 (e.g. Chrome 0.7 to Edge 0.8)?
+
+A: Yes.
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
