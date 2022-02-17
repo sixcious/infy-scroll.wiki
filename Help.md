@@ -425,7 +425,7 @@ For some popular websites, Infy has some `Custom Scripts` built into it that wil
 ## Blank Pages
 .
 
-## Custom Scripts (JavaScript)
+## Custom Scripts
 Sometimes you might want to execute custom JavaScript code when Infy appends a new page. For example, you may want to write custom code that fixes missing images or manipulate elements that are being appended to each page.
 
 There's three ways to write a custom script.
@@ -511,7 +511,7 @@ function callback(mutations, observer) {
 observer.observe(document.body, { childList: true, subtree: true });
 ```
 
-### Executing External Custom Scripts
+### Executing Custom Scripts
 Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
 
 From simplest to complex:
