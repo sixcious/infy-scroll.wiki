@@ -474,7 +474,7 @@ document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
 ````
 
 ##### GM_AutoPagerizeLoaded
-This event simply fires whenever Infy turns itself `ON`, in case you need to execute a custom script for that type of situation.
+This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation.
 
 Example:
 ````
