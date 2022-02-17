@@ -445,7 +445,8 @@ Example:
 document.addEventListener("AutoPagerize_DOMNodeInserted", function(event) {
   const node = event.target;
   const detail = event.detail;
-  console.log("AutoPagerize_DOMNodeInserted - A new " + node.nodeName + " node was inserted and it belongs to the URL: " + detail.url);
+  console.log("AutoPagerize_DOMNodeInserted - A new node was inserted. Its type is: " + node.nodeName);
+  console.log("And the node is from the URL: " + detail.url);
   // Do something with this specific node, e.g. fix lazy loading or make it have a border:
   node.style.setProperty("border", "4px solid purple", "important");
 }, false);
