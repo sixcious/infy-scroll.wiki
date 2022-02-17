@@ -438,7 +438,7 @@ It's possible to write an external custom script that simply listens for a [Cust
 
 Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same, in case there's a userscript that you want to use (like for lazy loading assistance). Here's an example from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
 
-##### Events
+Supported Events:
 1. AutoPagerize_DOMNodeInserted
 2. GM_AutoPagerizeNextPageLoaded
 3. GM_AutoPagerizeLoaded
