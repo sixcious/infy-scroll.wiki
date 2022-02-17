@@ -430,7 +430,11 @@ The ideal scenario would be to simply paste a custom script inside Infy Scroll's
 ### Custom Events
 It's possible to write an external custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several events like `AutoPagerize_DOMNodeInserted`.
 
-Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same, in case there's a userscript that you want to use (like for lazy loading assistance). Here's an example from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
+First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
+
+`Trigger Custom Events when new nodes or pages are appended`
+
+Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use (for example, help with lazy loading images). Here's an example userscript from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
 
 Supported Events:
 1. AutoPagerize_DOMNodeInserted
