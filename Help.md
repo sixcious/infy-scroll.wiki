@@ -229,7 +229,7 @@ Likewise, there are three ways to turn Infy back on:
 3. Enter the `Down` keyboard shortcut (See the `Shortcuts` section in the Options)
 
 ## Element Picker
-Infy comes equipped with its own custom-made Element Picker ("EP" for short). The EP lets you pick an element on the page and then it generate its CSS Selector or XPath expression. You can then click the `Check Button` to save the rule. Afterwards, click on the Toolbar Icon again to see the rule you saved and make any adjustments if needed. Finally, click the `ACCEPT` Button to finalize your settings.
+Infy comes equipped with its own custom-made Element Picker ("EP" for short). The EP lets you pick an element on the page and then it generates a CSS Selector or XPath expression. You can then click the `Check Button` to save the Selector or XPath rule. Afterwards, click on the Toolbar Icon again to see the rule you saved and make any adjustments if needed. Finally, click the `ACCEPT` Button to finalize your settings.
 
 ### How to find the Next Link using the EP
 Finding a rule for the next link might prove to be tricky. The problem is that the next link's position generally "moves" around from page to page, so your rule needs to be robust enough for it to work on *any* possible page, not just the current page you're on.
