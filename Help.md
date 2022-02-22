@@ -284,7 +284,7 @@ In order to find the next page, Infy features 4 different actions at your dispos
 3. Click Button
 4. URL List
 
-## Next Link
+### Next Link
 Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
 
 #### Prev Link
@@ -313,13 +313,13 @@ This principle also applies to Database URLs, which are always designed to have 
 ##### Overriding The Algorithm
 That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
 
-## Increment URL
+### Increment URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
 
 #### Decrementing URLs
 Need to decrement instead? Just negate the `Interval` and use a negative number like -1.
 
-## Click Button
+### Click Button
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. Some websites have an annoying `Load More Button`, and Infy can click that button for you as you scroll. You'll need to provide the rule for the button the same way you did for finding the next link.
 
 ##### Finding the Button Rule
@@ -328,7 +328,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 3. In `DevTools` under the `Elements` tab, Right-click the HTML button element you found. It's usually going to either be a `button` or `a` element
 4. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
 
-## URL List
+### URL List
 Already have a list of URLs you want Infy to append? Simply paste them in the input and Infy will append each one as you scroll down. Just make sure the following requirements are met:
 1. The page you are currently on matches the same domain of all the pages in your list. Infy can only append URLs that belong to one domain, and you need to be already on that domain. In other words, your list can't feature URLs from two different domains like `google.com` and `microsoft.com`, it's only one or the other.
 2. The URLs must be full URLs and start with a protocol, like `https://`. This is so Infy doesn't get confused and treat your URLs like they're relative URLs. For example, a full URL should look something like: `https://www.google.com/page1`, *not* `www.google.com/page1` or `google.com/page1`.
@@ -343,10 +343,10 @@ Infy features the following 4 append modes:
 3. Element (AutoPagerize)
 4. Media
 
-## Page
+### Page
 Both Page and Iframe modes are similar and will append the full page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. This will simply append the next page's HTML to the existing document as is. However, you may notice some broken HTML or images, in which case you will want to try the Iframe mode instead.
 
-## Iframe
+### Iframe
 As mentioned, Iframe mode is similar to Page mode and appends the full page. The difference is that the Iframe mode wraps *each* page in an [Inline Frame](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). This puts each page in its own separate "environment" so that styles and scripts work properly for each appended page. The net effect is that this will *usually* help keep the HTML or images from breaking, but it will run a bit slower and consume more memory. If you notice broken HTML or images when using Page mode, you should try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
 #### Wrapping Page 1 in an Iframe
@@ -362,7 +362,7 @@ To combat this click-link behavior, you can right-click the link and have it ope
 #### Sites that don't support Iframes
 Unfortunately, some websites won't work in Iframe mode. Infy will try and let you know when this happens by displaying a message in red on the bottom of the page. This is almost always because the site cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. If there is demand for it, I can create such a separate extension that can do this.
 
-## Element (AutoPagerize)
+### Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
 ##### Finding the Page Element Rule
@@ -390,7 +390,7 @@ The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe an
 ##### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
-## Media
+### Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following actions:
 1. Increment URL
 2. URL List
