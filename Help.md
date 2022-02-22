@@ -95,7 +95,9 @@ Infy lets you specify how often it should auto-update the database, from 1-7 Day
 #### Contributing to the AutoPagerize Database
 The AP Database is located at: [http://wedata.net/databases/AutoPagerize/items](http://wedata.net/databases/AutoPagerize/items).
 
-Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. If you know a little XPath and would like to help out, please do email me at the address at the top of this page and I can send you a link to a provider where you can register. I hope you'll consider it!
+Unfortunately, the Login API that Wedata uses is OpenID, which is slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. The provider I last used and recommend is this one: https://openid.dbcls.jp/
+
+If you know a little XPath and would like to help out, I hope you'll consider it!
 
 ## Saving URLs
 If there's a website that's not supported by the AutoPagerize Database, or if you want to override a Database URL with your own settings, you can manually save it. This lets Infy remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs.
