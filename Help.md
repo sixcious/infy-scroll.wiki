@@ -539,7 +539,7 @@ Since "built-in" scripts are not currently possible, you'll need to write your c
 
 From simplest to complex:
 1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code
-2. Add a new userscript via a Userscript Manager extension like `Violentmonkey`. (You'll need to tell it which URL you want it to activate on.)
+2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to tell it which URL you want it to activate on.)
 3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll
 
 ## Auto
