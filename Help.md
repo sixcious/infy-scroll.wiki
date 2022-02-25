@@ -169,17 +169,11 @@ Click the `Backup Data ...` button to open a dialog that can let you download yo
 Click the `Restore Data ...` button to open a dialog that can let you upload your data. Select, copy, and paste the entire contents of the backup text file into the text input and click the button. This will restore your data.
 
 #### Backup and Restore FAQ
-Q: Can I backup/restore data between different browsers (e.g. Chrome to Edge)?
+Q: Can I backup/restore data between different browsers (e.g. Chrome to Edge)? A: Yes.
 
-A: Yes.
+Q: Can I restore an older version's data into a newer version (e.g. Version 0.7 to Version 0.8)? A: Yes.
 
-Q: Can I restore an older version's data into a newer version (e.g. Version 0.7 to Version 0.8)?
-
-A: Yes.
-
-Q: Can I do a combination of 1 and 2 (e.g. Chrome 0.7 to Edge 0.8)?
-
-A: Yes.
+Q: Can I do a combination of 1 and 2 (e.g. Chrome 0.7 to Edge 0.8)? A: Yes.
 
 ## Supporting Private (Incognito) Windows and Local Files
 If you want Infy to work in Private / Incognito Windows or on your own local files on your computer (useful for `Append Media` mode), you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -200,7 +194,7 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 3. Check `Run in Private Windows`
 
 ### Appending Local HTML Files
-In addition to appending local media files on your computer, it's also technically possible to load local HTML files (using the `URL List` or `Increment URL` Action and the `Page` or `Element` Append Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
+In addition to appending local media files on your computer (using the `Media` Append Mode), it's also technically possible to load local HTML files (using the `URL List` or `Increment URL` Action and the `Page` or `Element` Append Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
 
 So, the way you tell your browser to disable the security constraint is:
 
