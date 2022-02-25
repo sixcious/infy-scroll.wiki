@@ -194,7 +194,7 @@ If you want Infy to work in Private / Incognito Windows or on your own local fil
 3. Check `Run in Private Windows`
 
 ### Appending Local HTML Files
-In addition to appending local media files on your computer (using the `Media` Append Mode), it's also technically possible to load local HTML files (using the `URL List` or `Increment URL` Action and the `Page` or `Element` Append Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
+In addition to appending local media/image files on your computer (using the `Media` Append Mode), it's also technically possible to load local HTML files (using the `URL List` or `Increment URL` Action and the `Page` or `Element` Append Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
 
 So, the way you tell your browser to disable the security constraint is:
 
