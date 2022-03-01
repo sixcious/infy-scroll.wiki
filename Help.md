@@ -497,14 +497,16 @@ document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
 ````
 
 ##### GM_AutoPagerizeLoaded
-This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation.
+This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the root document and all the appended pages (assuming they aren't in iframes).
 
 Example:
 ````
 document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
   console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
-  // Not really useful, but:
-  document.title = "It's now on";
+  // Create and append a custom stylesheet to the document, e.g. make all the imgs have a pink border and hide the footer!:
+  const style = document.createElement("style");
+  style.textContent = "img { border: 8px solid pink !important; } footer { display: none !important; }";
+  (document.head || document.body || document.documentElement).appendChild(style);
 }, false);
 ````
 
