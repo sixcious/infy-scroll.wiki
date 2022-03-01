@@ -503,7 +503,7 @@ Example:
 ````
 document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
   console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
-  // Create and append a custom stylesheet to the document, e.g. make all the imgs have a pink border and hide the footer!:
+  // Append a stylesheet to the document, e.g. add pink borders to the imgs and hide the footer!:
   const style = document.createElement("style");
   style.textContent = "img { border: 8px solid pink !important; } footer { display: none !important; }";
   (document.head || document.body || document.documentElement).appendChild(style);
