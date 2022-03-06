@@ -1,0 +1,99 @@
+On occassion, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images or even write a script that injects a custom stylesheet that affects all the appended elements.
+
+There's three ways to write a custom script.
+
+### Built-in Custom Scripts (TBD)
+The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, I'm currently taking a wait-and-see approach to see if they'll permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
+
+### Custom Events
+It's possible to write an external custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several events like `AutoPagerize_DOMNodeInserted`.
+
+First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
+
+`Trigger Custom Events when new nodes or pages are appended`
+
+Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use (for example, help with lazy loading images). Here's an example userscript from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
+
+Supported Events:
+1. AutoPagerize_DOMNodeInserted
+2. GM_AutoPagerizeNextPageLoaded
+3. GM_AutoPagerizeLoaded
+
+##### AutoPagerize_DOMNodeInserted
+This event is probably the most useful of the three, as it gives you access to the actual node that was appended.
+
+Example:
+````
+document.addEventListener("AutoPagerize_DOMNodeInserted", function(event) {
+  const node = event.target;
+  const detail = event.detail;
+  console.log("AutoPagerize_DOMNodeInserted - A new node was inserted. Its type is: " + node.nodeName);
+  console.log("And the node is from the URL: " + detail.url);
+  // Do something with this specific node, e.g. fix lazy loading or make it have a border:
+  node.style.setProperty("border", "4px solid purple", "important");
+}, false);
+````
+
+##### GM_AutoPagerizeNextPageLoaded
+This event is useful if you want to write a script that does something special when all the nodes have been appended to the page, but you won't have direct access to the individual nodes unless you can query for them specifically.
+
+Example:
+````
+document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
+  console.log("GM_AutoPagerizeNextPageLoaded - A new page has been appended.");
+  // Do something with the nodes, e.g. remove a class or modify their opacity (for demonstration purposes)
+  const doc = event.target || document;
+  doc.querySelectorAll(".ajax-hide").forEach(node => {
+    node.classList.remove("ajax-hide");
+    node.style.setProperty("opacity", "1", "important");
+  });
+}, false);
+````
+
+##### GM_AutoPagerizeLoaded
+This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the root document and all the appended pages (assuming they aren't in iframes).
+
+Example:
+````
+document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
+  console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
+  // Append a stylesheet to the document, e.g. add pink borders to the imgs and hide the footer!:
+  const style = document.createElement("style");
+  style.textContent = "img { border: 8px solid pink !important; } footer { display: none !important; }";
+  (document.head || document.body || document.documentElement).appendChild(style);
+}, false);
+````
+
+### MutationObserver
+Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
+
+This is a bit of a generic and rough example, but here's an outline to start with:
+
+```
+// 1. Create the MutationObserver
+const observer = new MutationObserver(callback);
+
+// 2. Create the callback function the MutationObserver will call
+function callback(mutations, observer) {
+  for (const mutation of mutations) {
+    if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
+      const node = mutation.target;
+      // Do something with this node and/or its child nodes e.g. change the opacity
+      node.querySelectorAll("img").forEach(img => {
+        img.style.opacity = "0.5";
+      });
+    }
+  }
+}
+
+// 3. Start observing the document
+observer.observe(document.body, { childList: true, subtree: true });
+```
+
+### Executing Custom Scripts
+Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
+
+From simplest to complex:
+1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code
+2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to tell it which URL you want it to activate on.)
+3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll
