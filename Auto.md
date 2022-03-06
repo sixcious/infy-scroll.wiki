@@ -1,0 +1,8 @@
+Toggle on `AUTO` in the bottom-left area of the Window to start an auto-appending session! Pause or resume Auto anytime by clicking the `orange pause/play` button or by entering the Auto Shortcut command.
+
+`Times` is the number of Pages you want appended. `Seconds` refers to how long it will wait on the page before appending the next page. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere between `2` and `5` is a good starting point for most websites.
+
+You can also enable the `Auto Repeat/Slideshow` checkbox and scroll down to each page automatically and repeat from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
+
+If `Show times left` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
+Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you have `Debug Mode` enabled in the Options).
