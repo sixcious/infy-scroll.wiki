@@ -1,4 +1,3 @@
-# Android Support
 Chrome and Edge for Android currently don't support extensions; however, Infy can work on Android using the Firefox Nightly browser!
 
 Here's how:
