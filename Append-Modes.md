@@ -1,3 +1,8 @@
+If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
+
+1. Actions - Lets Infy find the next page
+2. Append Modes - How the page should be appended
+
 Infy features various append modes to help ensure the next page is appended correctly.
 
 Append Modes List
