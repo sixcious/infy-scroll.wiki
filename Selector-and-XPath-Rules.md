@@ -6,8 +6,26 @@ You can enter rules to find the following elements in Infy:
 3. `Button Rule`
 
 ## What Are Selectors and XPath?
-Selectors (or CSS Selectors) are used by developers to help style elements on the page. For that reason, they're more commonly used and known.
+Selectors (or CSS Selectors) are used by developers to help target elements to style on the page. For that reason, they're more commonly used and known.
+
 XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can target an element based on its textContent.
+
+## Selector and XPath Examples
+Here are some examples that may help you write your own CSS Selector and XPath expressions.
+
+#### ID
+This rule targets an anchor/link `a` element with the id of `foo`:
+- Selector: `a#foo`
+- XPath: `a[@id="foo"]`
+
+#### Class
+This rule targets an anchor/link `a` element with the className of `foo`:
+- Selector: `a.foo`
+- XPath: `a[@class="foo"]`
+
+#### Text
+This rule targets an anchor/link `a` element with the textContent of `foo`:
+- XPath: `a[.="foo"]`
 
 ## Selector and XPath Tutorial
 My goal is to eventually write a tutorial on these two subjects in this guide when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
