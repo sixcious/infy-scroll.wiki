@@ -35,7 +35,7 @@ Unfortunately, some websites won't work in Iframe mode. Infy will try and let yo
 ## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
-##### Finding the Page Element Rule
+#### Finding the Page Element Rule
 1. Right-click somewhere on the page
 2. `Inspect` to open your Browser's `DevTools`
 3. In `DevTools`, under the `Elements` tab, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
