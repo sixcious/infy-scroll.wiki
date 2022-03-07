@@ -6,7 +6,7 @@ Important: Each part of the date needs to be separated by a non date-format char
 
 *The following formats are variable-width and are **not** allowed without separators: `mmmm`, `Mmmm`, `MMMM`, `m`, `d`, `h`, `i`, `s`,`l`.*
 
-#### Date Selection / Format Examples
+## Date Selection / Format Examples
 
 **Valid Examples**
 
@@ -28,7 +28,7 @@ Important: Each part of the date needs to be separated by a non date-format char
 | 1252018     | mddyyyy    | Uses a non fixed-width date part without separators ("m" instead of "mm") |
 | Sept-2018   | Mmm-yyyy   | "Sept" not in supported short month names ("Sep" only is)                 |
 
-#### Date Formats
+## Date Formats
 This is a table of all the allowable parts you can use in the format.
 
 | Format | Component   | Presentation | Examples   |
@@ -56,7 +56,7 @@ This is a table of all the allowable parts you can use in the format.
 
 * For the `yy` format (2 Digit Year), if the year is less than 70, we assume the 2000s (2000 - 2069). Otherwise, we assume the 1900s (1970-1999).
 
-#### Short and Long Month Names
+## Short and Long Month Names
 Only the the en-US language is currently supported.
 
 - Jan - January
