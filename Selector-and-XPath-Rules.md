@@ -1,7 +1,7 @@
 Selector and XPath rules let you tell Infy how to find an element on the page (such as a Next Link).
 
 You can enter rules to find the following elements in Infy:
-1. `Next Rule` (or `Prev Rule`)
+1. `Next Rule` / `Prev Rule`
 2. `Page Element Rule`
 3. `Button Rule`
 
