@@ -1,6 +1,6 @@
-Bases are the "types" of numbers we can increment. Think of them like different alphabets. You can increment all sorts of bases, even your own made-up custom ones. :)
+Bases are the "types" of numbers we can increment. Think of them like different alphabets. You can increment all sorts of bases, even your own made-up custom ones!
 
-Some common bases are:
+## Common Bases
 - 2 Binary - 0s and 1s
 - 8 Octal - 0-7 Was popular, but is not commonly used anymore
 - 10 Decimal - 0-9 Our default number system
@@ -11,7 +11,7 @@ Some common bases are:
 
 For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
 
-#### Custom Bases
+## Custom Bases
 Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
 The alphabet can contain special characters, including !@#$%^&*()_+=-.
 You can even use normal alphabets and just exclude certain letters.
@@ -26,13 +26,12 @@ Say you have defined a 5-character custom `Alphabet` of `aB!9?`. This is how it 
     9a 9B 9! 99 9?
     ?a ?B ?! ?9 ??
     
+
+#### Custom Base Examples
 Here are some common bases you can copy/paste into the `Alphabet` input:
 
-##### Base 62
-`0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
+- Base 62 `0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
+- Base 64 (A) `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
+- Base 64 (B) `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
 
-##### Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
-`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
-
-##### Base 64 (Modified URL Friendly -_ Version Without = Padding)
-`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
+\* There are two versions of Base 64 noted here. Version `A` is the Standard Non-URL Friendly +/ Version Without = Padding. Version `B` is the Modified URL Friendly -_ Version Without = Padding.
