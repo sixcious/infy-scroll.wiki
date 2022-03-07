@@ -27,4 +27,4 @@ Your Browser comes equipped with a neat little toolkit called `DevTools`, which 
 <img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
 #### A Note About Generated Selector and XPath Rules
-You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you will need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
+You may want to alter the rule if it seems too verbose/specific. For example, if the rule is for a Next Link but it uses `nth-child`, this may fail on the next page because the link position (`nth-child`) changes on the next page. In this case, you may need to write a custom rule that takes into account `sibling` and/or `parent` relationships.
