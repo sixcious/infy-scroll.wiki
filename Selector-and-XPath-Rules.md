@@ -3,7 +3,7 @@ Selector and XPath rules let you tell the browser how to find an element on the 
 You can enter rules to find the following elements:
 1. `Next Link`
 2. `Prev Link`
-3. `Page Element`
+3. `Page Element` (applies to Infy Scroll only)
 4. `Button`
 
 ## What Are Selectors and XPath?
