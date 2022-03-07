@@ -32,7 +32,7 @@ This rule targets an anchor/link `a` element with the textContent of `foo`:
 My goal is to eventually write a tutorial on these two subjects in this guide when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
 
 ## Using the Element Picker
-Infy comes equipped with its own Element Picker that can do all the dirty work for you and generate CSS Selectors and XPath expressions for you. Just click the Element Picker button next to the input you need to generate a rule for and click on the element.
+You can use the custom-made and built-in Element Picker to do all the dirty work and generate those CSS Selector and XPath expressions for you. Just click the Element Picker button next to the input you need to generate a rule for and click on the element on the page.
 
 ## Using DevTools
 Your Browser comes equipped with a neat little toolkit called `DevTools`, which allows you to generate Selector and XPath rules. Here's how to use it:
