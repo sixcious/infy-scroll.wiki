@@ -17,7 +17,7 @@ We now have a rule for the current page number. Now, when you go back to Infy's 
 - Selector: Add ` + a` to the end of the rule.
 - XPath: Add `/following-sibling::a` to the end of the rule.
 
-By using this strategy, our rule is basically saying: "Choose the link that follows whatever the current page number is". Since the rule for the current page number is robust, this should hopefully work well enough as we go from page to page.
+By using this strategy, our rule is basically saying: "Choose the link that follows whatever the current page number is." Since the rule for the current page number is robust, this should hopefully work well enough as we go from page to page.
 
 ## How to find the Page Element using the EP
 TODO
