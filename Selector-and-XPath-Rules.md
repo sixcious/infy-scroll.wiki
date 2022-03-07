@@ -7,7 +7,7 @@ You can enter rules to find the following elements:
 4. `Button`
 
 ## What Are Selectors and XPath?
-Selectors (or CSS Selectors) are used by developers to help target elements to style on the page. For that reason, they're more commonly used and known.
+Selectors (or CSS Selectors) are used by developers to help target elements to style on the page. For that reason, they're generally more popular and they're also easier to understand and use.
 
 XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can target an element based on its textContent.
 
