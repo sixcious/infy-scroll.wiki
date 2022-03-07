@@ -43,7 +43,7 @@ That said, you can always override this and have Infy always fall back on Keywor
 ## Increment URL
 Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
 
-## Decrementing URLs
+#### Decrementing URLs
 Need to decrement instead? Just negate the `Interval` and use a negative number like -1.
 
 ## Click Button
