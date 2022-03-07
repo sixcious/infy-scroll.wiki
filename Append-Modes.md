@@ -13,10 +13,10 @@ Append Modes List
 5. None
 6. ????
 
-# Page
+## Page
 Both Page and Iframe modes are similar and will append the full page (including header and footer). Generally, you should try using the Page append mode first as it's the fastest/simplest option to use. This will simply append the next page's HTML to the existing document as is. However, you may notice some broken HTML or images, in which case you will want to try the Iframe mode instead.
 
-# Iframe
+## Iframe
 As mentioned, Iframe mode is similar to Page mode and appends the full page. The difference is that the Iframe mode wraps *each* page in an [Inline Frame](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). This puts each page in its own separate "environment" so that styles and scripts work properly for each appended page. The net effect is that this will *usually* help keep the HTML or images from breaking, but it will run a bit slower and consume more memory. If you notice broken HTML or images when using Page mode, you should try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
 #### Wrapping Page 1 in an Iframe
@@ -32,7 +32,7 @@ To combat this click-link behavior, you can right-click the link and have it ope
 #### Sites that don't support Iframes
 Unfortunately, some websites won't work in Iframe mode. Infy will try and let you know when this happens by displaying a message in red on the bottom of the page. This is almost always because the site cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. If there is demand for it, I can create such a separate extension that can do this.
 
-# Element (AutoPagerize)
+## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
 ##### Finding the Page Element Rule
@@ -43,7 +43,7 @@ The Element mode basically mimics the AutoPagerize extension. This mode only app
 5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific
 6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
 
-##### Page Element Rule - A Real Example
+#### Page Element Rule - A Real Example
 URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
 
 On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the `div` with the following Selector and XPath:
@@ -54,13 +54,13 @@ We now have our parent element. Since we simply want all the child elements of t
 - Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
 - Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
-##### Element Iframe Mode
+#### Element Iframe Mode
 The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
 
-##### What About the Insert Before Rule?
+#### What About the Insert Before Rule?
 The Insert Before rule is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 40 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
-# Media
+## Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following actions:
 1. Increment URL
 2. URL List
@@ -72,8 +72,8 @@ In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and app
 #### Viewing Local Media Files
 This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](#supporting-private-incognito-windows-and-local-files) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
-# None
+## None
 .
 
-# ????
+## ????
 .
