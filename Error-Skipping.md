@@ -7,6 +7,6 @@ You may notice a minor delay (~1 second) when incrementing with error skipping d
 ## An Error-Skipping Example
 You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, it will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
-## Error Skipping: An Important Note!
+## Error Skipping: An Important Note
 1. You must have `Enhanced Mode` enabled in the `Options` to use Error Skipping (Does not apply to Infy Scroll)
 2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
