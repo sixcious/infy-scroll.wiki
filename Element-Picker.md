@@ -1,6 +1,6 @@
 Infy comes equipped with its own custom-made Element Picker ("EP" for short). The EP lets you pick an element on the page and then it generates a CSS Selector or XPath expression. You can then click the `Check Button` to save the Selector or XPath rule. Afterwards, click on the Toolbar Icon again to see the rule you saved and make any adjustments if needed. Finally, click the `ACCEPT` Button to finalize your settings.
 
-### How to find the Next Link using the EP
+## How to find the Next Link using the EP
 Finding a rule for the next link might prove to be tricky. The problem is that the next link's position generally "moves" around from page to page, so your rule needs to be robust enough for it to work on *any* possible page, not just the current page you're on.
 
 Important: When finding the next link, you almost always want to be looking for `A` elements. If you click on a "link" and it isn't an `A` (perhaps it's an `SVG` or `SPAN`), try using the DOM Traversal Buttons to move up or down until you reach the `A`. If there simply isn't an `A`, the website may not be using links, but rather its own JavaScript code to navigate you to the next page, in which case you won't be able to generate a Next Link rule.
@@ -19,8 +19,8 @@ We now have a rule for the current page number. Now, when you go back to Infy's 
 
 By using this strategy, our rule is basically saying: "Choose the link that follows whatever the current page number is". Since the rule for the current page number is robust, this should hopefully work well enough as we go from page to page.
 
-### How to find the Page Element using the EP
+## How to find the Page Element using the EP
 TODO
 
-### How to find a Button using the EP
+## How to find a Button using the EP
 TODO
