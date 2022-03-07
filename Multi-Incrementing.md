@@ -4,25 +4,25 @@ Note: You can always reset the multi parts by just clicking on the `+++` button 
 
 Here are some of the neat things you can do with Multi:
 
-#### Multi Selections (Does not apply to Infy Scroll)
+## Multi Selections (Does not apply to Infy Scroll)
 This is the most common use for multi. Select the different parts in the URL to increment and you will have a set of + - buttons for each selection.
 Each pair of buttons will be labeled  by a `1`, `2`, or `3` depending on the order of your selections.
 
-#### Multi Intervals (Does not apply to Infy Scroll)
+## Multi Intervals (Does not apply to Infy Scroll)
 Select the **same** part multiple times, but change the interval each time before clicking the `+++` button. This will let you have multiple buttons that can increment/decrement the selection by different amounts (e.g. a +1 Button, a +10 Button, and a +100 button)!
 
-#### Multi-Simultaneous Incrementing
+## Multi-Simultaneous Incrementing
 This will increment all the parts of the URL simultaneously. A pair of `S` labeled Increment Decrement buttons will appear allowing you to simultaneously increment all the parts together in one click (the `S` labeled buttons do not apply to Infy Scroll; the `Down` and `Up` buttons will assume you are doing a simultaneous increment).
 
-##### Multi-Simultaneous Incrementing Example
+#### Multi-Simultaneous Incrementing Example
 URL: `https://www.example.com/1/1/1`
 
 If you start on the above URL and selected all three 1s to increment, the next page will go to `https://www.example.com/2/2/2`.
 
-#### Multi-Range Incrementing
+## Multi-Range Incrementing
 The most complicated multi function allows you to edit the URL and enter ranges for each selection. This performs a "compounded" increment for each part. This also works with AUTO.
 
-##### Multi-Range Incrementing Example
+#### Multi-Range Incrementing Example
 URL: `https://www.example.com/1/1/1`
 
 Say you want to increment all three of the `1`s in the above URL in different ranges (2, 3, 4 from left to right).
@@ -52,5 +52,5 @@ This will perform a compounded increment, such that it starts from `1/1/1`, and 
     2/3/1 2/3/2 2/3/3 2/3/4
 
 
-#### Multi + Auto
+## Multi + Auto
 You can use Multi Incrementing with AUTO as well. It will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
