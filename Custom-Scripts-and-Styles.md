@@ -2,10 +2,10 @@ On occassion, you may want to execute some custom JavaScript code whenever Infy 
 
 There's three ways to write a custom script.
 
-### Built-in Custom Scripts (TBD)
+## Built-in Custom Scripts (TBD)
 The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, I'm currently taking a wait-and-see approach to see if they'll permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
 
-### Custom Events
+## Custom Events
 It's possible to write an external custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several events like `AutoPagerize_DOMNodeInserted`.
 
 First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
@@ -19,7 +19,7 @@ Supported Events:
 2. GM_AutoPagerizeNextPageLoaded
 3. GM_AutoPagerizeLoaded
 
-##### AutoPagerize_DOMNodeInserted
+#### AutoPagerize_DOMNodeInserted
 This event is probably the most useful of the three, as it gives you access to the actual node that was appended.
 
 Example:
@@ -34,7 +34,7 @@ document.addEventListener("AutoPagerize_DOMNodeInserted", function(event) {
 }, false);
 ````
 
-##### GM_AutoPagerizeNextPageLoaded
+#### GM_AutoPagerizeNextPageLoaded
 This event is useful if you want to write a script that does something special when all the nodes have been appended to the page, but you won't have direct access to the individual nodes unless you can query for them specifically.
 
 Example:
@@ -50,7 +50,7 @@ document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
 }, false);
 ````
 
-##### GM_AutoPagerizeLoaded
+#### GM_AutoPagerizeLoaded
 This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the root document and all the appended pages (assuming they aren't in iframes).
 
 Example:
@@ -64,7 +64,7 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
 }, false);
 ````
 
-### MutationObserver
+## MutationObserver
 Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
 
 This is a bit of a generic and rough example, but here's an outline to start with:
@@ -90,7 +90,7 @@ function callback(mutations, observer) {
 observer.observe(document.body, { childList: true, subtree: true });
 ```
 
-### Executing Custom Scripts
+## Executing Custom Scripts
 Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
 
 From simplest to complex:
