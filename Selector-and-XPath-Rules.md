@@ -5,7 +5,7 @@ You can enter rules to find the following elements in Infy:
 2. `Page Element Rule`
 3. `Button Rule`
 
-## What Are Selectors and XPath?
+## What Are Selectors and XPath Expressions?
 Selectors (or CSS Selectors) are used by developers use to help style elements on the page. For that reason, they're more commonly used and known.
 XPath is a powerful language that offers more features, but is harder to use. For example, with XPath, you can target an element based on its textContent.
 
