@@ -37,11 +37,11 @@ You can use the custom-made and built-in Element Picker to do all the dirty work
 ## Using DevTools
 Your Browser comes equipped with a neat little toolkit called `DevTools`, which allows you to generate Selector and XPath rules. Here's how to use it:
 
-1. On the page you are viewing, right click on the next link and click `Inspect` from the Context Menu to enter `DevTools`
+1. On the page you are viewing, right click on the element and click `Inspect` from the Context Menu to enter `DevTools`. This example looks at the next link:
 
 <img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/devtools-inspect.png" height="auto" title="DevTools - Inspect Element">
 
-2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found (next links are usually inside an `a` element) and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule
+2. In `DevTools`, under the `Elements` tab, Right-click the next link HTML element you found (next links are usually inside an `a` element) and click `Copy` followed by `Copy selector` or `Copy Xpath` to get the rule:
 
 <img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/devtools-selector.png" height="auto" title="DevTools - Copying the Selector or XPath for the Element">
 
