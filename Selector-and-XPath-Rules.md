@@ -20,12 +20,12 @@ This rule selects an anchor/link `a` element with the id of `foo`:
 - XPath: `a[@id="foo"]`
 
 #### Class
-This rule selects an anchor/link `a` element with the className of `foo`:
+This rule selects an anchor/link `a` element with the class name of `foo`:
 - Selector: `a.foo`
 - XPath: `a[@class="foo"]`
 
 #### Text
-This rule selects an anchor/link `a` element with the textContent of `foo`:
+This rule selects an anchor/link `a` element that contains the text, `foo`:
 - XPath: `a[.="foo"]`
 
 ## Selector and XPath Tutorial
