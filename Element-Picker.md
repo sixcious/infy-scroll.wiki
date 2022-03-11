@@ -1,5 +1,9 @@
 Infy comes equipped with its own custom-made Element Picker ("EP" for short). The EP lets you pick an element on the page and then it generates a CSS Selector or XPath expression. You can then click the `Check Button` to save the Selector or XPath rule. Afterwards, click on the Toolbar Icon again to see the rule you saved and make any adjustments if needed. Finally, click the `ACCEPT` Button to finalize your settings.
 
+## General Tips and Tricks
+- Have a favorite corner for the EP Window? The EP remembers the last-used corner you moved it to so it will always launch there. It will also remember if you minimized it or not.
+- You can zoom out via `CTRL -` to make the EP Window take up a smaller space on the page and zoom back in `CTRL 0` or `CTRL +` when done. You can also use this to gauge how big an element is if it's taking up more vertical space on your screen.
+
 ## How to find the Next Link using the EP
 Finding a rule for the next link might prove to be tricky. The problem is that the next link's position generally "moves" around from page to page, so your rule needs to be robust enough for it to work on *any* possible page, not just the current page you're on.
 
