@@ -48,7 +48,7 @@ The Auto Detect Page Element is a unique feature I designed that will actually g
 #### Page Element Rule via the Element Picker
 You can click the "eye-dropper" button next to the Page Element Rule to enter the Element Picker mode. You'll then be able to click on any element on the page to select the Page Element. You generally just want to find the nearest parent element that contains all the child elements you want. For example, if you're on an image thumbnail website, you'd be looking for the nearest parent element that "contains" all the images. Just visually inspect the highlighted element to see if it contains what you need and click the Check Button to save. Then click the Toolbar Icon again to finalize any other settings and ACCEPT.
 
-Check out the [https://github.com/sixcious/infy-scroll/wiki/Element-Picker](Element Picker) section for more details and tips on how to use the EP.
+Check out the [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker) section for more details and tips on how to use the EP.
 
 #### Finding the Page Element Rule via DevTools
 Your browser comes equipped with DevTools. Here's how to find the Page Element with it:
