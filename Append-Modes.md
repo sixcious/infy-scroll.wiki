@@ -36,7 +36,23 @@ Unfortunately, some websites won't work in Iframe mode. Infy will try and let yo
 ## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
-#### Finding the Page Element Rule
+There are three ways to find the `Page Element Rule`:
+
+1. Infy's Auto Detect Page Element
+2. Infy's Element Picker
+3. Your Browser's DevTools
+
+#### Auto Detect Page Element
+The Auto Detect Page Element is a unique feature I designed that will actually generate the Page Element for you in one click. Just click the magnifying glass (or "search") button and Infy will use its algorithm to try and detect the page element on its own. After you click the button, it will highlight the page element in purple for a few seconds so you should be able to see if it guessed right just by visually looking at the page. It will then generate the Page Element Rule for you and show you the number of elements it found. If it looks right, you're ready to click the ACCEPT Button.
+
+#### Page Element Rule via the Element Picker
+You can click the "eye-dropper" button next to the Page Element Rule to enter the Element Picker mode. You'll then be able to click on any elmeent on the page to select the Page Element. You generally just want to find the nearest parent element that contains all the child elements you want. For example, if you're on an image thumbnail website, you'd be looking for the nearest parent element that "contains" all the images. Just visually inspect the highlighted element to see if it contains what you need and click the Check Button to save. Then click the Toolbar Icon again to finalize any other settings and ACCEPT.
+
+Check out the [https://github.com/sixcious/infy-scroll/wiki/Element-Picker](Element Picker) section for more details and tips on how to use the EP.
+
+#### Finding the Page Element Rule via DevTools
+Your browser comes equipped with DevTools. Here's how to find the Page Element with it:
+
 1. Right-click somewhere on the page
 2. `Inspect` to open your Browser's `DevTools`
 3. In `DevTools`, under the `Elements` tab, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
