@@ -20,7 +20,7 @@ Supported Events:
 3. GM_AutoPagerizeLoaded
 
 #### AutoPagerize_DOMNodeInserted
-This event is probably the most useful of the three, as it gives you access to the actual node that was appended.
+This event may be the most useful of the three, as it gives you access to the actual node that was appended.
 
 Example:
 ````
