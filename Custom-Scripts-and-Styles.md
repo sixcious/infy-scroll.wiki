@@ -24,7 +24,7 @@ This event may be the most useful of the three, as it gives you access to the ac
 
 Example:
 ````
-document.addEventListener("AutoPagerize_DOMNodeInserted", function(event) {
+document.addEventListener("AutoPagerize_DOMNodeInserted", function (event) {
   const node = event.target;
   const detail = event.detail;
   console.log("AutoPagerize_DOMNodeInserted - A new node was inserted. Its type is: " + node.nodeName);
@@ -39,7 +39,7 @@ This event is useful if you want to write a script that does something special w
 
 Example:
 ````
-document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
+document.addEventListener("GM_AutoPagerizeNextPageLoaded", function (event) {
   console.log("GM_AutoPagerizeNextPageLoaded - A new page has been appended.");
   // Do something with the nodes, e.g. remove a class or modify their opacity (for demonstration purposes)
   (event.target || document).querySelectorAll(".ajax-hide").forEach(node => {
