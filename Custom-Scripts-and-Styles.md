@@ -42,8 +42,7 @@ Example:
 document.addEventListener("GM_AutoPagerizeNextPageLoaded", function(event) {
   console.log("GM_AutoPagerizeNextPageLoaded - A new page has been appended.");
   // Do something with the nodes, e.g. remove a class or modify their opacity (for demonstration purposes)
-  const doc = event.target || document;
-  doc.querySelectorAll(".ajax-hide").forEach(node => {
+  (event.target || document).querySelectorAll(".ajax-hide").forEach(node => {
     node.classList.remove("ajax-hide");
     node.style.setProperty("opacity", "1", "important");
   });
