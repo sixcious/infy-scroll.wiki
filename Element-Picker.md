@@ -28,3 +28,6 @@ TODO
 
 ## How to find a Button using the EP
 TODO
+
+## A Note About Generated Selector and XPath Rules
+When using the EP or DevTools to generate a rule, you may want to alter it if it seems too verbose/specific. For example, if the rule is for a Next Link but the last segment of the Selector uses `nth-of-type(1-9)` or `nth-child(1-9)` or the last segment of the XPath uses `[1-9]`, this may fail on the next page because the link position changes on the next page. In this case, you may need to write a custom rule that takes into account the element's siblings or parent/children.
