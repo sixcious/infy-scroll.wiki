@@ -69,10 +69,7 @@ Instead of listening for custom events to be triggered by Infy, you can execute 
 This is a bit of a generic and rough example, but here's an outline to start with:
 
 ```
-// 1. Create the MutationObserver
-const observer = new MutationObserver(callback);
-
-// 2. Create the callback function the MutationObserver will call
+// 1. Create the callback function the MutationObserver will call
 function callback(mutations, observer) {
   for (const mutation of mutations) {
     if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
@@ -84,6 +81,9 @@ function callback(mutations, observer) {
     }
   }
 }
+
+// 2. Create the MutationObserver
+const observer = new MutationObserver(callback);
 
 // 3. Start observing the document
 observer.observe(document.body, { childList: true, subtree: true });
