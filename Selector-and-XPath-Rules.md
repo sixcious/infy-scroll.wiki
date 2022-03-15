@@ -32,6 +32,6 @@ This rule selects an anchor/link `a` element that contains the text, `foo`:
 My goal is to eventually write a tutorial on these two subjects in this guide when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
 
 ## Generating Selector and XPath Rules Automatically
-There's a couple of tools available for you to do all the dirty work and generate those CSS Selector and XPath expressions. You can use the custom built-in Element Picker or use your Browser's DevTools:
+There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
 1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
 2. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
