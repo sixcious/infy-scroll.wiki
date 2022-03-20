@@ -93,12 +93,14 @@ observer.observe(document.body, { childList: true, subtree: true });
 Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
 
 From simplest to complex:
-1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code
+1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code.
 2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to tell it which URL you want it to activate on.)
-3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll
+3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll.
 
 ## Custom Styles
-If you'd like to append your own custom stylesheet to the page, you can do this by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles#GM_AutoPagerizeLoaded).
+Need to inject your own custom stylesheet on the page? There's at least two ways to do this:
+1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus).
+2. Inject your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles#GM_AutoPagerizeLoaded).
 
 ## Infy's Custom Scripts
 For some popular websites, Infy has its own custom scripts built into it that will fix the images so you don't have to yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search that will try to fix missing image thumbnails in the appended search results.
