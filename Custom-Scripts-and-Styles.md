@@ -99,8 +99,8 @@ From simplest to complex:
 
 ## Custom Styles
 Need to inject your own custom stylesheet on the page? There's at least two ways to do this:
-1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus).
-2. Inject your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles#GM_AutoPagerizeLoaded).
+1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written.
+2. Append your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles#GM_AutoPagerizeLoaded).
 
 ## Infy's Custom Scripts
 For some popular websites, Infy has its own custom scripts built into it that will fix the images so you don't have to yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search that will try to fix missing image thumbnails in the appended search results.
