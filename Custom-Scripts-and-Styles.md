@@ -1,4 +1,4 @@
-On occassion, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images or even write a script that injects a custom stylesheet that affects all the appended elements.
+On occassion, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images or hides or removes elements from the page.
 
 There's three ways to write a custom script.
 
