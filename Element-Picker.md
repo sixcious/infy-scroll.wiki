@@ -17,7 +17,7 @@ Instead of trying to generate a rule for the next link directly, try generating 
 
 Important: Before settling on the current page rule, make sure you can go to the next link via the EP's `Next Element` DOM Traversal Button (otherwise you may not be on the right "level" and may need to go up or down a level using the buttons).
 
-We now have a rule for the current page number. Now, when you go back to Infy's UI, you'll want to modify the rule as follows to point it to its sibling (the next link) like so:
+We now have a rule for the current page number. Now, when you go back to the UI, you'll want to modify the rule as follows to point it to its sibling (the next link) like so:
 - Selector: Add ` + a` to the end of the rule.
 - XPath: Add `/following-sibling::a` to the end of the rule.
 
