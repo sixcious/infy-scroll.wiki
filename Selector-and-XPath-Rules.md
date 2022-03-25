@@ -3,8 +3,8 @@ Selector and XPath rules let you tell the browser how to find an element on the 
 You can enter rules to find the following elements:
 1. `Next Link`
 2. `Prev Link`
-3. `Page Element` (applies to Infy Scroll only)
-4. `Button`
+3. `Button`
+4. `Page Element` (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
 Selectors (or CSS Selectors) are used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular.
