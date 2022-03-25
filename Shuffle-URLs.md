@@ -10,7 +10,7 @@ Here's an example:
 
 Please note that the starting URL (page=1) is not included in the shuffled array; just the incremented URLs.
 
-You can also turn on `Auto Repeat/Slideshow` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
+You can also turn on `Auto Slideshow` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
 
 Also, you can adjust the `Shuffle Limit` in the Options to set a max upper bound in Normal Incrementing mode, which will apply in both directions.
 For example, a `Shuffle Limit` of `1000` means it will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
