@@ -3,9 +3,12 @@ While Infy was designed to work with as many websites as possible, some websites
 Here are a few types of these incompatible websites.
 
 ## JavaScript Links
-Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that navigates you to the next link. This style of URL is considered bad web design practice and dated by today's standards. An example of a JavaScript link would be something like the following:
+Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that navigates you to the next link. This style of URL is considered bad web design practice and dated by today's standards.
 
-`<a href="javascript:navigateToNextURL('foo', 2);">Next</a>`
+###### Example Code
+````
+<a href="javascript:navigateToNextURL('foo', 2);">Next</a>
+````
 
 ###### Example Website
 TODO
@@ -14,7 +17,16 @@ TODO
 Because browsers strongly discourage extensions from executing dynamic code, there isn't a simple solution. However, in some cases, you may be able to make it work with Infy. Try clicking the Next link and see what the final URL is in your browser's address bar; if it's just doing something simple like incrementing a page number, you can try using the Increment URL action.
 
 ## Forms
-Some sites use `form`s wrapped around their next buttons, not links. The form usually uses the `post` method, so it doesn't update the URL in your address bar with the inputs it used to find the next page.
+Some sites use forms as their next buttons, not links. The `form` usually uses the `post` method, so it doesn't update the URL in your address bar with the inputs it used to find the next page.
+
+###### Example Code
+````
+<form method="post" action="/search">
+  <input type="hidden" name="query" value="foo">
+  <input type="hidden name="page" value="2">
+  <button type="submit">Next</button>
+</form>
+````
 
 ###### Example Website
 https://www.startpage.com
