@@ -1,6 +1,6 @@
 For some sites, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images.
 
-There's two types of custom scripts you can write that can interact with Infy:
+There's two types of scripts you can write:
 
 1. Scripts that listen for Custom Events
 2. Scripts that implement a MutationObserver
