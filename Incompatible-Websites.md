@@ -3,7 +3,7 @@ While Infy was designed to work with as many websites as possible, some websites
 Here are a few types of these incompatible websites.
 
 ## JavaScript Links
-Some sites have a next link that doesn't actually point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that tries and calculates the next link. This style of URL is considered bad web design practice and dated by today's standards. An example of a JavaScript link would be something like the following: `<a href="javascript:pagination.navigateToNextURL('foo', 2);">Next</a>`.
+Some sites have a next link that doesn't actually point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that calculates the next link. This style of URL is considered bad web design practice and dated by today's standards. An example of a JavaScript link would be something like the following: `<a href="javascript:pagination.navigateToNextURL('foo', 2);">Next</a>`.
 
 ###### Example Website
 TODO
