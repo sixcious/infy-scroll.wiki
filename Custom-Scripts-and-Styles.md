@@ -1,18 +1,18 @@
-On occassion, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images or hides or removes elements from the page.
+For some sites, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images.
 
-There's three ways to write a custom script.
+There's two types of custom scripts you can write that can interact with Infy:
 
-## Built-in Custom Scripts (TBD)
-The ideal scenario would be to simply paste a custom script inside Infy Scroll's `Scripts and Styles` Dialog. Unfortunately, Chrome is being extremely restrictive about allowing extensions to execute custom JavaScript code in their new Manifest V3 (MV3). Therefore, I'm currently taking a wait-and-see approach to see if they'll permit it. Perhaps wishful thinking, but it could be something as simple as an optional permission/toggle you have to enable. You could then just paste the custom script inside Infy's `Scripts and Styles` Dialog and be done.
+1. Scripts that listen for Custom Events
+2. Scripts that implement a MutationObserver
 
 ## Custom Events
-It's possible to write an external custom script that simply listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered. AutoPagerize extensions trigger several events like `AutoPagerize_DOMNodeInserted`.
+It's possible to write a custom script that listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered by Infy.
 
 First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
 
 `Trigger Custom Events when new nodes or pages are appended`
 
-Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use (for example, help with lazy loading images). Here's an example userscript from Greasy Fork: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
+Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use. For example, here's a userscript from Greasy Fork that helps with lazily loaded images: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
 
 Supported Events:
 1. AutoPagerize_DOMNodeInserted
@@ -99,7 +99,7 @@ From simplest to complex:
 
 ## Custom Styles
 Need to inject your own custom stylesheet on the page? There's at least two ways to do this:
-1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written.
+1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written for that site.
 2. Append your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles#GM_AutoPagerizeLoaded).
 
 ## Infy's Custom Scripts
