@@ -1,0 +1,21 @@
+While Infy was designed to work with as many websites as possible, some websites use techniques that make it hard or impossible to work with.
+
+Here are a few types of these incompatible websites.
+
+## JavaScript Links
+Some sites have a next button that doesn't actually point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that tries and calculates the next link. This style of URL is considered bad web design practice and dated by today's standards. An example of a JavaScript link would be something like the following: `<a href="javascript:pagination.navigateToNextURL('foo', 2);">Next</a>`.
+
+###### Example Website
+TODO
+
+###### Possible Solution
+Because browsers strongly discourage extensions from executing dynamic code, there isn't a simple solution. However, in some cases, you may be able to make it work with Infy. Try clicking the Next link and see what the final URL is in your browser's address bar; if it's just doing something simple like incrementing a page number, you can try using the Increment URL action.
+
+## Forms
+Some sites use `form`s wrapped around their next buttons, not links. The form usually uses the `post` method, so it doesn't update the URL in your address bar with the inputs it used to find the next page.
+
+###### Example Website
+https://www.startpage.com
+
+###### Possible Solution
+You may be able to make it work by using the Increment URL action to construct a URL that contains both the form's action with the inputs the form is expecting. Try using DevTools to inspect the website and look at the HTML of the `form`. For example, if the form's `action` is `/search` and you can see the inputs inside the form's HTML are `query` and `page`, you could construct a URL like `https://www.example.com/search?query=foo&page=2` and have it keep incrementing the page number. This may not work if the website requires the form to be submitted via the `post` method, but is worth a try.
