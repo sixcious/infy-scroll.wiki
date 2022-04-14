@@ -1,9 +1,5 @@
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. You may also not see anything (a blank or empty page). This will usually only happen when the Append Mode is either `Element` or `Page`.
 
-Here's an example:
-
-<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/help/images-not-loading.png" height="auto" title="Images Not Loading">
-
 There's three strategies with dealing with this problem:
 1. Fix Lazy Loading
 2. Iframe and Element Iframe Append Modes
