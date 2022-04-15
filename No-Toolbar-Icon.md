@@ -1,10 +1,14 @@
-After installing Infy, you should see its `Infinity` icon show up on your toolbar. If you aren't seeing it, please follow these steps (depending on your browser).
+After installing the extension, you should see its icon show up on your toolbar. If you aren't seeing it, please follow these steps (depending on your browser).
 
 ## Chrome
-1. Click the `Puzzle Piece` icon on your toolbar next to the browser's menu
+1. Click the `Puzzle Piece` icon on your toolbar
 2. Find the extension in the list and click the `Pin` button
 
 <img src="https://raw.githubusercontent.com/sixcious/assets/main/wiki/toolbar-chrome.png" height="auto" title="Chrome Toolbar">
+
+## Edge
+1. Click the `Puzzle Piece` icon on your toolbar
+2. Find the extension in the list and click the `Show in toolbar (Eye Icon)` button
 
 ## Firefox
 1. From the main `Browser Menu`, click `Customize (Paintbrush Icon)`
