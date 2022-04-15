@@ -1,6 +1,27 @@
-While Infy was designed to work with as many websites as possible, some websites use techniques that make it hard or impossible to work with.
+While Infy was designed to work with as many websites as possible, some websites use techniques that make it hard or impossible to work with. The following are a few types of these incompatible websites:
 
-Here are a few types of these incompatible websites.
+- Single Page Applications
+- JavaScript Links
+- Forms
+
+## Single Page Applications
+Some sites are intentionally designed to not be viewed as multiple pages, but rather as a Single Page Application (SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
+
+###### Example Code
+This is a pretty broad category that encompasses a lot of different types of websites, so it's hard to give just one example. However, if you inspect their Next buttons and it doesn't look like it's a link, it might be an SPA, like the following:
+
+````
+<button>Next</button>
+````
+
+###### Example Website
+This type encompasses a lot of sites, such as:
+- Complex AJAX Websites
+- Manga or Comic Readers
+- Novel Readers
+
+###### Possible Solution
+TODO
 
 ## JavaScript Links
 Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. The JavaScript code usually calls a function that navigates you to the next link. This style of URL is considered bad web design practice and dated by today's standards.
