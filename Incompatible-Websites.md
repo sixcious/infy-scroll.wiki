@@ -1,11 +1,11 @@
 While Infy was designed to work with as many websites as possible, some websites use techniques that make it hard or impossible to work with. The following are a few types of these incompatible websites:
 
-- Single Page Applications
+- Single-page Applications
 - JavaScript Links
 - Forms
 
-## Single Page Applications
-Some sites are intentionally designed to not be viewed as multiple pages, but rather as a Single Page Application (SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
+## Single-page Applications
+Some sites are intentionally designed to not be viewed as multiple pages, but rather as a [Single-page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
 
 ###### Example Code
 This is a pretty broad category that encompasses a lot of different types of websites, so it's hard to give just one example. However, if you inspect their Next buttons and it doesn't look like it's a link, it might be an SPA, like the following:
