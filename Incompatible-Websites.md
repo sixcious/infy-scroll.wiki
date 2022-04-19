@@ -32,11 +32,11 @@ Some sites have a next link that doesn't point to a normal URL, but rather a `ja
 ````
 
 ````
-<a href="#" onclick="navigateToNextURL('foo', 2); return false;">Next</a>
+<a href="#" onclick="self.location='/foo/2'; return false;">Next</a>
 ````
 
 ###### Example Website
-TODO
+https://www.fanfiction.net
 
 ###### Possible Solution
 Because browsers strongly discourage extensions from executing dynamic code, there isn't a simple solution. However, in some cases, you may be able to make it work with Infy. Try clicking the Next link and see what the final URL is in your browser's address bar; if it's just doing something simple like incrementing a page number, you can try using the Increment URL action.
