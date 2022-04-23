@@ -29,12 +29,14 @@ Inside the AP Database are what's known as generic (short) URL patterns that cov
 
 There is also something called a `Microformat` which has a URL pattern of `.*`, or virtually any URL. However, the Microformat only applies when a website decides to go out of its way to use a specific AP class name for its page element (specifically, `autopagerize_page_element`). Therefore, you generally don't need to worry about excluding the Microformat.
 
-Here's a selected list of the Generic Database URL Patterns you may want to exclude:
-1. `.*` (The Microformat)
-2. `^https?://.`
-3. `^https?://..`
-4. `^https?://...`
-5. `^https?://.+`
+Here's a selected list of the Generic Database URL Patterns you may want to exclude. Parenthesis have been added for your convenience so you can copy and paste them in your Blacklist or Whitelist:
+1. `(^https?://.)`
+2. `(^https?://..)`
+3. `(^https?://...)`
+4. `(^https?://.+)`
+
+###### Generic Database URLs - Why are the parenthesis needed?
+When targeting generic database URLs in your Blacklist/Whitelist, you'll want to surround them in `(` and `)`. So, for example `^https?://.` would become `(^https?://.)`. This lets you exclude just the one database URL `^https?://.` specifically without excluding every other database URL that matches the generic regular expression.
 
 ## Database Auto-Update Schedule
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
