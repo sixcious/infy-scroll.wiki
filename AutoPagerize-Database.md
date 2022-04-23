@@ -1,9 +1,9 @@
-After you install Infy, it should automatically download the AutoPagerize (AP) Database.
+After you install Infy, it should automatically download the AutoPagerize (AP) Database, allowing it to work out of the box on thousands of websites.
 
 ## What is the AutoPagerize Database?
-The AP Database is a user-curated list of URLs with the settings needed to find the next link and page element to append. The database is what allows AutoPagerize extensions and Infy to work out of the box on all these websites. Under Infy's Database Options section, you can check the database stats, including how many database URLs there are and the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
+The AP Database is a user-curated list of URLs with the settings needed to find the next link and page element to append. The database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can check the database stats, including how many database URLs there are and the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
 
-The database is a very large file (over 2MB!) and served and stored in [JSON](https://wikipedia.org/wiki/JSON) format. If you'd like to view the database, you can visit the Wedata website below where it's stored and maintained:
+The database is a very large file (over 2MB!) and served and stored in [JSON](https://wikipedia.org/wiki/JSON) format. If you'd like to view the database, you can visit the Wedata website where it's stored and maintained:
 http://wedata.net/databases/AutoPagerize/items
 
 To contribute and add or update a database URL, please check the contributing section below.
@@ -55,7 +55,7 @@ If you have a custom database of URLs you'd like Infy to use, you can check the 
 - `insertBefore` (Optional) An XPath expression that adjusts the insertion point (rarely used)
 
 ## Contributing to the AutoPagerize Database
-If you'd like to add a new URL to the database (or update one that is no longer working), you can contribute to it.
+If you'd like to add a new URL to the database (or update one that is no longer working), you can contribute to it. The Database settings use XPath and Regular Expressions.
 
 The AP Database is located at:
 http://wedata.net/databases/AutoPagerize/items
