@@ -1,18 +1,22 @@
-If you decide to use Infy manually (by clicking its toolbar icon), there's basically two components in the UI that you'll be dealing with: Actions and Append Modes:
+Actions are what allow us to find the next page in a series of pages. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time. There's four different actions at your disposal:
 
-1. Actions - Lets Infy find the next page
-2. Append Modes - How the page should be appended
-
-In order to find the next page, Infy features 4 different actions at your disposal. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time.
-
-Action List
 1. Next Link
 2. Increment URL
 3. Click Button
 4. URL List
 
 ## Next Link
-Finding the next link requires an algorithm. Infy's algorithm first attempts to look at the `Next Rule` (Selector or XPath). If it can't find a link using the rule, it then defaults to looking at the `Next Keywords` (found in Infy's Options Page) and trying to parse the page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
+Many pages have a next link that take you to the next page.
+
+#### Automatically Finding the Next Link
+Infy will automatically try to find the next link using its algorithm, so you may not need to configure anything. The algorithm first attempts to use the `Next Rule` (Selector or XPath). The default Selector rule `[rel='next']` works on many websites. If it can't find a link using the rule, it then tries using the `Next Keywords` (found in the Options Page) to parse the entire page for a link that has one of those keywords. You can edit the rule in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
+
+#### Manually Finding the Next Link
+If it's not finding the next link automatically from the default rule, you'll need to manually set it yourself. There's two ways to do this:
+1. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
+2. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/ElementPicker)
+
+Important: You should also make sure there actually *is* a link on the page. Some websites are actually [Single-page Applications](https://github.com/sixcious/infy-scroll/wiki/Incompatible-Websites) that use AJAX techniques, not links. You'll need to inspect the page using DevTools to verify there's a link.
 
 #### Prev Link
 Need to follow the Previous Link instead? You can change the `Link Type` from Next to Prev and Infy will start using the Prev Rule and Keywords.
@@ -41,7 +45,7 @@ This principle also applies to Database URLs, which are always designed to have 
 That said, you can always override this and have Infy always fall back on Keywords no matter what. You can do this by manually going into Infy's Popup Window and entering the Setup and checking the `Look for links using Keywords if the Rule fails` checkbox.
 
 ## Increment URL
-Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets.
+If the URL has a number or something that can be incremented, you can try using this action. Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets you define.
 
 #### Decrementing URLs
 Need to decrement instead? Just negate the `Interval` and use a negative number like -1.
