@@ -3,7 +3,7 @@ After you install Infy, it should automatically download the AutoPagerize (AP) D
 ## What is the AutoPagerize Database?
 The AP Database is a user-curated list of URLs with the settings needed to find the next link and page element to append. The database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can check the database stats, including how many database URLs there are and the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
 
-The database is a very large file (over 2MB!) and served and stored in [JSON](https://wikipedia.org/wiki/JSON) format. If you'd like to view the database, you can visit the Wedata website where it's stored and maintained:
+The database is essentially a very large text file and served and stored in [JSON](https://wikipedia.org/wiki/JSON) format. If you'd like to view the database, you can visit the Wedata website where it's stored and maintained:
 http://wedata.net/databases/AutoPagerize/items
 
 To contribute and add or update a database URL, please check the contributing section below.
