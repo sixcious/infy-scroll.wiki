@@ -4,7 +4,7 @@ Welcome to the Infy Scroll Wiki and Help Guide! This guide tries to cover any qu
 
 ## Getting Started
 The first couple things you will want to do after installing Infy are to:
-1. Setup the [AutoPagerize Database](https://github.com/sixcious/infy-scroll/wiki/AutoPagerize-Database)
+1. Setup the [Database](https://github.com/sixcious/infy-scroll/wiki/Database)
 2. Learn how to [Save a few URLs](https://github.com/sixcious/infy-scroll/wiki/Saving-URLs) **(Optional)**
 3. Allow Access to [Incognito/Private Windows or Local Files](https://github.com/sixcious/infy-scroll/wiki/Supporting-Private-(Incognito)-Windows-and-Local-Files) **(Optional)**
 4. Learn about [Selectors and XPath](https://github.com/sixcious/infy-scroll/wiki/Selector-and-XPath-Rules) **(If Applicable)**
