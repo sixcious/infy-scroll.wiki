@@ -1,11 +1,12 @@
 For some sites, you may want to execute some custom JavaScript code whenever Infy appends a new page. For example, you may want to write custom code that fixes missing images.
 
+## Custom Scripts
 There's two types of scripts you can write:
 
 1. Scripts that listen for Custom Events
 2. Scripts that implement a MutationObserver
 
-## Custom Events
+### Custom Events
 It's possible to write a custom script that listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered by Infy.
 
 First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
@@ -63,7 +64,7 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
 }, false);
 ````
 
-## MutationObserver
+### MutationObserver
 Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
 
 This is a bit of a generic and rough example, but here's an outline to start with:
@@ -106,3 +107,5 @@ Need to inject your own custom stylesheet on the page? There's at least two ways
 For some popular websites, Infy has its own custom scripts built into it that will fix the images so you don't have to yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search that will try to fix missing image thumbnails in the appended search results.
 
 Because the scripts are hardcoded though, an update will be required if the website changes its code. If the scripts are causing problems (or if you prefer to do so for any other reason), you can disable them in Infy's Options Page under the `EXTRA` section and unchecking the `Enable Infy's Custom Scripts` option.
+
+## Appending Each Page's Scripts and Styles
