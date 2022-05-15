@@ -108,4 +108,4 @@ For some popular websites, Infy has its own custom scripts built into it that wi
 
 Because the scripts are hardcoded though, an update will be required if the website changes its code. If the scripts are causing problems (or if you prefer to do so for any other reason), you can disable them in Infy's Options Page under the `EXTRA` section and unchecking the `Enable Infy's Custom Scripts` option.
 
-## Appending Each Page's Scripts and Styles
+## Append Each Page's Scripts and Styles
