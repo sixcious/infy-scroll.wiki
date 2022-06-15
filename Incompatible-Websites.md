@@ -8,7 +8,7 @@ While Infy was designed to work with as many websites as possible, some websites
 Some sites are intentionally designed to not be viewed as multiple pages, but rather as a [Single-page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
 
 ###### Example Website
-This type encompasses a lot of sites, such as:
+It's difficult to give just one example website because this type encompasses a *lot* of sites, such as:
 - Complex AJAX Websites
 - Manga or Comic Readers
 - Novel Readers
