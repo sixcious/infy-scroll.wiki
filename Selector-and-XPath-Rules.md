@@ -1,4 +1,4 @@
-Selector and XPath rules let you tell the browser how to find an element on the page (such as a Next Link).
+Selector and XPath rules let you tell the browser how to find an element on the page, such as a Next Link.
 
 You can enter rules to find the following elements:
 1. `Next Link`
