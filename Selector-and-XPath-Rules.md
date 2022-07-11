@@ -33,9 +33,9 @@ This path selects an `a` element that contains the substring text content, `foo`
 - XPath: `a[contains(.,'foo')]`;
 
 #### Next Sibling
-This path selects a `span`'s next sibling, an `a` element. Selecting the next sibling is something you may commonly need to use when writing a path for a next link. For example, on many websites, the current page number (Page `1`) is the only thing unique about the path to the next link. So we use the fact that it's a `span` (and not an `a`) and select its following sibling `a`, the next page link.
-- Selector: span.current + a
-- XPath: `span[@class='current']/following-sibling::a
+This path selects a `span`'s next sibling, an `a` element. Selecting the next sibling is something you may commonly need to use when writing a path for a next link. For example, on many websites, the current page number (say you're on Page `1`) is the only thing unique about the path to the next link. So we use the fact that it's a `span` (and not an `a` like Page `2` and the other page numbers) and select its following sibling `a`, the next page link.
+- Selector: `span.current + a`
+- XPath: `span[@class='current']/following-sibling::a`
 
 #### Parent that contains a specific child (XPath Only)
 This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this. The first path selects the parent element `ul` that contains a specific direct child element `li`. If the child element is not a direct descendant of the parent, replace the `/` with `//` as shown in the second line:
