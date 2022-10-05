@@ -18,7 +18,7 @@ When you have the `Auto-activate` checkbox checked, you'll have a `Database Blac
 When you uncheck the `Auto-activate` checkbox, you'll instead have a `Database Whitelist`. **This lets you disallow all Database URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on.** This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `www.google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
 ## Example Blacklist/Whitelist URLs
-1. `www.google.com/search` - This `Substring Pattern` will disallow (or allow) any URL that has the substring `www.google.com/search` in it
+1. `www.google.com/search` - This `Substring Pattern` will match any URL that has the substring `www.google.com/search` in it
 2. `*google.com/*` - This `Wildcard Pattern`, as indicated by the `*` characters in it, is a more general URL pattern of the above substring
 3. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, gives a more fine-tuned restriction of the above Patterns
 4. `"https://www.google.com/search?q=this-exact-url"` - This `Exact` URL, as indicated by the surrounding `"` characters, will only match this one (single) URL
