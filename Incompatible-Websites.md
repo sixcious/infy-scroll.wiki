@@ -48,7 +48,7 @@ https://www.startpage.com
 ````
 <form method="post" action="/search">
   <input type="hidden" name="query" value="foo">
-  <input type="hidden name="page" value="2">
+  <input type="hidden" name="page" value="2">
   <button type="submit">Next</button>
 </form>
 ````
