@@ -23,8 +23,8 @@ You can enter URLs to blacklist or whitelist in five different ways: Substring P
 Below is an example of each type:
 
 1. `www.google.com/search` - This `Substring Pattern` will match any URL that has the substring `www.google.com/search` in it
-2. `*google.com/*` - This `Wildcard Pattern`, as indicated by the `*` characters in it, is a more general URL pattern of the above substring
-3. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, matches multiple domains like .com and .co.jp
+2. `*google.com/*` - This `Wildcard Pattern`, as indicated by the `*` characters in it, will match any URL that has `google.com/` in it
+3. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, matches multiple domains like google.com and google.co.jp
 4. `"https://www.google.com/search?q=this-exact-url"` - This `Exact` URL, as indicated by the surrounding `"` characters, will only match this one (single) URL
 5. `(^https?://.)` - This `Database` URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
 
