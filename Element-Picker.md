@@ -24,10 +24,11 @@ We now have a rule for the current page number. Now, when you go back to the UI,
 By using this strategy, our rule is basically saying: "Choose the link that follows whatever the current page number is." Since the rule for the current page number is robust, this should hopefully work well enough as we go from page to page.
 
 ## How to find the Page Element using the EP
-TODO
+The page element is the "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
+
+The goal is to try to find the "nearest parent" of all the child items. Using the EP, you can try clicking around, and if you can highlight all the elements (e.g. all the Google Search results on the page), you're done. One other strategy you can try is to just click on any of the elements (e.g. any individual Google Search result) and then keep clicking the Up DOM Traversal Button in the EP's window. This will keep moving the parent up one level. Stop when you see that all the elements are highlighted.
+
+After you've found your "nearest parent" using the EP, I recommend adding a `> *` (Selector) or `//*` (XPath) to target the children themselves, though this step isn't necessary most of the time.
 
 ## How to find a Button using the EP
-TODO
-
-## A Note About Generated Selector and XPath Rules
-When using the EP or DevTools to generate a rule, you may want to alter it if it seems too verbose/specific. For example, if the rule is for a Next Link but the last segment of the Selector uses `nth-of-type(1-9)` or `nth-child(1-9)` or the last segment of the XPath uses `[1-9]`, this may fail on the next page because the link position changes on the next page. In this case, you may need to write a custom rule that takes into account the element's siblings or parent/children.
+Finding a button should be pretty straightforward: Just click on the button on the page using the EP. Just be aware of the element tag name the EP shows you. You may need to click the Up or Down DOM Traversal Buttons to dig up or down a level or two. Buttons are usually going to be `button`, `a`, or `div` elements.
