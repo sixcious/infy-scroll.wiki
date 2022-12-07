@@ -36,6 +36,9 @@ Unfortunately, some websites won't work in Iframe mode. Infy will try and let yo
 ## Element (AutoPagerize)
 The Element mode basically mimics the AutoPagerize extension. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
+#### What is a Page Element?
+The page element is simply the specific "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
+
 There are three ways to find the `Page Element Rule`:
 
 1. Infy's Auto Detect Page Element
