@@ -1,11 +1,8 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
 You can add new saves in two ways:
-1. Using the Popup Window and by clicking the `Heart Button` in the top-right corner, followed by `YES` and then `ACCEPT` to finalize the save
+1. Using the Popup Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
 2. Using the Options Saves section and by clicking the `ADD SAVE` Button (0.8)
-
-## Saving URLs - An Important Reminder
-In order to actually save the URL, you must click the `YES` in the dialog and then also click the `ACCEPT` Button in the UI Window to finalize the save.
 
 ## Save Types
 For convenience, you can choose between three types of Saves:
@@ -55,10 +52,39 @@ Here are two important things to keep in mind when using it:
 #### Exact
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
 
-## Save Keys
-- `url`
-- `action`
-- `append`
-- `nextLink`
-- `prevLink`
-- `button`
+## Save Format
+This section only applies to when you're adding or editing a save using the Options Saves screen, or if you're editing the Backup text. Saves are stored as an array `[]` of objects `{}` in JSON format:
+
+````
+[
+  {
+    "action": "next",
+    "append": "element",
+    "nextLink": "[rel='next']",
+    "pageElement": "body > *",
+    "url": "www.example.com",
+    "type": "pattern"
+  }
+]
+````
+
+#### Save Keys and Values
+
+| Key | Example Values | Description
+| - | - | -
+| id  | `1` | The id, sequenced in the order of creation
+| date | `"2022-12-22T16:09:42.920Z"` | The date the save was created (but not updated)
+| url | `"https://www.example.com"` `"*example.com*"` `"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
+| type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex
+| action | `"next"` `"prev"` `"increment"` `"button"` `"list"` | The action to perform, can be omitted
+| append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use, can be omitted (except if it's iframe)
+| nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
+| prevLink | `"[rel='prev']"` `"//*[@rel='prev']"` | The Prev Link Path (Selector or XPath)
+| button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
+| interval | `1` | Number indicating the interval in the Increment URL action
+| iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
+| pageElement | `"body > *"` `"//body/*"` | The Page Element Path (Selector or XPath)
+| insertBefore |
+| pageElementIframe |
+| removeElement
+| mediaType |
