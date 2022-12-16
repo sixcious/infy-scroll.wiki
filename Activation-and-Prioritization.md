@@ -2,7 +2,7 @@ Infy Scroll can activate itself in a variety of ways because it supports multipl
 
 ## Collection Priority
 Infy checks the following collections in this order until it finds a match:
-1. Saved URLs
+1. Saves
 2. Databases
 
 In other words, Saved URLs have higher priority over Database URLs. This essentially allows you to override a Database URL with your own Saved URL, even if they both have the same exact URL pattern.
