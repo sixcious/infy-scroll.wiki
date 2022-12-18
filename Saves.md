@@ -78,10 +78,36 @@ This section only applies to when you're adding or editing a save using the Opti
 | type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex
 | action | `"next"` `"prev"` `"increment"` `"button"` `"list"` | The action to perform, can be omitted
 | append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use, can be omitted (except if it's iframe)
+
+##### Next Link Action
+
+| Key | Example Values | Description
+| - | - | -
 | nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
 | prevLink | `"[rel='prev']"` `"//*[@rel='prev']"` | The Prev Link Path (Selector or XPath)
+
+##### Click Button Action
+
+| Key | Example Values | Description
+| - | - | -
 | button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
-| interval | `1` | Number indicating the interval in the Increment URL action
+
+##### Increment URL Action
+
+| Key | Example Values | Description
+| - | - | -
+| interval | `1` | Number indicating the interval in the Increment URL action, can be negative to decrement
+| selectionStart | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
+| selectionEnd | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
+| selectionStrategy | `smart` `lastnumber` `firstnumber` `custom` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
+| base  | `1-36` | The type of base the selection to increment, can be a Number or String
+| baseCase | `lowercase` `uppercase` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
+
+
+##### Append Modes
+
+| Key | Example Values | Description
+| - | - | -
 | iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
 | pageElement | `"body > *"` `"//body/*"` | The Page Element Path (Selector or XPath)
 | insertBefore |
