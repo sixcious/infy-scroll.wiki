@@ -18,7 +18,7 @@ Instead of trying to generate a rule for the next link directly, try generating 
 Important: Before settling on the current page rule, make sure you can go to the next link via the EP's `Next Element` DOM Traversal Button (otherwise you may not be on the right "level" and may need to go up or down a level using the buttons).
 
 We now have a rule for the current page number. Now, when you go back to the UI, you'll want to modify the rule as follows to point it to its sibling (the next link) like so:
-- Selector: Add ` + a` to the end of the rule.
+- Selector: Add ` + a` to the end of the rule. (Or add ` + * a` if the `a` might be on a lower level in the subtree.)
 - XPath: Add `/following-sibling::a` to the end of the rule.
 
 By using this strategy, our rule is basically saying: "Choose the link that follows whatever the current page number is." Since the rule for the current page number is robust, this should hopefully work well enough as we go from page to page.
