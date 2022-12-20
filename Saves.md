@@ -80,11 +80,14 @@ This section only applies to when you're adding or editing a save using the Opti
 | append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use, can be omitted (except if it's iframe)
 
 ##### Next Link Action
+Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
 
 | Key | Example Values | Description
 | - | - | -
 | nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
-| prevLink | `"[rel='prev']"` `"//*[@rel='prev']"` | The Prev Link Path (Selector or XPath)
+| nextLinkType | `selector` `xpath` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
+| nextLinkProperty | `[href]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to [href]) - May be removed in the future
+
 
 ##### Click Button Action
 
