@@ -114,7 +114,8 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | -
 | iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
 | pageElement | `"body > *"` `"//body/*"` | The Page Element Path (Selector or XPath)
-| insertBefore |
-| pageElementIframe |
-| removeElement
-| mediaType |
+| pageElementIframe | `"trim"` `"import"` | String indicating the Page Element Iframe append mode to use, if selected (Optional)
+| pageElementType | `"selector"` `"xpath"` | String indicating the Page Element Path Type (Optional, as it will be auto-detected)
+| insertBefore | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
+| removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
+| mediaType | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
