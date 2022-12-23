@@ -68,14 +68,16 @@ This section only applies to when you're adding or editing a save using the Opti
 ]
 ````
 
-#### Save Keys and Values
+## Save Keys and Values
+
+#### Metadata
 
 | Key | Example Values | Description
 | - | - | -
 | id  | `1` | The id, sequenced in the order of creation
-| date | `"2022-12-22T16:09:42.920Z"` | The date the save was created (but not updated)
+| date | `"2022-12-22T16:09:42.920Z"` | The date the save was created (but not updated), optional
 | url | `"https://www.example.com"` `"*example.com*"` `"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
-| type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex
+| type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex if omitted
 | action | `"next"` `"prev"` `"increment"` `"button"` `"list"` | The action to perform, can be omitted
 | append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use, can be omitted (except if it's iframe)
 
@@ -89,13 +91,6 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | nextLinkType | `selector` `xpath` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | `[href]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to [href]) - May be removed in the future
 
-
-##### Click Button Action
-
-| Key | Example Values | Description
-| - | - | -
-| button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
-
 ##### Increment URL Action
 
 | Key | Example Values | Description
@@ -106,7 +101,22 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | selectionStrategy | `smart` `lastnumber` `firstnumber` `custom` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
 | base  | `1-36` | The type of base the selection to increment, can be a Number or String
 | baseCase | `lowercase` `uppercase` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
+| errorSkip | `10` | Number, the error skip (Optional)
+| shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
 
+##### Click Button Action
+
+| Key | Example Values | Description
+| - | - | -
+| button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
+| buttonType | `selector` `xpath` | The button's path type (Optional, as the path type will be auto detected if this is omitted)
+| buttonPosition | `1000` | If the button is detected manually, this is the button's position from the bottom of tne page in pixels (Optional)
+
+##### URL List Action
+
+| Key | Example Values | Description
+| - | - | -
+| list | `["https://www.ex.com/1", "https://www.ex.com/2"]` | The array of URL strings the list comprises of
 
 ##### Append Modes
 
