@@ -42,6 +42,10 @@ This is more of an advanced topic, but you may need to write a path that targets
 - XPath `//ul[@class='grid'][./li[@class='bad-li']]`
 - XPath `//ul[@class='grid'][.//a[@class='bad-a']]`
 
+#### Parent that doesn't contain a specific child (XPath Only)
+This is the opposite of the above and selects a parent `li` that doesn't contain a `div` child with the class of image.
+- XPath `//li[@class='list-item'][not(.//div[@class='image'])]`
+
 ## Selector and XPath Tutorial
 My goal is to eventually write a tutorial on these two subjects in this guide when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
 
