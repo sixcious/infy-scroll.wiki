@@ -1,5 +1,5 @@
 ## Version 0.8 Eightfinity Edition
-<b>Coming soon to web stores in 2023 (Currently on GitHub)</b>
+<b>Planned for release in 2023 (Currently on GitHub)</b>
 - New AJAX Append Mode (Experimental)
 - New SPA option (Experimental)
 - New Dark Mode Theme (Experimental)
