@@ -32,3 +32,12 @@ After you've found your "nearest parent" using the EP, I recommend adding a `> *
 
 ## How to find a Button using the EP
 Finding a button should be pretty straightforward: Just click on the button on the page using the EP. Just be aware of the element tag name the EP shows you. You may need to click the Up or Down DOM Traversal Buttons to dig up or down a level or two. Buttons are usually going to be `button`, `a`, or `div` elements.
+
+## Path Colors
+Almost always, Selector and XPath expressions will display in the normal color. However, you may see them show up in the following colors:
+
+- Red: This means the path wasn't verified to match the element and may not be correct
+- Orange: This indicates that the alternate algorithm was used to generate the path because the preferred algorithm failed to generate a working path
+
+#### A note about SVG Elements
+If you see a red or orange color, it's usually going to be when you're using XPath and when picking [SVG Elements](https://developer.mozilla.org/en-US/docs/Web/SVG/Element). The reason is because they belong to a different namespace URI. The solution is, instead of writing `//svg`, write `//*[name()='svg']`. Currently, the `svg` element is handled this way internally in the Element Picker, but for brevity, child svg elements like `path` and `use` are not. If you need a working path for these child SVG elements you can manually add in the `name()` to them as described above or just switch to Selector.
