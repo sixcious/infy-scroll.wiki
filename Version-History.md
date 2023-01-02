@@ -1,5 +1,3 @@
-# Infy Scroll Version History
-
 ## Version 0.8 Eightfinity Edition
 <b>Released on ?</b>
 - New AJAX Append Mode (Experimental)
