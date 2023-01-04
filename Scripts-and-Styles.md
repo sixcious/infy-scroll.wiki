@@ -7,7 +7,7 @@ There's two types of scripts you can write:
 2. Scripts that implement a MutationObserver
 
 ### Custom Events
-It's possible to write a custom script that listens for a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events) to be triggered by Infy.
+Whenever Infy appends a new element or page, you can have it trigger a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events). This allows you to write a script that listens for these events and then execute some code.
 
 First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
 
@@ -51,7 +51,7 @@ document.addEventListener("GM_AutoPagerizeNextPageLoaded", function (event) {
 ````
 
 #### GM_AutoPagerizeLoaded
-This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the root document and all the appended pages (assuming they aren't in iframes).
+This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the top-level document and all the appended pages (assuming they aren't in iframes).
 
 Example:
 ````
@@ -65,7 +65,7 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
 ````
 
 ### MutationObserver
-Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the DOM (e.g. every time Infy appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
+Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time Infy appends an element. To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
 
 This is a bit of a generic and rough example, but here's an outline to start with:
 
@@ -95,7 +95,7 @@ Since "built-in" scripts are not currently possible, you'll need to write your c
 
 From simplest to complex:
 1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code.
-2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to tell it which URL you want it to activate on.)
+2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to give it the URL pattern you want it to activate on.)
 3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll.
 
 ## Custom Styles
