@@ -24,7 +24,7 @@ This is a pretty broad category that encompasses a lot of different types of web
 SPAs and AJAX sites work by removing elements on the page and replacing them with the next page's elements. You may want to try using the new AJAX append mode (in conjunction with the Click Button action) to see if it can at least prevent the page from removing the elements.
 
 ## JavaScript Links
-Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. Alternatively, the next link may use an [onclick event handler](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onclick), either declared inline in its HTML or added separately in a script. The JavaScript code usually calls a function that navigates you to the next link. This style of link is generally considered bad web design practice and dated by today's standards.
+Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. Alternatively, the next link may use an [onclick event handler](https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onclick), either declared inline in its HTML or added separately in a script. The JavaScript code usually calls a function that navigates you to the next link. This style of link is generally considered bad web design practice and dated by today's standards.
 
 ###### Example Website
 https://www.fanfiction.net
