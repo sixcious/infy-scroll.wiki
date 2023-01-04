@@ -5,11 +5,11 @@ While Infy was designed to work with as many websites as possible, some websites
 - Forms
 
 ## Single-page Applications
-Some sites are intentionally designed to not be viewed as multiple pages, but rather as a [Single-page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
+Some sites are intentionally designed to not be viewed as multiple pages, but rather as a [Single-page Application (SPA)](https://developer.mozilla.org/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
 
 ###### Example Website
 It's difficult to give just one example website because this type encompasses a *lot* of sites, such as:
-- Complex AJAX Websites
+- Complex [AJAX Websites](https://developer.mozilla.org/docs/Glossary/AJAX)
 - Manga or Comic Readers
 - Novel Readers
 
@@ -19,6 +19,9 @@ This is a pretty broad category that encompasses a lot of different types of web
 ````
 <button>Next</button>
 ````
+
+###### Possible Solution
+SPAs and AJAX sites work by removing elements on the page and replacing them with the next page's elements. You may want to try using the new AJAX append mode (in conjunction with the Click Button action) to see if it can at least prevent the page from removing the elements.
 
 ## JavaScript Links
 Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. Alternatively, the next link may use an [onclick event handler](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onclick), either declared inline in its HTML or added separately in a script. The JavaScript code usually calls a function that navigates you to the next link. This style of link is generally considered bad web design practice and dated by today's standards.
