@@ -53,20 +53,18 @@ Here are two important things to keep in mind when using it:
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
 
 ## Save Format
-This section only applies to when you're adding or editing a save using the Options Saves screen, or if you're editing the Backup text. Saves are stored as an array `[]` of objects `{}` in JSON format:
+This section only applies to when you're adding or editing a save using the Options Saves screen, or if you're editing the Backup text. Saves are stored as an array `[]` of objects `{}` in JSON format. Here's an example of a single save:
 
 ````
-[
-  {
-    "action": "next",
-    "append": "element",
-    "nextLink": "[rel='next']",
-    "pageElement": "body > *",
-    "url": "www.example.com",
-    "type": "pattern"
-  }
-]
+{
+  "action": "next",
+  "append": "element",
+  "nextLink": "[rel='next']",
+  "pageElement": "body > *",
+  "url": "^https://www\\.example\\.com"
+}
 ````
+*Note: `action` and `append` are optional keys and can be omitted.*
 
 ## Save Keys and Values
 
@@ -87,9 +85,9 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | Key | Example Values | Description
 | - | - | -
 | nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
-| nextLinkKeyword | `true` `{}` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a keyword object to target a specific keyword (Optional, defaults to false)
 | nextLinkType | `selector` `xpath` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | `[href]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to [href]) - May be removed in the future
+| keyword| `true` `{}` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a keyword object to target a specific keyword (Optional, defaults to false)
 
 ##### Increment URL Action
 
@@ -127,5 +125,11 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | pageElementIframe | `"trim"` `"import"` | String indicating the Page Element Iframe append mode to use, if selected (Optional)
 | pageElementType | `"selector"` `"xpath"` | String indicating the Page Element Path Type (Optional, as it will be auto-detected)
 | insertBefore | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
-| removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
 | mediaType | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
+
+##### AJAX Native Append Mode
+The native AJAX append mode is extremely experimental and has several unlisted keys not found in the UI. Note that this append mode will be significantly changed in the future and these keys may be changed or removed.
+
+| Key | Example Values | Description
+| - | - | -
+| removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
