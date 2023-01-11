@@ -133,3 +133,33 @@ The native AJAX append mode is extremely experimental and has several unlisted k
 | Key | Example Values | Description
 | - | - | -
 | removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
+
+##### Scroll Options
+Saves can store any of the global Scroll options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
+
+| Key | Example Values | Description
+| - | - | -
+| scrollDetection | `"sl"` `"io"` | 
+| scrollBehavior | `"instant"` `"smooth"` | 
+| scrollUpdateAddress | `true` `false` | 
+| scrollUpdateTitle | `true` `false` | 
+| scrollAppendThresholdPixels | `500` | 
+| scrollAppendThresholdPages | `0` | 
+| scrollAppendDelay | `2000` | 
+| scrollDivider | `"yes"` `"no"` `"element"` | 
+| scrollDividerAlign | `"left"` `"center"` `"right"` | 
+| scrollDividerButtons | `true` `false` | 
+| scrollOverlay | `true` `false` | 
+| scrollIcon | `true` `false` | 
+| scrollLoading | `true` `false` | 
+
+##### Extra Options
+Finally, Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
+
+| Key | Example Values | Description
+| - | - | -
+| customScriptsEnabled | `true` `false` | 
+| resizeMediaEnabled | `true` `false` | 
+| linksNewTabEnabled | `true` `false` | 
+| customEventsEnabled | `true` `false` | 
+| debugEnabled | `true` `false` | 
