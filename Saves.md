@@ -53,7 +53,9 @@ Here are two important things to keep in mind when using it:
 This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
 
 ## Save Format
-This section only applies to when you're adding or editing a save using the Options Saves screen, or if you're editing the Backup text. Saves are stored as an array `[]` of objects `{}` in JSON format. Here's an example of a single save:
+Saves are stored as an array `[]` of objects `{}` in JSON format.
+
+Here's an example of a save:
 
 ````
 {
@@ -86,8 +88,8 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | -
 | nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
 | nextLinkType | `selector` `xpath` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
-| nextLinkProperty | `[href]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to [href]) - May be removed in the future
-| keyword| `true` `{}` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a keyword object to target a specific keyword (Optional, defaults to false)
+| nextLinkProperty | `["href"]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to `["href"]`) - May be removed in the future
+| keyword| `true` `{"self attribute equals next>"}` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a keyword object to target a specific keyword (Optional, defaults to false)
 
 ##### Increment URL Action
 
@@ -96,9 +98,9 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | interval | `1` | Number indicating the interval in the Increment URL action, can be negative to decrement
 | selectionStart | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
 | selectionEnd | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
-| selectionStrategy | `smart` `lastnumber` `firstnumber` `custom` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
+| selectionStrategy | `"smart"` `"lastnumber"` `"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
 | base  | `1-36` | The type of base the selection to increment, can be a Number or String
-| baseCase | `lowercase` `uppercase` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
+| baseCase | `"lowercase"` `"uppercase"` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
 | errorSkip | `10` | Number, the error skip (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
 
@@ -107,7 +109,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | Key | Example Values | Description
 | - | - | -
 | button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
-| buttonType | `selector` `xpath` | The button's path type (Optional, as the path type will be auto detected if this is omitted)
+| buttonType | `"selector"` `"xpath"` | The button's path type (Optional, as the path type will be auto detected if this is omitted)
 | buttonPosition | `1000` | If the button is detected manually, this is the button's position from the bottom of tne page in pixels (Optional)
 
 ##### URL List Action
