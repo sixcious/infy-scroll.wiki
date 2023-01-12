@@ -87,9 +87,9 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | Key | Example Values | Description
 | - | - | -
 | nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
-| nextLinkType | `selector` `xpath` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
+| nextLinkType | `"selector"` `"xpath"` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | `["href"]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to `["href"]`) - May be removed in the future
-| keyword| `true` `{"self attribute equals next>"}` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a keyword object to target a specific keyword (Optional, defaults to false)
+| keyword| `true` `"self attribute equals next>"` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a string to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to false)
 
 ##### Increment URL Action
 
