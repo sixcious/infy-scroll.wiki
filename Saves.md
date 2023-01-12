@@ -59,6 +59,7 @@ Here's an example of a save:
 
 ````
 {
+  "id": 1,
   "action": "next",
   "append": "element",
   "nextLink": "[rel='next']",
