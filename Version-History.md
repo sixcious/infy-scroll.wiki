@@ -15,6 +15,7 @@
 - Saves now take up much less space and now only save data relevant to their action and append mode
 - New Enable Saves option to disable/enable saves without deleting them
 - Saves are now always sorted by URL length (not type)
+- When deleting saves, the operation can now be undone
 - New next/prev keywords added for other languages (Arabic, Russian, German, French, and Spanish) and AJAX keywords 
 - New Button Detection property for the Click Button action (choose between Auto or Manual)
 - New Page Divider Buttons option (down and up page navigation buttons in the divider)
