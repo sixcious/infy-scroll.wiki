@@ -24,6 +24,10 @@ This path selects an `a` element with the class name of `foo`:
 - Selector: `a.foo`
 - XPath: `a[@class='foo']`
 
+#### Attribute Contains (XPath Only)
+This path selects an `a` element that contains the class `foo` (amongst other class names). Note that you could replace `class` with a different attribute or property.
+- XPath: `a[contains(@class, 'foo')]`
+
 #### Text Equals (XPath Only)
 This path selects an `a` element that contains the exact text content, `foo`:
 - XPath: `a[.='foo']`
