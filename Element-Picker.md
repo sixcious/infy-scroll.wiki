@@ -36,8 +36,8 @@ Finding a button should be pretty straightforward: Just click on the button on t
 ## Path Colors
 Almost always, Selector and XPath expressions will display in the normal color. However, you may see them show up in the following colors:
 
-- Red: This means the path wasn't verified to match the element and may not be correct
-- Orange: This indicates that the alternate algorithm was used to generate the path because the preferred algorithm failed to generate a working path
+- Red: This means the path wasn't verified to match the element or node and may not be correct
+- Orange: This indicates that the path is correct, but the alternate algorithm was used to generate the path because the preferred algorithm failed to generate a working path
 
 #### A note about SVG Elements
 If you see a red or orange color, it's usually going to be when you're using XPath and when picking [SVG Elements](https://developer.mozilla.org/en-US/docs/Web/SVG/Element). The reason is because they belong to a different namespace URI. The solution is, instead of writing `//svg`, write `//*[name()='svg']`. Currently, the `svg`, `path`, and `use` elements are handled this way internally in the Element Picker, but for brevity, less common svg elements like `animate` or `circle` are not. (Note that this is the custom Internal algorithm that's doing this; Chromium's own DOMPath algorithm doesn't actually do this for any svg element.) If you need a working path for all SVG elements you can manually modify the path to add in the `name()` to them as described above or just switch to Selector.
