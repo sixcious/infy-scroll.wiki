@@ -47,6 +47,7 @@
 - No longer falls back to an alternate keyword if one was found on the first page
 - Keywords no longer include dashes or underscores to limit detection variance and for convenience
 - For Backup/Restore feature, can now upload files in addition to manually uploading text
+- Textareas now automatically resize to their content height when initially loaded on the Options screen
 - Older versions will be updated to the new next/prev keywords and next/prev single quote rules/paths if they haven't modified them 
 - Fixed small bug with Append Element Iframe mode; it was always previously appending the iframe to the last text node of the parent instead of the last element's next sibling
 - Fixed a bug involving Auto and Append Element Iframe mode with the Next Link action; it will now find the next link without issue (it wasn't passing in the iframeDocument in Action.performAction)  
