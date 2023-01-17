@@ -10,7 +10,9 @@
 - New URL List Action Find Links and Sort List functions and Options
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Add Save and Edit Save functions in the Options screen and now displaying their titles along with their URLs
-- Path inputs can now auto-detect the path type (Selector or XPath) and new Preferred Path option
+- New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
+- New JS Path option to support Shadow DOM/Roots (Experimental)
+- Path inputs can now auto-detect the path type (Selector, XPath, or JS)
 - Path inputs are now textareas in monospace font that can be resized for maximum space/legibility
 - Saves now take up much less space and now only save data relevant to their action and append mode
 - New Enable Saves option to disable/enable saves without deleting them
@@ -44,7 +46,7 @@
 - Now remembers (and saves) the keyword that was used on the next/prev page (keywordObject) so consistently using the same keyword
 - No longer falls back to an alternate keyword if one was found on the first page
 - Keywords no longer include dashes or underscores to limit detection variance and for convenience
-- For Backup/Restore feature, can now upload files in addition to uploading text
+- For Backup/Restore feature, can now upload files in addition to manually uploading text
 - Older versions will be updated to the new next/prev keywords and next/prev single quote rules/paths if they haven't modified them 
 - Fixed small bug with Append Element Iframe mode; it was always previously appending the iframe to the last text node of the parent instead of the last element's next sibling
 - Fixed a bug involving Auto and Append Element Iframe mode with the Next Link action; it will now find the next link without issue (it wasn't passing in the iframeDocument in Action.performAction)  
