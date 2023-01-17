@@ -11,7 +11,7 @@
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Add Save and Edit Save functions in the Options screen and now displaying their titles along with their URLs
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
-- New JS Path option to support Shadow DOM/Roots (Experimental)
+- Path inputs can now support Shadow DOM/Roots and Iframe contexts; these are known as "JS Paths" (Experimental)
 - Path inputs can now auto-detect the path type (Selector, XPath, or JS)
 - Path inputs are now textareas in a monospace font (Roboto Mono) that can be resized for maximum space and legibility
 - Saves now take up much less space and now only save data relevant to their action and append mode
