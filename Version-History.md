@@ -13,7 +13,7 @@
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
 - New JS Path option to support Shadow DOM/Roots (Experimental)
 - Path inputs can now auto-detect the path type (Selector, XPath, or JS)
-- Path inputs are now textareas in monospace font that can be resized for maximum space/legibility
+- Path inputs are now textareas in a monospace font (Roboto Mono) that can be resized for maximum space and legibility
 - Saves now take up much less space and now only save data relevant to their action and append mode
 - New Enable Saves option to disable/enable saves without deleting them
 - Saves are now always sorted by URL length (not type)
