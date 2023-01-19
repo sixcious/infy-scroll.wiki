@@ -8,7 +8,7 @@
 - New InfyScroll Database Support (Experimental)
 - New Database Features: New Download Location option from CDNs and you can now view the database and see its stats
 - New URL List Action Find Links and Sort List functions and Options
-- New Element Picker support for Shadow DOM/Roots (Completely rewrote HoverBox)
+- New Element Picker support for Shadow DOM/Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Add Save and Edit Save functions in the Options screen and now displaying their titles along with their URLs
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
