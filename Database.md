@@ -50,15 +50,16 @@ Infy uses the following domains to download the database from. If your database 
 
 - http://wedata.net
 - https://github.io
-- https://pages.dev
 
-## Custom Database
+## Custom Database*
 If you have a custom database of URLs you'd like Infy to use, you can check the checkbox at the bottom of the section and paste your database in. The database must be in the same format as the AP Database; that is, an array `[]` of objects `{}`. This is essentially the same thing as saving URLs individually inside Infy, though you are restricted to the keys the AP Database uses:
 
 - `url` A Regular Expression that provides the URL pattern that should be activated on
 - `nextLink` An XPath expression that selects the next link on the page
 - `pageElement` An XPath expression that selects the element on the page to append
 - `insertBefore` (Optional) An XPath expression that adjusts the insertion point (rarely used)
+
+*Note the Custom Database will be merged into Saves in Version 0.8.
 
 ## Contributing to the AutoPagerize Database
 If you'd like to add a new URL to the database (or update one that is no longer working), you can contribute to it. The Database settings use XPath and Regular Expressions.
