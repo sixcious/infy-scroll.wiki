@@ -21,7 +21,7 @@ This is a pretty broad category that encompasses a lot of different types of web
 ````
 
 ###### Possible Solution
-SPAs and AJAX sites work by you clicking on a button and by removing elements on the page and replacing them with the next page's elements. Try using the Click Button action in conjunction with the new AJAX append mode. If the site is an SPA, check the AJAX/SPA option in the Scripts dialog in the UI Window.
+Starting with Version 0.8, which introduces the new AJAX append mode, Infy should be compatible with many of these sites. SPAs and AJAX sites work by you clicking on a button and by removing elements on the page and replacing them with the next page's elements. Try using Infy's Click Button action in conjunction with the new AJAX append mode. If the site is an SPA, check the AJAX/SPA option in the Scripts dialog in the UI Window so that Infy will auto-activate and de-activate itself.
 
 ## JavaScript Links
 Some sites have a next link that doesn't point to a normal URL, but rather a `javascript:` protocol URL. Alternatively, the next link may use an [onclick event handler](https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onclick), either declared inline in its HTML or added separately in a script. The JavaScript code usually calls a function that navigates you to the next link. This style of link is generally considered bad web design practice and dated by today's standards.
