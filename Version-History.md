@@ -1,6 +1,6 @@
 ## Version 0.8 Eightfinity Edition
 <b>Planned for release in 2023 (Currently on GitHub)</b>
-- New AJAX Append Mode (Experimental)
+- New AJAX Append Mode [Iframe and Native] (Experimental)
 - New SPA option (Experimental)
 - New Dark Mode Theme (Experimental)
 - New 1-Click Database Blacklist and Whitelist Buttons (Toggable)
@@ -8,6 +8,7 @@
 - New InfyScroll Database Support (Experimental)
 - New Database Features: New Download Location option from CDNs and you can now view the database and see its stats
 - New URL List Action Find Links and Sort List functions and Options
+- New support for Forms and JavaScipt Links (via AJAX Iframe Mode)
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
