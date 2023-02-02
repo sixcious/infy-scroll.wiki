@@ -1,4 +1,4 @@
-Actions are what allow us to find the next page in a series of pages. Generally, you'll be using either the `Next Link` or `Increment URL` actions most of the time. There's four different actions at your disposal:
+Actions are what allow us to find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions at your disposal:
 
 1. Next Link
 2. Increment URL
