@@ -9,6 +9,7 @@
 - New Database Features: New Download Location option from CDNs and you can now view the database and see its stats
 - New URL List Action Find Links and Sort List functions and Options
 - New support for Forms and JavaScipt Links (via AJAX Iframe Mode)
+- New support for the Navigation API to detect navigation changes for SPAs (Chrome/Edge 102+ Only)
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
