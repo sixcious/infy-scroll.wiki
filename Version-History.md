@@ -14,6 +14,7 @@
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
 - New Maximum Pages option in Options (Experimental)
+- New significant improvements to using the Intersection Observer API, making it the new scroll detection default
 - New My Stats feature in Options (Optional)
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
 - Path inputs can now support Shadow DOM/Roots and Iframe contexts; these are known as "JS Paths" (Experimental)
