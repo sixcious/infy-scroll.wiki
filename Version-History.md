@@ -14,7 +14,7 @@
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
 - New Maximum Pages option in Options (Experimental)
-- New significant improvements to using the Intersection Observer API, making it the new scroll detection default
+- New default Scroll Detection API is Intersection Observer due to significant improvements to make it behave like Scroll Listener (new Bottom Observer added to allow pixels from bottom)
 - New My Stats feature in Options (Optional)
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
 - Path inputs can now support Shadow DOM/Roots and Iframe contexts; these are known as "JS Paths" (Experimental)
@@ -27,13 +27,17 @@
 - New next/prev keywords added for other languages (Arabic, Russian, German, French, and Spanish) and AJAX keywords 
 - New Button Detection property for the Click Button action (choose between Auto or Manual)
 - New Page Divider Buttons option (down and up page navigation buttons in the divider)
+- New support for Click Button + Element action/append mode combination (like None, but lets you specify the page elements so a page divider can be inserted)
 - Power button in Popup is now toggable to go to on and off (previously only supported off)
 - Now checks the page for late activation for up to 5 seconds after the page loads in case dynamic content appears later
+- Replaced Append Threshold Pages with Append Threshold Pixels for IO mode due to the new Bottom Observer added and for simplicity
+- Renamed the action "button" to "click"
 - Merged Whitelist into Saves
 - Merged Custom Database into Saves
 - Removed the Append Scripts and Styles settings due to MV3 restriction
 - Updated to FontAwesome 6.0 Icons and Feather Icons
 - Updated loading style: if the loading animation is enabled and a page divider is present, the page divider icon animates, otherwise an icon is fixed in the bottom-right corner
+- Now highlighting the next link, button, or page element when they are changed in the UI Window (only if you are still on Page 1 and the current document is the top-level document)
 - Fixed Firefox CustomEvent details access by using window.cloneInto(). The event.detail permission error was: "Permission denied to access property"
 - Completely revamped DOMPath. Separated Chromium's into ChromiumPath and our own in DOMPath. Fixed it when it didn't return the right node. The DOMPath.xPath2 function wasn't always returning the right unique node when a node has a class name (it assumes the class name is unique instead of using [#])
 - Improved Auto Detect Page Element Algorithm: Now banning individual classes on children, added more banned keywords, and lowered the similartyThreshold from 10 to 9
@@ -56,7 +60,10 @@
 - Textareas now automatically resize to their content height when initially loaded on the Options screen
 - Older versions will be updated to the new next/prev keywords and next/prev single quote rules/paths if they haven't modified them 
 - Fixed small bug with Append Element Iframe mode; it was always previously appending the iframe to the last text node of the parent instead of the last element's next sibling
-- Fixed a bug involving Auto and Append Element Iframe mode with the Next Link action; it will now find the next link without issue (it wasn't passing in the iframeDocument in Action.performAction)  
+- Fixed a bug involving Auto and Append Element Iframe mode with the Next Link action; it will now find the next link without issue (it wasn't passing in the iframeDocument in Action.performAction)
+- Added ajax.js, append.js, cryptography.js, database.js, iframe.js, list.js, requestify.js, worker.js, workflow.js
+- Renamed button.js to click.js, element.js to elementify.js, increment-decrement.js to increment.js, infy.js to instance.js, next-prev.js to next.js
+- New libraries added: chart, confetti, domnode, feather, and roboto-mono
 - Now using the class version of AutoTimer in Auto and removed the function version
 - Refactor code base: function() to function () with a space
 - Refactor svg use xlink:href to href (xlink is now deprecated)
