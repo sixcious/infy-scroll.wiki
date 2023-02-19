@@ -9,3 +9,20 @@ In other words, Saved URLs have higher priority over Database URLs. This essenti
 
 ## URL Priority
 URLs inside each collection are sorted and checked by their length, with the longest URLs being checked first. This allows Infy to prioritize URLs based on how specific (or long) they are. This strategy also helps to ensure that the Generic Database URL patterns (for example, `^https?://.`) are checked last since they tend to have the shortest URL length.
+
+If multiple saves have the same URL length, then they are sorted by ID from lowest to highest as a tie-breaker. The following are the compare functions that are used to sort the saves and databases.
+
+#### Saves Compare Function
+````
+saves.sort((a, b) => b.url?.length - a.url?.length || a.id - b.id);
+````
+
+#### Database Compare Function
+````
+database.sort((a, b) => b.url?.length - a.url?.length);
+````
+
+## Activation
+In order for Infy to activate itself (turn itself on), both the action and append mode must pass validation. For example, if the action is `next`, then a next link must be found on the page. If the append mode is `element`, then the page must have the specified page elements on the page.
+
+Certain actions and append modes don't need any validation; for example, the `page`, `iframe`, `media`, `none` append modes don't require any type of validation on their append mode.
