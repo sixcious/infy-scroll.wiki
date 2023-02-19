@@ -23,6 +23,6 @@ database.sort((a, b) => b.url?.length - a.url?.length);
 ````
 
 ## Activation
-In order for Infy to activate itself (turn itself on), both the action and append mode must pass validation. For example, if the action is `next`, then a next link must be found on the page. If the append mode is `element`, then the page must have the specified page elements on the page.
+In order for Infy to activate itself (turn itself on), there's essentially three components that need to be checked: the url pattern must match the URL you're on and both the action and the append mode must be validated. For example, if the action is `next`, then a next link must be found on the page. If the append mode is `element`, then the page must have the specified page elements on the page.
 
-Certain actions and append modes don't need any validation; for example, the `page`, `iframe`, `media`, `none` append modes don't require any type of validation on their append mode.
+Certain actions and append modes don't need any validation; for example, the `page`, `iframe`, `media`, and `none` append modes don't require any type of validation on the append mode itself.
