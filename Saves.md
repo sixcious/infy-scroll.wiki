@@ -67,7 +67,6 @@ Here's an example of a save:
   "url": "^https://www\\.example\\.com"
 }
 ````
-*Note: `action` and `append` are optional keys and can be omitted.*
 
 ## Save Keys and Values
 
