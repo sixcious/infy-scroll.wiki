@@ -139,7 +139,7 @@ The native AJAX append mode is extremely experimental and has several unlisted k
 | removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
 
 ##### Scroll Options
-Saves can store any of the global Scroll options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
+Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Example Values | Description
 | - | - | -
@@ -147,15 +147,15 @@ Saves can store any of the global Scroll options. Important: These fields are in
 | scrollBehavior | `"instant"` `"smooth"` | 
 | scrollUpdateAddress | `true` `false` | 
 | scrollUpdateTitle | `true` `false` | 
-| scrollAppendThresholdPixels | `500` | 
-| scrollAppendThresholdPages | `0` | 
-| scrollAppendDelay | `2000` | 
-| scrollDivider | `"yes"` `"no"` `"element"` | 
-| scrollDividerAlign | `"left"` `"center"` `"right"` | 
-| scrollDividerButtons | `true` `false` | 
-| scrollOverlay | `true` `false` | 
+| appendThreshold | `500` | 
+| apendDelay | `2000` | 
+| pageDivider | `"yes"` `"no"` `"element"` | 
+| pageDividerAlign | `"left"` `"center"` `"right"` | 
+| pageDividerButtons | `true` `false` | 
+| pageOverlay | `true` `false` | 
 | scrollIcon | `true` `false` | 
 | scrollLoading | `true` `false` | 
+| maximumPages | `5` |
 
 ##### Extra Options
 Finally, Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
