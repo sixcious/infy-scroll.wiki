@@ -7,7 +7,7 @@ You can enter rules to find the following elements:
 4. `Page Element` (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
-Selectors (or CSS Selectors) are used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular.
+Selectors (or CSS Selectors) were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
 
 XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent.
 
