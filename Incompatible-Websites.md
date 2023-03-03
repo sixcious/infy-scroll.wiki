@@ -3,6 +3,7 @@ While Infy was designed to work with as many websites as possible, some websites
 - Single-page Applications
 - JavaScript Links
 - Forms
+- Un-mirrorable Pages
 
 ## Single-page Applications
 Some sites are intentionally designed to not be viewed as multiple pages, but rather as a [Single-page Application (SPA)](https://developer.mozilla.org/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
@@ -60,3 +61,15 @@ https://www.startpage.com
 Starting in Version 0.8, you can make most of these sites work by using the new AJAX Iframe append mode. You'll need to also check the `Mirror this page` setting found in the UI Window's Scripts dialog. This will clone the page (and its form), allowing it to start on the same page you're on before it starts clicking the form's submit button.
 
 Alternatively, you may be able to make it work by using the Increment URL action to construct a URL that contains both the form's action with the inputs the form is expecting. Try using DevTools to inspect the website and look at the HTML of the `form`. For example, if the form's `action` is `/search` and you can see the inputs inside the form's HTML are `query` and `page`, you could construct a URL like `https://www.example.com/search?query=foo&page=2` and have it keep incrementing the page number. This may not work if the website requires the form to be submitted via the `post` method, but is worth a try.
+
+## Un-mirrorable Pages
+This is technically a sub-category of SPAs, but is likely to be the main type of incompatible site still "left" to support. Some sites are not only SPAs, but hide their page content in a way that requires some form of manual clicking to load the content you want to load.
+
+Examples include sites that load their content asynchronously in:
+- Dialogs or Popups
+- Collapsible elements (Accordions)
+
+When a site does this, Infy may not be able to see the content in the AJAX Iframe. This would require some form of [Pupeteering](https://pptr.dev/) to mimic the clicks you performed to get the page to the same exact "state" you're currently seeing it in. While this is *technically* possible to achieve by adding even more complex settings (for example, a sequence of elements to click on to load the content in question), this is far beyond the scope of what Infy Scroll was intended for and not something I am currently interested in pursuing.
+
+###### Possible Solution
+Try mirroring the page by either importing or adopting the nodes. This most likely won't work, but is always worth a try. You may also wish trying the AJAX Native append mode.
