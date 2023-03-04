@@ -69,7 +69,9 @@ Examples include sites that load their content asynchronously in:
 - Dialogs or Popups
 - Collapsible elements (Accordions)
 
-When a site does this, Infy may not be able to see the content in the AJAX Iframe. This would require some form of [Puppeteering](https://pptr.dev/) to mimic the clicks you performed to get the AJAX Iframe in the same "state" you're currently seeing it in. While this is *technically* possible to achieve by adding even more complex settings (for example, a sequence of elements to click on to load the content in question), this is far beyond the scope of what Infy Scroll was intended for and not something I am currently interested in pursuing.
+When a site does this, Infy may not be able to see the content in the AJAX Iframe. This would require a form of [Puppeteering](https://pptr.dev/) to mimic the clicks you performed to get the AJAX Iframe in the same "state" you're currently seeing the page in.
 
 ###### Possible Solution
-Try mirroring the page by either importing or adopting the nodes. This most likely won't work, but is always worth a try. You may also wish to try the AJAX Native append mode.
+Try mirroring the page by puppeteering it. You'll need to supply the list of paths (selectors) of elements to click on in the textarea. Also, you'll almost always want to enable the SPA Late Activation setting, so don't forget to check it.
+
+If puppeteering isn't working, try the AJAX Native append mode.
