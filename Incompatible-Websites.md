@@ -63,15 +63,15 @@ Starting in Version 0.8, you can make most of these sites work by using the new 
 Alternatively, you may be able to make it work by using the Increment URL action to construct a URL that contains both the form's action with the inputs the form is expecting. Try using DevTools to inspect the website and look at the HTML of the `form`. For example, if the form's `action` is `/search` and you can see the inputs inside the form's HTML are `query` and `page`, you could construct a URL like `https://www.example.com/search?query=foo&page=2` and have it keep incrementing the page number. This may not work if the website requires the form to be submitted via the `post` method, but is worth a try.
 
 ## Un-mirrorable Pages
-This is technically a sub-category of SPAs, but is likely to be the main type of incompatible site still "left" to support. Some sites are not only SPAs, but hide their page content in a way that requires some form of manual clicking to load the content you want to load.
+This is technically a sub-category of SPAs, but is likely to be the main type of incompatible site still left to support. Some sites are not only SPAs, but hide their page content in a way that requires some form of manual clicking to load the content you want to load.
 
 Examples include sites that load their content asynchronously in:
 - Dialogs or Popups
 - Collapsible elements (Accordions)
 
-When a site does this, Infy may not be able to see the content in the AJAX Iframe. This would require a form of [Puppeteering](https://pptr.dev/) to mimic the clicks you performed to get the AJAX Iframe in the same "state" you're currently seeing the page in.
+When a site does this, Infy may not be able to see the content in the AJAX Iframe. This would require a form of [Puppeteering](https://pptr.dev/) to mimic the clicks you performed to get the AJAX Iframe in the same state you're currently seeing the page in.
 
 ###### Possible Solution
-Try mirroring the page by puppeteering it. You'll need to supply the list of paths (selectors) of elements to click on in the textarea. Also, you'll almost always want to enable the SPA Late Activation setting, so don't forget to check it.
+In the UI Window's Scripts dialog, try using the `Mirror this page` setting and select the `Puppet` option. You can then provide a puppet script that contains the elements to click. Also, you'll almost always want to enable the SPA (Late activation) setting, so make sure to check it.
 
-If puppeteering isn't working, try the AJAX Native append mode.
+If puppeting isn't working, you can try using the AJAX Native append mode.
