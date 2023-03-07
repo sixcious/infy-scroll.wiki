@@ -1,20 +1,22 @@
 ## Version 0.8 Eightfinity Edition
 <b>Planned for release in 2023 (Currently on GitHub)</b>
 - New AJAX Append Mode [Iframe and Native] (Experimental)
-- New SPA option (Experimental)
+- New SPA support [Navigation API, Late Activation, Mirroring] (Experimental)
 - New Dark Mode Theme (Experimental)
 - New 1-Click Database Blacklist and Whitelist Buttons (Toggable)
 - New improvements to the Element Iframe Append Mode
 - New InfyScroll Database Support (Experimental)
 - New Database Features: New Download Location option from CDNs and you can now view the database and see its stats
 - New URL List Action Find Links and Sort List functions and Options
-- New support for Forms and JavaScipt Links (via AJAX Iframe Mode)
 - New support for the Navigation API to detect navigation changes for SPAs (Chrome/Edge 102+ Only)
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
 - New Maximum Pages option in Options (Experimental)
-- New default Scroll Detection API is Intersection Observer due to significant improvements to make it behave like Scroll Listener (new Bottom Observer added to allow pixels from bottom)
+- New significant improvements to Intersection Observer to make it the new default Scroll Detection API (added a new Bottom Observer to allow it to behave like Scroll Listener)
+- New support for Forms and JavaScipt Links (via AJAX Iframe Mode)
+- New "Mirror this page" option with Import and Puppet (Puppeteer-like scripts) options added to support SPAs and Forms
+- New "Watch for changes on the page" option added to support SPAs that dynamically add content later
 - New My Stats feature in Options (Optional)
 - New Preferred Path option to serve as a tie-breaker when a path validates as both a Selector or XPath expression
 - Path inputs can now support Shadow DOM/Roots and Iframe contexts; these are known as "JS Paths" (Experimental)
