@@ -39,6 +39,7 @@
 - Removed the Append Scripts and Styles settings due to MV3 restriction
 - Updated to FontAwesome 6.0 Icons and Feather Icons
 - Updated loading style: if the loading animation is enabled and a page divider is present, the page divider icon animates, otherwise an icon is fixed in the bottom-right corner
+- Added light/dark favicons to all html views (popup, options, picker-ui)
 - Now highlighting the next link, button, or page element when they are changed in the UI Window (only if you are still on Page 1 and the current document is the top-level document)
 - Fixed Firefox CustomEvent details access by using window.cloneInto(). The event.detail permission error was: "Permission denied to access property"
 - Completely revamped DOMPath. Separated Chromium's into ChromiumPath and our own in DOMPath. Fixed it when it didn't return the right node. The DOMPath.xPath2 function wasn't always returning the right unique node when a node has a class name (it assumes the class name is unique instead of using [#])
