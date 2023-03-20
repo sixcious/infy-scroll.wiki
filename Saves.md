@@ -79,7 +79,7 @@ Here's an example of a save:
 | url | `"https://www.example.com"` `"*example.com*"` `"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
 | spa | `"^https://www\\.example\\.com"` | String - If this is an SPA, the URL pattern to match as a regular expression (usually the origin/domain of the site)
 | type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex if omitted
-| action | `"next"` `"prev"` `"increment"` `"button"` `"list"` | The action to perform
+| action | `"next"` `"prev"` `"increment"` `"click"` `"list"` | The action to perform
 | append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use
 
 ##### Next Link Action
