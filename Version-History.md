@@ -29,6 +29,7 @@
 - New next/prev keywords added for other languages (Arabic, Russian, German, French, and Spanish) and AJAX keywords 
 - New Button Detection property for the Click Button action (choose between Auto or Manual)
 - New Page Divider Buttons option (down and up page navigation buttons in the divider)
+- New System Default Theme icon option
 - New support for Click Button + Element action/append mode combination (like None, but lets you specify the page elements so a page divider can be inserted)
 - Power button in Popup is now toggable to go to on and off (previously only supported off)
 - Now checks the page for late activation for up to 5 seconds after the page loads in case dynamic content appears later
