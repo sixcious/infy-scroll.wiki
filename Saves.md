@@ -142,7 +142,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 
 | Key | Example Values | Description
 | - | - | -
-| scrollDetection | `"sl"` `"io"` | 
+| scrollDetection | `"io"` `"sl"` | 
 | scrollBehavior | `"instant"` `"smooth"` | 
 | scrollUpdateAddress | `true` `false` | 
 | scrollUpdateTitle | `true` `false` | 
