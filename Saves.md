@@ -152,8 +152,8 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | pageDividerAlign | `"left"` `"center"` `"right"` | 
 | pageDividerButtons | `true` `false` | 
 | pageOverlay | `true` `false` | 
-| scrollIcon | `true` `false` | 
-| scrollLoading | `true` `false` | 
+| showIcon| `true` `false` | 
+| showLoading | `true` `false` | 
 | color | `#555555` | 
 | maximumPages | `5` | 
 
