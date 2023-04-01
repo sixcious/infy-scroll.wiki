@@ -69,7 +69,7 @@
 - Added ajax.js, append.js, cryptography.js, database.js, iframe.js, list.js, requestify.js, v.js, worker.js, workflow.js
 - Renamed button.js to click.js, element.js to elementify.js, increment-decrement.js to increment.js, infy.js to instance.js, next-prev.js to next.js
 - New libraries added: chart, confetti, domnode, feather, and roboto-mono
-- Code Change: Moved from using IIFEs to ES6 Classes
+- Internal Code Change: Moved from using IIFEs to ES6 Classes
 - Now using the class version of AutoTimer in Auto and removed the function version
 - Refactor code base: function() to function () with a space
 - Refactor svg use xlink:href to href (xlink is now deprecated)
@@ -77,7 +77,7 @@
 - Now throwing Error messages inside the Error() constructor instead of just throwing the string as is (this was bad practice) and refactored all "catchs()" (without spaces) to "catch ()"
 - Revamped the Help Guide on GitHub and now each section is in its own page for easier reading
 - Redid Gallery Screens to reflect latest changes (new append modes, UI, screenshots)
-- Manifest V3 (MV3) Update
+- Rewritten for Manifest V3 (MV3)
 
 ## Version 0.7 Seven Hearts Edition
 <b>Released on 02/14/2022</b>
