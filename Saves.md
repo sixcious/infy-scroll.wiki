@@ -101,7 +101,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | selectionStart | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
 | selectionEnd | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
 | selectionStrategy | `"smart"` `"lastnumber"` `"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
-| base  | `1-36` | The type of base the selection to increment, can be a Number or String
+| base  | `10`, `16`, `"date"`, `"decimal"`, `"roman"`, `"custom"` | The type of base the selection to increment, can be a Number or String
 | baseCase | `"lowercase"` `"uppercase"` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
 | errorSkip | `10` | Number, the error skip (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
