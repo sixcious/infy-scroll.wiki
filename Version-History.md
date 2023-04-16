@@ -13,6 +13,7 @@
 - New Element Picker support for Shadow Roots and Same-Origin Iframes (Completely rewrote HoverBox)
 - New Add Save and Edit Save functions in the Options screen and now displaying save names along with the URLs
 - New Maximum Pages option in Options (Experimental)
+- New Auto Backup option
 - New significant improvements to Intersection Observer to make it the new default Scroll Detection API (added a new Bottom Observer to allow it to behave like Scroll Listener)
 - New support for Forms and JavaScipt Links (via AJAX Iframe Mode)
 - New "Mirror this page" option with Import and Puppet (Puppeteer-like scripts) options added to support SPAs and Forms
