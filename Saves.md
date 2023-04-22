@@ -111,7 +111,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | selectionStrategy | `"smart"` `"lastnumber"` `"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
 | base  | `10` `16` `"date"` `"decimal"` `"roman"` `"custom"` | The type of base the selection to increment, can be a Number or String
 | baseCase | `"lowercase"` `"uppercase"` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
-| errorSkip | `10` | Number, the error skip (Optional)
+| errorSkip | `10` | Number, the maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
 
 ##### URL List Action
