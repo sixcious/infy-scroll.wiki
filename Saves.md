@@ -106,13 +106,13 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | errorSkip | `10` | Number, the error skip (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
 
-##### Click Button Action
+##### Click Element Action
 
 | Key | Example Values | Description
 | - | - | -
-| button | `"body > button"` `"//body/button"` | The Button Path (Selector or XPath) in the Click Button action
-| buttonType | `"selector"` `"xpath"` | The button's path type (Optional, as the path type will be auto detected if this is omitted)
-| buttonPosition | `1000` | If the button is detected manually, this is the button's position from the bottom of tne page in pixels (Optional)
+| clickElement| `"body > button"` `"//body/button"` | The Click Element Path (Selector or XPath)
+| clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
+| clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixelsfrom the bottom of tne page to the element's position (Optional)
 
 ##### URL List Action
 
