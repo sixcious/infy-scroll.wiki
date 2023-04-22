@@ -125,6 +125,8 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | Key | Example Values | Description
 | - | - | -
 | iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
+| iframeResize | `true` `false` | Boolean indicating whether to use the iframe resizer library or not to resize the iframes in the Iframe append mode
+| iframeDelay | `1000` `0`| Number indicating the delay in ms to await after loading the AJAX Iframe initially; for example, a delay may be useful on some sites if the click element cannot be clicked immediately upon loading the iframe
 | pageElement | `"body > *"` `"//body/*"` | The Page Element Path (Selector or XPath)
 | pageElementIframe | `"trim"` `"import"` | String indicating the Page Element Iframe append mode to use, if selected (Optional)
 | pageElementType | `"selector"` `"xpath"` | String indicating the Page Element Path Type (Optional, as it will be auto-detected)
