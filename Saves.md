@@ -97,7 +97,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 
 | Key | Example Values | Description
 | - | - | -
-| clickElement| `"body > button"` `"//body/button"` | The Click Element Path (Selector or XPath)
+| clickElement | `"body > button"` `"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
 | clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixelsfrom the bottom of tne page to the element's position (Optional)
 
@@ -138,7 +138,7 @@ The native AJAX append mode is extremely experimental and has several unlisted k
 
 | Key | Example Values | Description
 | - | - | -
-| removeElement | `"ul > .ghostnodes"` | The Remove Element Path are the nodes to remove in the AJAX Append Mode (Optional)
+| removeElement | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Append Mode (Optional)
 
 ##### Scroll Options
 Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
@@ -161,7 +161,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | maximumPages | `5` | 
 
 ##### Extra Options
-Finally, Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
+Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Example Values | Description
 | - | - | -
@@ -170,3 +170,10 @@ Finally, Saves can also store any of the global Extra options. Important: These 
 | linksNewTabEnabled | `true` `false` | 
 | customEventsEnabled | `true` `false` | 
 | debugEnabled | `true` `false` | 
+
+#### Other Keys
+Finally, saves can store the following keys that don't fit in anywhere else. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
+
+| Key | Example Values | Description
+| - | - | -
+| scrollIframeEnabled | `true` `false` | 
