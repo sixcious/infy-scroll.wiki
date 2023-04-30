@@ -9,7 +9,7 @@ The first couple things you will want to do after installing Infy are to:
 3. Allow Access to [Incognito/Private Windows or Local Files](https://github.com/sixcious/infy-scroll/wiki/Supporting-Private-(Incognito)-Windows-and-Local-Files) **(Optional)**
 4. Learn about [Selectors and XPath](https://github.com/sixcious/infy-scroll/wiki/Paths-(Selector,-XPath,-JS-Path)) **(If Applicable)**
 
-## Report a Problem
+## Report an Issue
 Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see in Infy? Please, before leaving a low rating or review, [feel free to open an issue](https://github.com/sixcious/infy-scroll/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
 Thanks for using Infy. 💜 
