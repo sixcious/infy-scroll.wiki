@@ -33,6 +33,6 @@ For example, if the action is `next`, then a next link must be found on the page
 However, it should be noted that certain actions and append modes don't have any settings that require any validation; for example, the `list` action and `page`, `iframe`, `media`, and `none` append modes don't require validation on their settings.
 
 ## Recognition
-If a website matches one of your saves by its URL pattern, but fails to match by its action or append mode settings (for example, the site got redesigned and the next link path changed), Infy will still recognize that save and try to at least bring it up for you in the UI Window so you can edit it to work again.
+If a website matches one of your saves by its URL pattern, but fails to match by its action or append mode settings (for example, the site got redesigned and the next link path changed), Infy will still recognize that save and try to at least bring it up for you in the UI Window so you can edit it to make it work again.
 
 There's one "small" exception to this recognition rule: URL patterns that are 13 characters or smaller will never be recognized in the UI Window because those are assumed to be generic URL patterns and would otherwise always be recognized on every new URL you try to save. In order to provide a balanced approach for recognition, if you have shorter generic URL patterns, you should edit them in the Options screen if you need to make changes.
