@@ -34,12 +34,18 @@ To combat this click-link behavior, you can right-click the link and have it ope
 Unfortunately, some websites won't work in Iframe mode. Infy will try and let you know when this happens by displaying a message in red on the bottom of the page. This is almost always because the site cautiously set their [X-Frame Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) to `DENY` instead of `SAMEORIGIN`. It is possible to install an extension to override this behavior so that the site's X-Frame Options change to SAMEORIGIN, which will then allow it to "frame" itself, so to speak. There's a few extensions available on the web stores you can install that can reset this entirely, but this may be dangerous as these extensions will generally allow any domain to load in an iframe. I am currently working on my own extension called [Xframey](https://github.com/sixcious/xframey) that will allow you to only specify `SAMEORIGIN`, and is a much safer alternative for our purposes.
 
 ## Element
-The Element mode basically mimics what the AutoPagerize extensions do. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Rule`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
+The Element mode basically mimics what the AutoPagerize extensions do. This mode only appends specific elements on the page (like a specific div's child elements or a table's rows) instead of the entire page. This requires you to enter a `Page Element Path`, but it provides the most seamless appending experience compared to the two other Full Page modes (Page and Iframe).
 
 #### What is a Page Element?
 The page element is simply the specific "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
 
-There are three ways to find the `Page Element Rule`:
+#### Insertion Point
+In the Element append mode, Infy and AP uses and tracks an "insertion point." This is the specific point (Node) on the page in which it appends more and more elements. Initially, the insertion point is usually the last page element's sibling (if no sibling exists, a new text node that acts as its sibling is created and used). As more pages/elements are appended, this insertion point continues to travel towards the bottom of the page, and the process of appending elements repeats as you continue to scroll down.
+
+Technical Note: Infy inserts the elements [before](https://developer.mozilla.org/docs/Web/API/Element/before) the insertion point, instead of [after](https://developer.mozilla.org/docs/Web/API/Element/after) it, but this distinction is not really important in understanding the basic idea.
+
+#### Finding the Page Element Path
+There are three ways to find the `Page Element Path`:
 
 1. Infy's Auto Detect Page Element
 2. Infy's Element Picker
@@ -48,7 +54,7 @@ There are three ways to find the `Page Element Rule`:
 #### Auto Detect Page Element
 Auto Detect Page Element is a unique feature that will actually generate the Page Element for you in one click using an algorithm. Just click the magnifying glass (or "search") button and Infy will use its algorithm to try and detect the page element on its own. After you click the button, it will highlight the page element in purple for a few seconds so you should be able to see if it guessed right just by visually looking at the page. It will then generate the Page Element Rule for you and show you the number of elements it found. If it looks right, you're ready to click the ACCEPT Button.
 
-#### Page Element Rule via the Element Picker
+#### Page Element Path via the Element Picker
 You can click the "eye-dropper" button next to the Page Element Rule to enter the Element Picker mode. You'll then be able to click on any element on the page to select the Page Element. You generally just want to find the nearest parent element that contains all the child elements you want. For example, if you're on an image thumbnail website, you'd be looking for the nearest parent element that "contains" all the images. Just visually inspect the highlighted element to see if it contains what you need and click the Check Button to save. Then click the Toolbar Icon again to finalize any other settings and ACCEPT.
 
 Check out the [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker) section for more details and tips on how to use the EP.
