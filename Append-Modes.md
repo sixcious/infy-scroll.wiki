@@ -40,9 +40,9 @@ The Element mode basically mimics what the AutoPagerize extensions do. This mode
 The page element is simply the specific "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
 
 #### Insertion Point
-In the Element append mode, Infy and AP uses and tracks an "insertion point." This is the specific point (Node) on the page in which it appends more and more elements. Initially, the insertion point is usually the last page element's sibling (if no sibling exists, a new text node that acts as its sibling is created and used). As more pages/elements are appended, this insertion point continues to travel towards the bottom of the page, and the process of appending elements repeats as you continue to scroll down.
+In the Element append mode, Infy and AP use and track what's known an "insertion point." This is the specific point (Node) on the page in which it appends more and more elements. Initially, the insertion point is usually the last page element's sibling (if no sibling exists, a new text node that acts as its sibling is created and used). As more pages/elements are appended, this insertion point continues to travel towards the bottom of the page, and the process of appending elements repeats as you continue to scroll down.
 
-Technical Note: Infy inserts the elements [before](https://developer.mozilla.org/docs/Web/API/Element/before) the insertion point, instead of [after](https://developer.mozilla.org/docs/Web/API/Element/after) it, but this distinction is not really important in understanding the basic idea.
+Technical Note: Infy inserts the elements [before](https://developer.mozilla.org/docs/Web/API/Element/before) the insertion point, instead of [after](https://developer.mozilla.org/docs/Web/API/Element/after) it; this is so it doesn't have to keep re-calculating the insertion point as new elements are appended, but this distinction is not really important in understanding the basic idea.
 
 #### Finding the Page Element Path
 There are three ways to find the `Page Element Path`:
