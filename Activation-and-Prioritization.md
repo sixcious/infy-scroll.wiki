@@ -23,9 +23,14 @@ database.sort((a, b) => b.url?.length - a.url?.length);
 ````
 
 ## Activation
-In order for Infy to activate itself (turn itself on), there's essentially three components that need to be checked: the URL pattern must match the URL you're on and both the action and the append mode must be validated. For example, if the action is `next`, then a next link must be found on the page. If the append mode is `element`, then the page must have the specified page elements on the page.
+In order for Infy to activate itself (turn itself on), there's essentially three tests that need to pass validation:
+1. The URL pattern must match the URL you're on
+2. The action settings must validate
+3. The append mode settings must validate
 
-Certain actions and append modes don't need any validation; for example, the `page`, `iframe`, `media`, and `none` append modes don't require any type of validation on the append mode itself.
+For example, if the action is `next`, then a next link must be found on the page. If the append mode is `element`, then the page must have the specified page elements on the page.
+
+However, it should be noted that certain actions and append modes don't have any settings that require any validation; for example, the `list` action and `page`, `iframe`, `media`, and `none` append modes don't require validation on their settings.
 
 #### Recognition
 If a website matches one of your saves by its URL pattern, but fails to match by its action or append mode settings (for example, the site got redesigned and the next link path changed), Infy will still recognize that save and try to at least bring it up for you in the UI Window so you can edit it to work again. There's one "small" exception to this: URL patterns that are 13 characters or smaller will never be recognized in the UI Window because those are assumed to be generic URL patterns and would otherwise always be recognized on every new URL you try to save. In order to provide a balanced approach for recognition, if you have shorter generic URL patterns, you should edit them in the Options screen if you need to make changes.
