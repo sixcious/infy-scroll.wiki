@@ -70,7 +70,7 @@
 - Fixed a bug involving Auto and Append Element Iframe mode with the Next Link action; it will now find the next link without issue (it wasn't passing in the iframeDocument in Action.performAction)
 - Added ajax.js, append.js, cryptography.js, database.js, iframe.js, list.js, requestify.js, v.js, worker.js, workflow.js
 - Renamed button.js to click.js, element.js to elementify.js, increment-decrement.js to increment.js, infy.js to instance.js, next-prev.js to next.js
-- New libraries added: chart, confetti, domnode, feather, and roboto-mono
+- New libraries added: chart, confetti, domnode, feather, lithos, and robotomono
 - Internal Code Change: Moved from using IIFEs to ES6 Classes
 - Now using the class version of AutoTimer in Auto and removed the function version
 - Refactor code base: function() to function () with a space
