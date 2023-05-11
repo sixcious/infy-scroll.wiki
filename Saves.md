@@ -161,7 +161,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | showIcon| `true` `false` | 
 | showLoading | `true` `false` | 
 | color | `#555555` | 
-| maximumPages | `5` | 
+| pageLimit | `5` | 
 
 ##### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
