@@ -7,6 +7,7 @@
 - New improvements to the Element Iframe Append Mode
 - New InfyScroll Database Support (Experimental)
 - New Database Features: New Download Location option from CDNs and you can now view the database and see its stats
+- New Auto Detect feature for Click Element
 - New URL List Action Find Links and Sort List functions and Options
 - New support for the Navigation API to detect navigation changes for SPAs (Chrome/Edge 102+ Only)
 - New Element Picker Options with DOM Path Algorithm/Quote/Optimized toggle options
@@ -26,18 +27,21 @@
 - Saves now take up much less space and now only save data relevant to their action and append mode
 - New Enable Saves option to disable/enable saves without deleting them
 - Saves are now always sorted by URL length (not type)
+- Auto Detecting an element gives specific information in the tooltip about how it was detected
 - When deleting saves on the Options screen, the operation can now be undone
 - New next/prev keywords added for other languages (Arabic, Russian, German, French, and Spanish) and AJAX keywords 
-- New Button Detection property for the Click Button action (choose between Auto or Manual)
+- New Click Element Detection property for the Click Element action (choose between Auto or Manual)
 - New Page Divider Buttons option (down and up page navigation buttons in the divider)
 - New System Default Theme icon option
-- New Special Infinity Theme (6's Special Extra Dark Theme) [Limited Edition] (May be removed in a future update)
-- New support for Click Button + Element action/append mode combination (like None, but lets you specify the page elements so a page divider can be inserted)
+- New Special Theme (6's Special Extra Dark Theme) [Limited Edition] (May be removed in a future update)
+- New support for Click Element + Element action/append mode combination (like None, but lets you specify the page elements so a page divider can be inserted)
 - Power button in Popup is now toggable to go to on and off (previously only supported off)
 - Now checks the page for late activation for up to 5 seconds after the page loads in case dynamic content appears later
 - Now tracking when the Popup is opened and always sending a message to update the instance whenever it's opened
 - Replaced Append Threshold Pages with Append Threshold Pixels for IO mode due to the new Bottom Observer added and for simplicity
-- Renamed the action "button" to "click"
+- Renamed the action "button" to "click" internally and renamed the action label Click Button to Click Element
+- Added support for regex keywords
+- Iframe Resizer can now be manually enabled/disabled in the Popup's Iframe settings
 - Merged Whitelist into Saves
 - Merged Custom Database into Saves
 - Removed the Append Scripts and Styles settings due to MV3 restriction
