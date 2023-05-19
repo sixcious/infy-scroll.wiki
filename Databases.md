@@ -61,7 +61,7 @@ If you have a custom database of URLs you'd like Infy to use, you can check the 
 
 *Note the Custom Database will be merged into Saves in Version 0.8.
 
-## Contributing to the AutoPagerize Database
+## Contribute
 If you'd like to add a new URL to the database (or update one that is no longer working), you can contribute to it. The Database settings use XPath and Regular Expressions.
 
 The AP Database is located at:
