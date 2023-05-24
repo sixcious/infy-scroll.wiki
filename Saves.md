@@ -153,14 +153,14 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | scrollUpdateAddress | `true` `false` | 
 | scrollUpdateTitle | `true` `false` | 
 | appendThreshold | `500` | 
-| apendDelay | `2000` | 
+| appendDelay | `2000` | 
 | pageDivider | `"yes"` `"no"` `"element"` | 
 | pageDividerAlign | `"left"` `"center"` `"right"` | 
 | pageDividerButtons | `true` `false` | 
 | pageOverlay | `true` `false` | 
 | showIcon| `true` `false` | 
 | showLoading | `true` `false` | 
-| color | `#555555` | 
+| color | `"#555555"` | 
 | pageLimit | `5` | 
 
 ##### Extra Options
