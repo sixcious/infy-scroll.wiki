@@ -1,5 +1,5 @@
 ## Version 0.8 Eightfinity Edition
-<b>Planned for release in 2023 (Currently on GitHub)</b>
+<b>Released on 05/25/2023</b>
 - New AJAX Append Mode [Iframe and Native] (Experimental)
 - New SPA support [Navigation API, Late Activation, Mirroring] (Experimental)
 - New Dark Mode Theme (Experimental)
