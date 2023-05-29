@@ -56,43 +56,43 @@ There are three ways to find the `Page Element Path`:
 3. Your Browser's DevTools
 
 #### Auto Detect Page Element
-Auto Detect Page Element is a unique feature that will generate the Page Element for you in one click using an algorithm. Just click the magnifying glass (or "search") button and Infy will use its algorithm to try and detect the page element on its own. After you click the button, it will highlight the page element in purple for a few seconds so you should be able to see if it guessed right just by visually looking at the page. It will then generate the Page Element Rule for you and show you the number of elements it found. If it looks right, you're ready to click the ACCEPT Button.
+Auto Detect Page Element is a unique feature that will generate the Page Element for you in one click using an algorithm. Just click the magnifying glass (or "search") button and Infy will use its algorithm to try and detect the page element on its own. After you click the button, it will highlight the page element in purple for a few seconds so you should be able to see if it guessed right just by visually looking at the page. It will then generate the Page Element Path for you and show you the number of elements it found. If it looks right, you're ready to click the ACCEPT Button.
 
 #### Page Element Path via the Element Picker
-You can click the "eye-dropper" button next to the Page Element Rule to enter the Element Picker mode. You'll then be able to click on any element on the page to select the Page Element. You generally just want to find the nearest parent element that contains all the child elements you want. For example, if you're on an image thumbnail website, you'd be looking for the nearest parent element that "contains" all the images. Just visually inspect the highlighted element to see if it contains what you need and click the Check Button to save. Then click the Toolbar Icon again to finalize any other settings and ACCEPT.
+You can click the "eye-dropper" button next to the Page Element Path to enter the Element Picker mode. You'll then be able to click on any element on the page to select the Page Element. You generally just want to find the nearest parent element that contains all the child elements you want. For example, if you're on an image thumbnail website, you'd be looking for the nearest parent element that "contains" all the images. Just visually inspect the highlighted element to see if it contains what you need and click the Check Button to save. Then click the Toolbar Icon again to finalize any other settings and ACCEPT.
 
 Check out the [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker) section for more details and tips on how to use the EP.
 
-#### Finding the Page Element Rule via DevTools
+#### Finding the Page Element Path via DevTools
 Your browser comes equipped with DevTools. Here's how to find the Page Element with it:
 
 1. Right-click somewhere on the page
 2. `Inspect` to open your Browser's `DevTools`
 3. In `DevTools`, under the `Elements` tab, observe the HTML structure of the page and try to find the nearest "parent" element that contains all the child elements that you want to append. For example, a parent div or table that contains all the child image thumbnails or data rows you want appended
 4. Right-click the HTML "parent" element you found
-5. `Copy selector` or `Copy Xpath` to get the rule for the parent element. You may want to alter the rule if it seems too verbose/specific
-6. You can simply add `> *` (Selector) or `/*` (XPath) to the rule for the parent to target all its child elements
+5. `Copy selector` or `Copy Xpath` to get the path for the parent element. You may want to alter the path if it seems too verbose/specific
+6. You can simply add `> *` (Selector) or `/*` (XPath) to the parent's path to target all its child elements
 
-#### Page Element Rule - A Real Example
+#### Page Element Path - A Real Example
 URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
 
 On Safebooru, we'd like to append just the thumbnail image elements. Following the above instructions, we inspected the page and found that the "parent" element containing the child elements with the thumbnail images to be the `div` with the following Selector and XPath:
-- Parent Element Rule (Selector): `#post-list > div.content > div:nth-child(1)`
-- Parent Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]`
+- Parent Element Path (Selector): `#post-list > div.content > div:nth-child(1)`
+- Parent Element Path (XPath): `//*[@id="post-list"]/div[2]/div[1]`
 
-We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` (Selector) or `/*` (XPath) to the parent rule and get our final page element rule:
-- Page Element Rule (Selector): `#post-list > div.content > div:nth-child(1) > *`
-- Page Element Rule (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
+We now have our parent element. Since we simply want all the child elements of the parent, we can simply add the `> *` (Selector) or `/*` (XPath) to the parent path and get our final page element path:
+- Page Element Path (Selector): `#post-list > div.content > div:nth-child(1) > *`
+- Page Element Path (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
 #### Element Iframe Mode
 The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
 
 There's two sub-modes: Import and Trim. Both modes will work most of the time. Import is more efficient in that it doesn't append the iframe to the page, but trim may be needed on a small percentage of sites where you need the iframe to actually be appended to the page to keep the images loaded or other event listeners (such as hover effects) working.
 
-Note about Trim: If you notice bad formatting with this mode (for example, the elements aren't displaying inline in a row properly), you may need to remove the last segment of the path. For example, if the Page Element Rule is `ul#post-list > *`, you may need to shorten it to be just `ul#post-list` (removing the last ` > *` segment).
+Note about Trim: If you notice bad formatting with this mode (for example, the elements aren't displaying inline in a row properly), you may need to remove the last segment of the path. For example, if the Page Element Path is `ul#post-list > *`, you may need to shorten it to be just `ul#post-list` (removing the last ` > *` segment).
 
 #### What About the Insert Before Path?
-The Insert Before path is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 50 had Insert Before rules written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
+The Insert Before path is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 50 had Insert Before paths written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
 ## Media
 Media mode is for when you are viewing media/image files directly, e.g. the URL ends in `001.jpg` and is pointing directly to the file. This mode can only be used when you are using the following actions:
