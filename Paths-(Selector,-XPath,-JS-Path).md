@@ -57,3 +57,8 @@ My goal is to eventually write a tutorial on these two subjects in this guide wh
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
 1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
 2. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
+
+## XPath and Multiple Matches
+XPath can return multiple elements that match. For some actions like Click Element, Infy always internally picks the last match it finds. If you want it to pick the first one instead, you may need to add a `[1]` at the end of the expression. Here's an example:
+
+`//div[@class='current-page-number']/following-sibling::div[1]`
