@@ -11,15 +11,19 @@ Append Modes List
 3. Element (AutoPagerize)
 4. Media
 5. None
+6. AJAX
 
 ## Page
-The Page append mode is the most basic and simplest append mode and will append the full page (including header and footer). Generally, you should try using this append mode first as it's the fastest/simplest option to use. Under the hood, it simply appends the next page's HTML to the existing document as is. However, you may notice some broken HTML or images, in which case you may want to try the Iframe mode instead.
+The Page append mode is the most basic and simplest append mode and will append the full page (including header and footer). Generally, you should try using this append mode first as it's the fastest/simplest option to use. Under the hood, it simply appends the next page's HTML to the existing document's body, as is. However, you may notice some broken HTML or images, in which case you may want to try the Iframe mode instead.
 
 ## Iframe
 The Iframe append mode is similar to the Page mode and appends the full page (including header and footer). The difference is that the Iframe mode wraps *each* page in an [Inline Frame](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe). This puts each page in its own separate "environment" so that styles and scripts work properly for each appended page. The net effect is that this will *usually* help keep the HTML or images from breaking, but it will run a bit slower and consume more memory. If you notice broken HTML or images when using Page mode, try Iframe mode instead. If this fixes the issue, consider saving the URL so it always activates in Iframe mode the next time you visit or refresh the page.
 
-#### Wrapping Page 1 in an Iframe
-This setting is useful on some websites where there may be a sticky header or nav bar that keeps following you as you scroll the page. Wrapping Page 1 in an Iframe will encapsulate it so that Page 1 will not affect the other appended pages as you scroll. Note though that this setting will only work if Infy hasn't yet been enabled ("ON") on the page, so you may need to turn it off and then refresh the page first before enabling it.
+#### Load Page 1 in an iframe for maximum unbreakability
+This setting is useful on some websites where there may be a sticky header or nav bar that keeps following you as you scroll the page. Keeping Page 1 in an Iframe will encapsulate it so that Page 1's contents (e.g. that sticky nav bar) won't affect the other appended pages as you scroll. Note though that this setting will only work if Infy hasn't yet been enabled ("ON") on the page, so you may need to turn it off and then refresh the page first before enabling it.
+
+#### Resize iframes
+This setting will use the iframe resizer library to resize the iframes automatically. It should almost always be checked. The only time you should uncheck this is if you notice that the iframes are incorrectly resized; in other words, if you notice that the iframes are too tall and have empty space at the bottom, or if they're too short and the content appears cropped.
 
 #### A Quirk About Iframe Mode (Clicking Links):
 If you have enabled the EXTRA Option, `Open links in a new tab when clicking on them`, you generally won't have to worry about this issue.
