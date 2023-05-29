@@ -7,8 +7,8 @@ A database is essentially a very large text file and served and stored in [JSON]
 
 To contribute and add or update a database URL, please check the contributing section below.
 
-## The Most Important Database Setting
-The single-most important setting in Infy Scroll is that little section near the bottom called `Activation Mode`, which is checked on to Blacklist Mode by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
+## The Most Important Database Setting: Activation Mode
+The single-most important setting in Infy Scroll is the `Activation Mode` setting (near the bottom), which is checked on to Blacklist Mode by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
 
 ## Database Blacklist
 When you have the `Activation Mode` setting set to Blacklist Mode, you'll have a `Database Blacklist.` **This lets you allow all Database URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on.** This is useful for entering websites that you simply don't want to enable infinite scrolling for, or where the website no longer work right in AutoPagerize mode (for example, missing images or if it's using the wrong page element or next link).
