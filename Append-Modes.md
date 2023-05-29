@@ -111,3 +111,4 @@ None only works with the Click Element action. Use this append mode if you only 
 
 ## AJAX
 AJAX is Infy's most advanced append mode in comes two flavors: Iframe and Native.
+(More details coming soon as time allows.)
