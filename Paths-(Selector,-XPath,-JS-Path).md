@@ -71,7 +71,7 @@ XPath can return multiple elements that match. For some actions like Click Eleme
 ## JS Paths
 JS (JavaScript) Paths can let you write paths that can find their way through shadow roots and same-origin iframes. You'll rarely need to write a JS Path, but you may run into a situation where you might need them for a site or two.
 
-JS Paths should always be written as a chained set of context Selectors. XPath is not supported due to complexity. (This is in line with how your browser's DevTools generates JS Paths.)
+JS Paths should always be written as a chained set of context Selectors. XPath is not supported. (This is consistent with how your browser's DevTools generates its own JS Paths.)
 
 For example, consider a website that stores its next link inside a shadow root. Your JS Path could look something like this then:
 
