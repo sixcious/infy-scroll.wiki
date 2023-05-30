@@ -37,3 +37,39 @@ However, it should be noted that certain actions and append modes don't have any
 If a website matches one of your saves by its URL pattern, but fails to match by its action or append mode settings (for example, the site got redesigned and the next link path changed), Infy will still recognize that save and try to at least bring it up for you in the UI Window so you can edit it to make it work again.
 
 There's one "small" exception to this recognition rule: URL patterns that are 13 characters or smaller will never be recognized in the UI Window because those are assumed to be generic URL patterns and would otherwise always be recognized on every new URL you try to save. In order to provide a balanced approach for recognition, if you have shorter generic URL patterns, you should edit them in the Options screen if you need to make changes.
+
+## Saves vs Database Items - What's the difference?
+When possible, Saves use the same keys as Database items. For example, `nextLink`, `pageElement`, and `url` are used by the Databases and are also the same keys used by Saves. The main difference between the two is that Save keys are all flat in one level (see below example), whereas the database items use a `data` sub-object/key that contains the main properties. Saves and Database items may contain keys that are different from one another as shown below as well.
+
+Example of a Database item:
+
+````
+{
+  "database_resource_url": "http://wedata.net/databases/AutoPagerize",
+  "name": "My Database Item",
+  "created_by": "infy",
+  "created_at": "2020-01-01T00:00:00+00:00",
+  "updated_at": "2020-01-01T00:00:00+00:00",
+  "resource_url": "http://wedata.net/items/1",
+  "data": {
+    "nextLink": "//*[@rel='next']",
+    "pageElement": "//body/*",
+    "url": "^https://www\\.example\\.com"
+  }
+}
+````
+
+Here's an example of a Save:
+
+````
+{
+  "id": 1,
+  "name": "My Save",
+  "date": "2020-01-01T00:00:00.000Z",
+  "action": "next",
+  "append": "element",
+  "nextLink": "//*[@rel='next']",
+  "pageElement": "//body/*",
+  "url": "^https://www\\.example\\.com"
+}
+````
