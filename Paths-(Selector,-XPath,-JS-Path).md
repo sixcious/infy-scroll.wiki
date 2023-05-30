@@ -1,10 +1,15 @@
-Selector and XPath expressions let you tell the browser how to find an element on the page, such as a Next Link.
+Paths, like Selectors and XPath expressions, let you tell the browser how to find an element on the page, such as a Next Link.
+
+There are three types of paths supported. The following list includes the label used in parenthesis in the UI Window:
+1. Selector (SE)
+2. XPath (XP)
+3. JS Paths (JS)
 
 You can enter paths to find the following elements:
-1. `Next Link`
-2. `Prev Link`
-3. `Button`
-4. `Page Element` (applies to Infy Scroll only)
+1. Next Link
+2. Prev Link
+3. Click Element
+4. Page Element (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
 Selectors (or CSS Selectors) were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
@@ -62,3 +67,20 @@ There's a couple of tools available that can do all the dirty work and generate 
 XPath can return multiple elements that match. For some actions like Click Element, Infy always internally picks the last match it finds. If you want it to pick the first one instead, you may need to add a `[1]` at the end of the expression. Here's an example:
 
 `//div[@class='current-page-number']/following-sibling::div[1]`
+
+## JS Paths
+JS (JavaScript) Paths can let you write paths that can find their way through shadow roots and same-origin iframes. You'll rarely need to write a JS Path, but you may run into a situation where you might need them for a site or two.
+
+JS Paths should always be written as a chained set of context Selectors. XPath is not supported due to complexity. (This is in line with how your browser's DevTools generates JS Paths.)
+
+For example, consider a website that stores its next link inside a shadow root. Your JS Path could look something like this then:
+
+`document.querySelector("#shadow").shadowRoot.querySelector("#next-link")`
+
+If the site is encapsulating its content inside iframes (of the same origin of the site), your JS Path could be written like this:
+
+`document.querySelector("#iframe").contentDocument.querySelector("#next-link")`
+
+And in the extremely rare case that it's using multiple shadow roots or iframes, or even a mixture of the two, your JS Path could be written as a complex chain of selectors like this:
+
+`document.querySelector("#shadow").shadowRoot.querySelector("#iframe").contentDocument.querySelector("#next-link")`
