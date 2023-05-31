@@ -1,6 +1,6 @@
-Paths, like Selectors and XPath expressions, let you tell the browser how to find an element on the page, such as a Next Link.
+Paths let you tell the browser how to find an element on the page, such as a Next Link.
 
-There are three types of paths supported. The following list includes the label used in parenthesis in the UI Window:
+There are three different types of paths supported. The following list also includes the label used in parenthesis in the UI Window:
 1. Selector (SE)
 2. XPath (XP)
 3. JS Paths (JS)
@@ -14,13 +14,13 @@ You can enter paths to find the following elements:
 ## What Are Selectors and XPath?
 Selectors (or CSS Selectors) were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
 
-XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent.
+XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent (e.g. _find the anchor that has the text 'next page' inside of it_).
 
 ## Selector and XPath Examples
 Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters.
 
 #### ID
-This path selects an `a` element with the id of `foo`:
+This path selects an `a` (anchor) element with the id of `foo`:
 - Selector: `a#foo`
 - XPath: `a[@id='foo']`
 
