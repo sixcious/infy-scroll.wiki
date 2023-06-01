@@ -73,3 +73,5 @@ Here's an example of a Save:
   "url": "^https://www\\.example\\.com"
 }
 ````
+
+To keep things consistent, and to make it possible to literally copy/paste a database item into your saves, Infy internally converts and stores database items the same way as saves are stored: as one flat-level JSON object (removing the `data` sub-object/key).
