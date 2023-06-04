@@ -87,7 +87,7 @@ We now have our parent element. Since we simply want all the child elements of t
 #### Element Iframe Mode
 The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
 
-There's two sub-modes: Import and Trim. Both modes will work most of the time. Import is more efficient in that it doesn't append the iframe to the page, but trim may be needed on a small percentage of sites where you need the iframe to actually be appended to the page to keep the images loaded or other event listeners (such as hover effects) working.
+There's two sub-modes: Import and Trim. Both modes will work most of the time. Import is more efficient in that it doesn't append the iframe to the page, but trim may be needed on a small percentage of sites where you need the iframe to actually be appended to the page to keep the images loaded, video previews working, or other event listeners (such as hover effects) working.
 
 Note about Trim: If you notice bad formatting with this mode (for example, the elements aren't displaying inline in a row properly), you may need to remove the last segment of the path. For example, if the Page Element Path is `ul#post-list > *`, you may need to shorten it to be just `ul#post-list` (removing the last ` > *` segment).
 
