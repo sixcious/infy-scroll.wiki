@@ -16,6 +16,9 @@ When you have the `Activation Mode` setting set to Blacklist Mode, you'll have a
 ## Database Whitelist
 When you uncheck the `Activation Mode` setting set to Whitelist Mode, you'll instead have a `Database Whitelist`. **This lets you disallow all Database URLs by default, but specify a small "whitelist" of URLs that Infy is allowed to auto-activate on.** This is useful if you only need Infy to auto-activate on just a **few URLs**. For example, you could just enter `www.google.com/search` in your Database Whitelist, and Infy will only activate on Google Search. You could also have no URLs in the whitelist, and Infy simply won't activate on any Database URL whatsoever.
 
+## 1-Click Database Blacklist/Whitelist Button
+If you're on a Database URL and click Infy's toolbar icon to enter the UI Window, you should see a blacklist or check button next to the power button allowing you to blacklist or whitelist this URL. This will automatically add the domain to your blacklist/whitelist in one click, so you don't have to manually go into the Options screen and type it in. This button is toggable, so you can click it again to un-blacklist/un-whitelist the URL as well.
+
 ## Example Blacklist/Whitelist URLs
 You can enter URLs to blacklist or whitelist in five different ways: Substring Patterns, Wildcard Patterns, Regular Expressions, Exact URLs, and Database URLs. Substring Patterns are the easiest to match against, as it only checks to see if the URL contains the pattern/text you enter anywhere in it.
 
