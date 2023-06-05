@@ -91,6 +91,8 @@ There's two sub-modes: Import and Trim. Both modes will work similarly and produ
 
 Note about Trim: If you notice bad formatting with this mode (for example, the elements aren't displaying inline in a row properly), you may need to remove the last segment of the path. For example, if the Page Element Path is `ul#post-list > *`, you may need to shorten it to be just `ul#post-list` (removing the last ` > *` segment).
 
+Note About Iframes: If the website disallows appending iframes, [please see this section](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#sites-that-dont-support-iframes).
+
 #### What About the Insert Before Path?
 The Insert Before path is completely optional and not something you really need to worry about in most cases. It simply allows you to adjust the insertion point of the page elements. It's useful for keeping some annoying footers or paginated dividers out of view on some websites. However, to give you an idea of how uncommonly used it is, out of all 3,000+ AutoPagerize Database URLs, only about 50 had Insert Before paths written for them (and several of them weren't even working). So, that's only about 1% of all URLs.
 
