@@ -13,6 +13,16 @@ Append Modes List
 5. None
 6. AJAX
 
+## Action and Append Mode Compatibility
+Not all Actions and Append Modes are compatible with one another. The following table summarizes what's compatible with what. (You don't need to memorize this table as you'll see an error warning you when clicking the ACCEPT button in the UI Window.)
+
+| Action | Append Modes
+| - | -
+| Next Link | Page, Iframe, Element
+| Click Element | None, AJAX, Element
+| Increment URL | Page, Iframe, Element, Media
+| URL List | Page, Iframe, Element, Media
+
 ## Page
 The Page append mode is the most basic and simplest append mode and will append the full page (including header and footer). Generally, you should try using this append mode first as it's the fastest/simplest option to use. Under the hood, it simply appends the next page's HTML to the existing document's body, as is. However, you may notice some broken HTML or images, in which case you may want to try the Iframe mode instead.
 
