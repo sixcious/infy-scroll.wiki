@@ -16,7 +16,7 @@ When you uncheck the `Activation Mode` setting set to Whitelist Mode, you'll ins
 If you're on a Database URL and click Infy's toolbar icon to enter the UI Window, you should see a blacklist or check button next to the power button allowing you to blacklist or whitelist this URL. This will automatically add the domain to your blacklist/whitelist in one click, so you don't have to manually go into the Options screen and type it in. This button is toggable, so you can click it again to un-blacklist/un-whitelist the URL as well.
 
 ## Example Blacklist/Whitelist URLs
-You can enter URLs to blacklist or whitelist in five different ways: Substring Patterns, Wildcard Patterns, Regular Expressions, Exact URLs, and Database URLs. Substring Patterns are the easiest to match against, as it only checks to see if the URL contains the pattern/text you enter anywhere in it.
+You can manually enter the URLs to blacklist or whitelist in five different ways: Substring Patterns, Wildcard Patterns, Regular Expressions, Exact URLs, and Database URLs. Substring Patterns are the easiest to match against, as it only checks to see if the URL contains the pattern/text you enter anywhere in it.
 
 Below is an example of each type:
 
@@ -27,9 +27,9 @@ Below is an example of each type:
 5. `(^https?://.)` - This `Database` URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
 
 ## Generic Database URL Patterns
-Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element. For example, you may notice the page element is something inside a footer at the bottom, and you may find this incorrect behavior to be annoying.
+Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element or prevent you from getting to the bottom of the page and see content you care more about (such as seeing the comments below a blog post, rather than seeing the next page's blog post).
 
-Here's a selected list of the Generic Database URL Patterns you may want to exclude. Parenthesis have been added for your convenience so you can copy and paste them in your Blacklist or Whitelist:
+Here's a selected list of the Generic Database URL Patterns you may want to outright blacklist. Parenthesis have been added for your convenience so you can copy and paste them into your Blacklist:
 1. `(^https?://.)`
 2. `(^https?://..)`
 3. `(^https?://...)`
