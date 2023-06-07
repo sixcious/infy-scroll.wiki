@@ -1,11 +1,7 @@
 After you install Infy, it should automatically download the AutoPagerize (AP) and InfyScroll (IS) Databases, allowing it to work out of the box on thousands of websites.
 
 ## What are the databases?
-The databases are a user-curated list of URLs with the settings needed to find the next link and page element to append. The database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can check the database stats, including how many database URLs there are and the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
-
-A database is essentially a very large text file and served and stored in [JSON](https://wikipedia.org/wiki/JSON) format. If you'd like to view the database, you can visit the Wedata website where it's stored and maintained by clicking on the links or by clicking the Items.
-
-To contribute and add or update a database URL, please check the contributing section below.
+The databases are a user-curated list of URLs with the infinite scroll settings needed to find the next link and page element to append. A database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
 
 ## The Most Important Database Setting: Activation Mode
 The single-most important setting in Infy Scroll is the `Activation Mode` setting (near the bottom), which is checked on to Blacklist Mode by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
@@ -32,8 +28,6 @@ Below is an example of each type:
 
 ## Generic Database URL Patterns
 Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element. For example, you may notice the page element is something inside a footer at the bottom, and you may find this incorrect behavior to be annoying.
-
-There is also something called a `Microformat` which has a URL pattern of `.*`, or virtually any URL. However, the Microformat only applies when a website decides to go out of its way to use a specific AP class name for its page element (specifically, `autopagerize_page_element`). Therefore, you generally don't need to worry about excluding the Microformat.
 
 Here's a selected list of the Generic Database URL Patterns you may want to exclude. Parenthesis have been added for your convenience so you can copy and paste them in your Blacklist or Whitelist:
 1. `(^https?://.)`
