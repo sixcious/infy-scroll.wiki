@@ -122,5 +122,6 @@ This mode can also be useful when you are viewing images on your computer locall
 None only works with the Click Element action. Use this append mode if you only need Infy to click a button for you, such as a "Load More" or "Show More Results" button. It's expected that the website itself will append the elements, so this append mode will have Infy do nothing (aside from performing the action).
 
 ## AJAX
-AJAX is Infy's most advanced append mode and comes in two versions: Iframe and Native. Due to how complex this append mode is, a separate page in the Help Guide is dedicated to it:  
+AJAX is Infy's most advanced append mode and comes in two versions: Iframe and Native. Due to how complex this append mode is, a separate page in the Help Guide is dedicated to it:
+
 [AJAX](https://github.com/sixcious/infy-scroll/wiki/AJAX) 
