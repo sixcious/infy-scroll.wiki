@@ -11,7 +11,7 @@ This is the most common type you'll want to understand. Some sites are _not_ des
 So, how can you tell if you're on an AJAX site or SPA? Here are three big giveaways:
 - The entire page (tab) isn't reloading as you navigate from page to page (in other words, only part of the page is being updated)
 - The address bar isn't updating as you navigate from page to page (however, there is a small possibility it may actually be a Form site)
-- The site isn't using links for its pagination/next page button (inspect the HTML content and see if it's using `a` elements)
+- The site isn't using links for its pagination/next page button (inspect the HTML content and see if it's not using any `a` elements for links)
 
 ###### Example Website
 It's difficult to give just one example website because this type encompasses a *lot* of sites, such as:
@@ -20,11 +20,13 @@ It's difficult to give just one example website because this type encompasses a 
 - Novel Readers
 
 ###### Example Code
-This is a pretty broad category that encompasses a lot of different types of websites, so it's hard to give just one example. However, if you inspect their Next buttons and it doesn't look like it's a link, it might be an SPA, like the following:
+This is a pretty broad category that encompasses a lot of different types of websites, so it's hard to give just one example. However, if you inspect their Next buttons and it doesn't look like it's a link (an `a` element), it might be an SPA, like the following:
 
 ````
 <button>Next</button>
 ````
+
+As the above example shows, this site is just using a `button` and not an `a` with a `href` that points to a URL.
 
 ###### Strategy
 Infy should be compatible with many of these sites using the AJAX append mode. SPAs and AJAX sites work by having you click a button and then by replacing the elements on the current page with the next page's elements. Try using Infy's Click Element action in conjunction with the new AJAX append mode.
