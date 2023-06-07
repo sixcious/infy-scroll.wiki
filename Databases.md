@@ -18,13 +18,15 @@ When you're on a Database URL and click on Infy's toolbar icon to enter the UI W
 ## Example Blacklist/Whitelist URLs
 You can manually enter the URLs to blacklist or whitelist in five different ways: Substring Patterns, Wildcard Patterns, Regular Expressions, Exact URLs, and Database URLs. Substring Patterns are the easiest to match against, as it only checks to see if the URL contains the pattern/text you enter anywhere in it.
 
-Below is an example of each type:
+The table below provides an example of each type:
 
-1. `www.google.com/search` - This `Substring Pattern` will match any URL that has the substring `www.google.com/search` in it
-2. `*google.com/*` - This `Wildcard Pattern`, as indicated by the `*` characters in it, will match any URL that has `google.com/` in it
-3. `/^https?://www\.google(\.com|\.co\.jp)/search/` - This `Regular Expression`, as indicated by the surrounding `/` characters, matches multiple domains like google.com and google.co.jp
-4. `"https://www.google.com/search?q=this-exact-url"` - This `Exact` URL, as indicated by the surrounding `"` characters, will only match this one (single) URL
-5. `(^https?://.)` - This `Database` URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
+| Type | Example | Description
+| - | - | -
+| Substring Pattern | `www.google.com/search` | This will match any URL that has the substring `www.google.com/search` in it
+| Wildcard Pattern | `*google.com/*` | As indicated by the `*` characters in it, this wildcard pattern will match any URL that has `google.com/` in it
+| Regular Expression | `/^https?://www\.google\.com/search/` | This is a regular expression as indicated by the surrounding `/` characters with each `.` escaped by a `\`
+| Exact URL | `"https://www.google.com/search?q=this-exact-url"` | As indicated by the surrounding `"` characters, this is an Exact URL that will only match this one (single) URL
+| Database URL | `(^https?://.)` | This Database URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
 
 ## Generic Database URL Patterns
 Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element or prevent you from getting to the bottom of the page and see content you care more about (such as seeing the comments below a blog post, rather than seeing the next page's blog post).
