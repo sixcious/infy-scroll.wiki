@@ -1,7 +1,7 @@
 After you install Infy, it should automatically download the AutoPagerize (AP) and InfyScroll (IS) Databases, allowing it to work out of the box on thousands of websites.
 
 ## What are the databases?
-The databases are a user-curated list of URLs with the settings needed to find the next link and page element to append. A database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time it was updated/downloaded. You can also manually update/download it at any time or even delete it from your storage space.
+The databases are a user-curated list of URLs with the settings needed to find the next link and page element to append. A database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time they were updated/downloaded. You can also manually update/download them at any time or even delete them from your storage space if you prefer not to use them.
 
 ## The Most Important Database Setting: Activation Mode
 The single-most important setting in Infy Scroll is the `Activation Mode` setting (near the bottom), which is checked on to Blacklist Mode by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have two types of filters: a blacklist or a whitelist.
