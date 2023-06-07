@@ -13,7 +13,7 @@ Click the `Restore ` button to pick and choose a previously backed up file. If y
 ## Manual Backup/Restore
 Click the `Manual Backup/Restore` button to open a dialog that can let you copy or restore your data straight from the text input.
 
-If you want to backup, just click the Copy button and paste the contents into a text file; you can name it whatever you like, but make sure sure the file extension is .json e.g. `Infy Scroll Backup.json`.
+If you want to backup, just click the Copy button and paste the contents into a text file; you can name it whatever you like, but make sure sure the file extension is `.json` (example: `Infy_Scroll_Backup.json`).
 
 If you're restoring data, select, copy, and paste the entire contents of the backup text file into the text input and click the Restore Data button.
 
