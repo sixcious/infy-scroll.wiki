@@ -10,7 +10,7 @@ There are three different path types supported. The following list also includes
 ###### Note About Path Types
 When on the UI Window and entering path inputs, if you click on the two-letter label, you can toggle between the different path types to force that type to be honored. You can toggle between the following types: Auto, SE, XP, and JS. Auto is color-coded purple and the other "fixed" types are in orange. Auto (purple), as its name implies, can automatically detect the path type so you'll almost never need to manually choose one of the fixed (orange) types.
 
-## Types of Elements
+## Elements
 
 You can enter paths to find the following elements:
 1. Next Link
@@ -19,9 +19,9 @@ You can enter paths to find the following elements:
 4. Page Element (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
-Selectors (or CSS Selectors) were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
+Selectors (or CSS Selectors) are the language used in stylesheets (.css files) and were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
 
-XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent (e.g. _find the anchor that has the text 'next page' inside of it_).
+XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent, like: "_find the anchor that has the text 'next page' inside of it_."
 
 ## Selector and XPath Examples
 Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters.
