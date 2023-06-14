@@ -1,9 +1,16 @@
 Paths let you tell the browser how to find an element on the page, such as a Next Link.
 
-There are three different types of paths supported. The following list also includes the label used in parenthesis in the UI Window:
+## Path Types
+
+There are three different path types supported. The following list also includes the label used by the UI Window's path inputs (in parenthesis).
 1. Selector (SE)
 2. XPath (XP)
 3. JS Paths (JS)
+
+###### Note About Path Types
+When on the UI Window and entering path inputs, if you click on the two-letter label, you can toggle between the different path types to force that type to be honored. You can toggle between the following types: Auto, SE, XP, and JS. Auto is color-coded purple and the other "fixed" types are in orange. Auto (purple), as its name implies, can automatically detect the path type so you'll almost never need to manually choose one of the fixed (orange) types.
+
+## Types of Elements
 
 You can enter paths to find the following elements:
 1. Next Link
