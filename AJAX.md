@@ -1,7 +1,7 @@
 AJAX is Infy's most complex append mode and it comes in two very different versions, to make things even more complex. However, this is the append mode you'll want to use when you're dealing with [Complex Websites](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites). There's **a lot** going on under the hood with this mode, so it really warrants its own section.
 
 Before reading this section, it's really recommended to first read and understand the following two sections:
-- [How to tell you're on an AJAX site](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites#ajax-sites-and-spas-single-page-applications) - You'll want to at least know you're on an AJAX site (or SPA) to begin with
+- [How to tell you're on an AJAX site](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites#ajax-sites-and-spas-single-page-applications) - You'll want to definitely know if you're on an AJAX site (or SPA) to begin with
 - [Append Element Mode](https://github.com/sixcious/infy-scroll/wiki/Append-Modes/#element) - AJAX uses the same concept of there being a "Page Element" and you'll want to at least be familiar with that
 
 To discuss AJAX, we'll use Pixiv as the example website.
