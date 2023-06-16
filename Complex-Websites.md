@@ -3,7 +3,9 @@ While Infy was designed to work with as many websites as possible, some sites us
 - AJAX Sites and SPAs (Single-page Applications)
 - JavaScript Links
 - Forms
-- Un-mirrorable Pages
+- Un-mirrorable Pages (Sites that require Puppeteering)
+
+Important: All of these strategies presented here require you to use the new [AJAX Append Mode](https://github.com/sixcious/infy-scroll/wiki/AJAX).
 
 ## AJAX Sites and SPAs (Single-page Applications)
 This is the most common type you'll want to understand. Some sites are _not_ designed to be viewed as multiple pages, but rather as [AJAX Websites](https://developer.mozilla.org/docs/Glossary/AJAX) or [Single-page Applications (SPAs)](https://developer.mozilla.org/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
@@ -70,7 +72,7 @@ You should be able to make most of these sites work by using the `Click Element`
 ###### Alternate Strategy
 As a last resort, alternatively, you may be able to make it work by using the Increment URL action to construct a URL that contains both the form's action with the inputs the form is expecting. Try using DevTools to inspect the website and look at the HTML of the `form`. For example, if the form's `action` is `/search` and you can see the inputs inside the form's HTML are `query` and `page`, you could construct a URL like `https://www.example.com/search?query=foo&page=2` and have it keep incrementing the page number. This may not work if the website requires the form to be submitted via the `post` method, but is worth a try.
 
-## Un-mirrorable Pages
+## Un-mirrorable Pages (Sites that require Puppeteering)
 This is technically a sub-category of SPAs, but warrants its own category as it requires some special handling. Some sites are not only SPAs, but hide their page content in such a way that requires some form of manual clicking to load the content you want to load. Thus, they can't be mirrored normally in the AJAX Iframe.
 
 For example, consider sites that load their page content (the part you want infinite scrolling on) in:
