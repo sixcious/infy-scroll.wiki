@@ -102,7 +102,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | -
 | clickElement | `"body > button"` `"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixelsfrom the bottom of tne page to the element's position (Optional)
+| clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
 ##### Increment URL Action
 
