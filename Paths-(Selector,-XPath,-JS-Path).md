@@ -7,7 +7,7 @@ There are three different path types supported. The following list also includes
 2. XPath (XP)
 3. JS Paths (JS)
 
-###### Note About Path Types
+###### Changing the Path Type
 When on the UI Window and entering path inputs, if you click on the two-letter label, you can toggle between the different path types to force that type to be honored. You can toggle between the following types: Auto, SE, XP, and JS. Auto is color-coded purple and the other "fixed" types are in orange. Auto (purple), as its name implies, can automatically detect the path type so you'll almost never need to manually choose one of the fixed (orange) types.
 
 ## Elements
