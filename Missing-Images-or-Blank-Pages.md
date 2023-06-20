@@ -21,4 +21,4 @@ TODO:
 If trying to fix the lazy loading didn't work out, the next best solution is to change the Append Mode to `Iframe` or by checking the `Element Iframe` setting (if you are already on the `Element` append mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
 ## Custom Scripts and Styles
-This is more for advanced users, but if you know what needs to be fixed from a code perspective, you could write a custom script or style that fixes the issue. This is covered in the [Custom Scripts and Styles](https://github.com/sixcious/infy-scroll/wiki/Custom-Scripts-and-Styles) section.
+This is more for advanced users, but if you know what needs to be fixed from a code perspective, you could write a custom script or style that fixes the issue. This is covered in the [Scripts and Styles](https://github.com/sixcious/infy-scroll/wiki/Scripts-and-Styles) section.
