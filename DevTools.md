@@ -1,5 +1,5 @@
 ## What Is DevTools?
-Your Browser comes equipped with a neat little toolkit called [DevTools](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools). For our purposes, it's a suite of tools that allows us to inspect the elements on the page and generate paths for them (Selector and XPath expressions).
+Your Browser comes equipped with a neat little toolkit called [DevTools](https://developer.mozilla.org/docs/Learn/Common_questions/What_are_browser_developer_tools). For our purposes, it's a suite of tools that allows us to inspect the elements on the page and generate paths for them (Selector and XPath expressions).
 
 Here's how to use it.
 
