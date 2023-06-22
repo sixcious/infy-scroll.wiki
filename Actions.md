@@ -1,4 +1,4 @@
-An action's purpose is to find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions available:
+Actions can find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions available:
 
 1. Next Link
 3. Click Element
@@ -16,7 +16,7 @@ If it's not finding the next link automatically from the default path, you'll ne
 1. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
 2. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/ElementPicker)
 
-Important: You should also make sure there actually *is* a link on the page. Some websites are actually [Single-page Applications](https://github.com/sixcious/infy-scroll/wiki/Incompatible-Websites) that use AJAX techniques, not links. You'll need to inspect the page using DevTools to verify there's a link.
+Important: You should also make sure there actually *is* a link on the page. Some websites are actually [Single-page Applications](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites) that use AJAX techniques, not links. You'll need to inspect the page using DevTools to verify there's a link.
 
 #### Prev Link
 Need to follow the Previous Link instead? You can change the `Link Type` from Next to Prev and Infy will start using the Prev Link Path and Keywords.
