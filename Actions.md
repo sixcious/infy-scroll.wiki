@@ -1,4 +1,4 @@
-Actions are what allow us to find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions at your disposal:
+An action's purpose is to find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions available:
 
 1. Next Link
 3. Click Element
@@ -51,7 +51,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 1. On the page you are viewing, right click on the button
 2. `Inspect` to open your Browser's `DevTools`
 3. In `DevTools` under the `Elements` tab, Right-click the HTML button element you found. It's usually going to either be a `button`, `div`, or `a` element
-4. `Copy selector` or `Copy Xpath` to get the rule for the button element. You may want to alter the rule if it seems too verbose/specific
+4. `Copy selector` or `Copy Xpath` to get the path for the button element. You may want to alter the path if it seems too verbose/specific
 
 ## Increment URL
 If the URL has a number or something that can be incremented, you can try using this action. Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets you define.
