@@ -23,8 +23,10 @@ Selectors (or CSS Selectors) are the language used in stylesheets (.css files) a
 
 XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent, like: "_find the anchor that has the text 'next page' inside of it_."
 
+If you're a complete beginner, it's recommended to start with Selectors.
+
 ## Selector and XPath Examples
-Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters. If you're a complete beginner, it's recommended to start with learning Selectors.
+Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters.
 
 ###### XPath Note
 This isn't important to understand for beginners, but you will notice that the XPath expressions listed here are prefixed with a `//`. For example, instead of `a[@id='foo']`, it's written as `//a[@id='foo']`. The reason for this is due to the element most likely not being the root node (which is typically `html` on most web pages you visit). The `//` basically tells XPath that the element isn't a direct descendant and it needs to search for it. Otherwise, you'd need to write a "full" path to the element starting from the root node, like: `/html/body/div/a[@id='foo']`.
