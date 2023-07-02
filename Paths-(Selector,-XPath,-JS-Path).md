@@ -2,7 +2,7 @@ Paths let you tell the browser how to find an element on the page, such as a Nex
 
 ## Path Types
 
-There are three different path types supported. The following list also includes the label used by the UI Window's path inputs (in parenthesis).
+There are three different types of paths supported. The following list also includes the label used by the UI Window's path inputs (in parenthesis).
 1. Selector (SE)
 2. XPath (XP)
 3. JS Paths (JS)
