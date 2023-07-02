@@ -97,7 +97,14 @@ We now have our parent element. Since we simply want all the child elements of t
 - Page Element Path (XPath): `//*[@id="post-list"]/div[2]/div[1]/*`
 
 #### Element Iframe Mode
-The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice blank or empty pages, images that aren't being loaded, or other issues, give this setting a try. It just might be what you need.
+The `Element Iframe Mode` Checkbox offers you a hybrid approach of the Iframe and Element append modes. If you notice issues with the regular Element append mode, give this setting a try. It just might be what you need.
+
+###### When to use Element Iframe Mode
+If you notice any of the following issues with regular Element mode, you'll probably want to check the Element Iframe checkbox:
+- Blank or Empty Pages
+- Images not being loaded
+- Video Thumbnail previews not showing
+- Bad HTML formatting
 
 There's two sub-modes: Import and Trim. Both modes will work similarly and produce the same result _most_ of the time. Import will import the elements from a hidden iframe and Trim appends a trimmed-down iframe containing just the page elements. Import is more memory-efficient in that it doesn't append each page as an iframe, but Trim may be needed on some sites where you need the iframe itself appended in order to keep images loaded, video previews working, or other event listeners (such as hover effects) working. So your strategy should be to try Import first and then try Trim second if Import isn't working to your liking.
 
