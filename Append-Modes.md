@@ -83,6 +83,8 @@ Your browser comes equipped with DevTools. Here's how to find the Page Element w
 5. `Copy selector` or `Copy Xpath` to get the path for the parent element. You may want to alter the path if it seems too verbose/specific
 6. You can simply add `> *` (Selector) or `/*` (XPath) to the parent's path to target all its child elements
 
+For a visual guide, check out the [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools) section.
+
 #### Page Element Path - A Real Example
 URL: [https://safebooru.org/index.php?page=post&s=list](https://safebooru.org/index.php?page=post&s=list)
 
