@@ -24,34 +24,37 @@ Selectors (or CSS Selectors) are the language used in stylesheets (.css files) a
 XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent, like: "_find the anchor that has the text 'next page' inside of it_."
 
 ## Selector and XPath Examples
-Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters.
+Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters. If you're a complete beginner, it's recommended to start with learning Selectors.
+
+###### XPath Note
+This isn't important to understand for beginners, but you will notice that the XPath expressions listed here are prefixed with a `//`. For example, instead of `a[@id='foo']`, it's written as `//a[@id='foo']`. The reason for this is due to the element most likely not being the root node (which is typically `html` on most web pages you visit). The `//` basically tells XPath that the element isn't a direct descendant and it needs to search for it. Otherwise, you'd need to write a "full" path to the element starting from the root node, like: `/html/body/div/a[@id='foo']`.
 
 #### ID
 This path selects an `a` (anchor) element with the id of `foo`:
 - Selector: `a#foo`
-- XPath: `a[@id='foo']`
+- XPath: `//a[@id='foo']`
 
 #### Class
 This path selects an `a` element with the class name of `foo`:
 - Selector: `a.foo`
-- XPath: `a[@class='foo']`
+- XPath: `//a[@class='foo']`
 
 #### Attribute Contains (XPath Only)
 This path selects an `a` element that contains the class `foo` (amongst other class names). Note that you could replace `class` with a different attribute or property.
-- XPath: `a[contains(@class, 'foo')]`
+- XPath: `//a[contains(@class, 'foo')]`
 
 #### Text Equals (XPath Only)
 This path selects an `a` element that contains the exact text content, `foo`:
-- XPath: `a[.='foo']`
+- XPath: `//a[.='foo']`
 
 #### Text Contains (XPath Only)
 This path selects an `a` element that contains the substring text content, `foo` somewhere in it. This is a more relaxed constraint of the equals version, as this will match elements that might contain leading/trailing spaces, new lines, or other text:
-- XPath: `a[contains(.,'foo')]`;
+- XPath: `//a[contains(.,'foo')]`;
 
 #### Next Sibling
 This path selects a `span`'s next sibling, an `a` element. Selecting the next sibling is something you may commonly need to use when writing a path for a next link. For example, on many websites, the current page number (say you're on Page `1`) is the only thing unique about the path to the next link. So we use the fact that it's a `span` (and not an `a` like Page `2` and the other page numbers) and select its following sibling `a`, the next page link.
 - Selector: `span.current + a`
-- XPath: `span[@class='current']/following-sibling::a`
+- XPath: `//span[@class='current']/following-sibling::a`
 
 #### Parent that contains a specific child (XPath Only)
 This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this. The first path selects the parent element `ul` that contains a specific direct child element `li`. If the child element is not a direct descendant of the parent, replace the `/` with `//` as shown in the second line:
