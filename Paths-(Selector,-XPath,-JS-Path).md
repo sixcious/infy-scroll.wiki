@@ -34,7 +34,7 @@ This isn't important to understand for beginners, but you will notice that the X
 #### ID
 This path selects an `a` (anchor) element with the id of `foo`:
 - Selector: `a#foo`
-- XPath: `//a[@id='foo']`
+- XPath: `//a[@id='foo']` or `id('foo')`
 
 #### Class
 This path selects an `a` element with the class name of `foo`:
@@ -68,7 +68,7 @@ This is the opposite of the above and selects a parent `li` that doesn't contain
 - XPath `//li[@class='list-item'][not(.//div[@class='image'])]`
 
 ## Selector and XPath Tutorial
-My goal is to eventually write a tutorial on these two subjects in this guide when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
+My goal is to eventually have this guide serve as a tutorial when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
 
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
