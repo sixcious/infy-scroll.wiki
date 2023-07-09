@@ -1,8 +1,8 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
 You can add new saves in two ways:
-1. Using the Popup Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
-2. Using the Options Saves section and by clicking the `ADD SAVE` Button
+1. Using the Popup UI Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
+2. Using the Options Screen's Saves section and by clicking the `ADD SAVE` Button
 
 ## Important Note About Saved URLs
 Your Saved URLs should always be unique. Most users won't need to worry about this, but if you are going to be saving multiple generic URL patterns/regular expressions, you ought to make sure that they are different in some way. For example, instead of saving them all with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on.
