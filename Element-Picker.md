@@ -37,7 +37,9 @@ The goal here is to try to find the "nearest parent" of all the child items. Usi
 After you've found your "nearest parent" using the EP, I recommend adding a `> *` (Selector) or `/*` (XPath) to target the children themselves, although this step isn't necessary most of the time.
 
 ## How to find the Click Element using the EP
-Finding a click element (button) should be pretty straightforward: Just click on the element you want clicked on the page using the EP. Just be aware of the element tag name the EP shows you. You may need to click the Up or Down DOM Traversal Buttons to dig up or down a level or two. Click Elements are usually going to be `button`, `a`, `div`, or `span` elements, but they could really be anything.
+If the element you want clicked is a simple "Load More" or "Show More" type button, finding a click element should be pretty straightforward by clicking on it using the Element Picker. Just be aware of the element tag name the EP shows you. You may need to click the Up or Down DOM Traversal Buttons to dig up or down a level or two. Click Elements are usually going to be `button`, `a`, `div`, or `span` elements, but they could really be anything.
+
+If you're dealing with a series of elements in a Pagination style of "links," you'll want to employ the same strategy discussed in the Next Link section above. This also usually means you'll be using the AJAX append mode.
 
 ## Path Colors
 Almost always, Selector and XPath expressions will display in the normal color. However, you may see them show up in the following colors:
