@@ -13,7 +13,7 @@ This is the most common type you'll want to understand. Some sites are _not_ des
 So, how can you tell if you're on an AJAX site or SPA? Here are three big giveaways:
 - The entire page (tab) isn't reloading as you navigate from page to page (in other words, only part of the page is being updated)
 - The address bar isn't updating as you navigate from page to page (however, many AJAX sites do update the address bar, and there is a small possibility it may actually be a [Form site](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites#forms) even if it doesn't update it)
-- The site isn't using links for its pagination/next page button (inspect the HTML content and see if it's not using any `a` elements for links)
+- The site isn't using links for its pagination/next page button (inspect the HTML content and see if it's actually using any `a` elements for links)
 
 ###### Example Website
 It's difficult to give just one example website because this type encompasses a *lot* of sites, such as:
