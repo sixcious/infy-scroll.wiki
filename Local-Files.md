@@ -1,19 +1,16 @@
-Infy can work offline and append your own local files on your computer.
+Infy can work offline and append your own local files on your computer. First, you need to enable this in your Browser's Extension Options. The steps differ depending on the browser you are using:
 
-## Setup
-First, you need to enable this in your Browser's Extension Options. The steps differ depending on the browser you are using:
-
-#### Chrome
+## Chrome
 1. Navigate your browser to `chrome://extensions`
 2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Toggle on `Allow access to file URLs`
 
-#### Edge
+## Edge
 1. Navigate your browser to `edge://extensions`
 2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Check `Allow access to file URLs`
 
-#### Firefox
+## Firefox
 1. Navigate your browser to `about:addons`
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check 
