@@ -32,7 +32,7 @@ In Windows, you can copy the full paths to all the files like so:
 
 You now have the paths to all the files in your clipboard. Before you can paste them into Infy's URL List text input, you need to manually remove the `"` characters. This can be done by pasting them into a text editor and using its "replace all" function, replacing `"` with an empty string. (I recommend using Notepad++.) In a future update, this step will no longer be needed as Infy can simply ignore the `"` characters.
 
-#### Alternative path solution
+###### Alternative path solution
 In Windows, if you rename all the files to the same name, it will add a `(x)` to the file name, where `x` is a number starting with `1` and increments it. This can allow you to use the `Increment URL` action starting with the first file.
 
 ## Appending Local HTML Files
