@@ -10,10 +10,10 @@ When you turn Infy off, it will still "remember" its current state of what you w
 There are three ways to turn Infy off:
 1. Click the `Red Turn Off Button` in the Button Controls UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
-3. Enter the `Off` keyboard shortcut (See the `Shortcuts` section in the Options)
+3. Enter the `Turn on or off` (Toggle) keyboard shortcut (See the `Shortcuts` section in the Options)
 
 ## Turning Infy On
 Likewise, there are three ways to turn Infy back on:
-1. Click the `Accept Button` in the Setup UI
+1. Click the `Purple Turn On Button` in the Button Controls UI or click the `ACCEPT Button` in the Setup UI
 2. Click the `Toggle Switch` in the `UI` section of Infy's Options
-3. Enter the `Down` keyboard shortcut (See the `Shortcuts` section in the Options)
+3. Enter the `Turn on or off` (Toggle) keyboard shortcut (See the `Shortcuts` section in the Options)
