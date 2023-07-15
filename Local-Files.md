@@ -11,9 +11,7 @@ Infy can work offline and append your own local files on your computer. First, y
 3. Check `Allow access to file URLs`
 
 ## Firefox
-1. Navigate your browser to `about:addons`
-2. Click **Infy Scroll** and then click the **Details** Tab
-3. Check 
+There shouldn't be any steps required in Firefox.
 
 ## Appending a Directory
 It's possible to append an entire folder of files. First, you'll want to open up the first file into a tab in your browser.
