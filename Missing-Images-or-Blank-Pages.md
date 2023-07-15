@@ -8,7 +8,7 @@ There's three strategies with dealing with this problem:
 **Just Note:** Any of the changes you make will only take effect on the **next page** that is appended after you click the `ACCEPT` Button. You can `Save` the URL so that Infy will auto-activate with the setting on the next time you reload the page.
 
 ## Iframe and Element Iframe Append Modes
-If trying to fix the lazy loading didn't work out, the next best solution is to change the Append Mode to `Iframe` or by checking the `Element Iframe` setting (if you are already on the `Element` append mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
+Try changing the Append Mode to `Iframe` or by checking the `Element Iframe` setting (if you are already on the `Element` append mode). This will force each appended page to run its scripts and styles in an isolated environment and set the images. If that fixes it, you can then `Save` the URL so it will auto-activate in Iframe mode the next time you visit.
 
 ## Fix Lazy Loading
 The `Scripts and Styles` settings can help fix missing images and broken HTML. Click the `</> Button` in the bottom-right corner of Infy's Window to access these settings.
