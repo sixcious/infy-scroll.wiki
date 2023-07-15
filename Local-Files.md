@@ -15,7 +15,7 @@ Infy can work offline and append your own local files on your computer. First, y
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check 
 
-## Appending an entire directory
+## Appending a Directory
 It's possible to append an entire folder of files. First, you'll want to open up the first file into a tab in your browser.
 
 #### Choosing the right action
