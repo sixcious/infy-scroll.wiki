@@ -16,7 +16,7 @@ Infy will automatically try to find the next link using its algorithm, so you ma
 #### Manually Finding the Next Link
 If it's not finding the next link automatically from the default path, you'll need to manually set it yourself. There's two ways to do this:
 1. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
-2. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/ElementPicker)
+2. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
 
 Important: You should also make sure there actually *is* a link on the page. Some websites are actually [Single-page Applications](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites) that use AJAX techniques, not links. You'll need to inspect the page using DevTools to verify there's a link.
 
