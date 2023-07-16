@@ -17,7 +17,7 @@ There shouldn't be any steps required in Firefox.
 It's possible to append an entire folder of files. First, you'll want to open up the first file into a tab in your browser.
 
 #### Choosing the right action
-If the files are all numbered in an incrementable sequence (e.g. 000, 001, ...), then you can simply use the `Increment URL` action and start with the first file. If the files aren't in a sequence, you can use the `URL List` action and follow the steps below to get all their paths.
+If the files are all numbered in an incrementable sequence (e.g. `001`, `002`, ...), then you can simply use the `Increment URL` action and start with the first file. If the files aren't in a sequence, you can use the `URL List` action and follow the steps below to get all their paths.
 
 #### Choosing the right append mode
 This should be straightforward; if you're append images, videos, or audio files, use `Media`. If you're appending local html files, see the section below.
