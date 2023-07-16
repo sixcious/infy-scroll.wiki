@@ -23,7 +23,7 @@ If the files are all numbered in an incrementable sequence (e.g. `001`, `002`, .
 This should be straightforward; if you're append images, videos, or audio files, use `Media`. If you're appending local html files, see the section below.
 
 #### Getting the paths to all the files
-In Windows, you can copy the full paths to all the files like so using File Explorer:
+In Windows, using File Explorer you can copy the full paths to all the files like so:
 1. Select all the files (`Ctrl+A`)
 2. On the very first file, hold `Shift` and `Right Click` it to bring up the context menu
 3. Select `Copy as path` from the context menu
