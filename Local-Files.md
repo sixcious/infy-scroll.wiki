@@ -1,4 +1,4 @@
-Infy can work offline and append your own local files on your computer. First, you need to enable this in your Browser's Extension Options. The steps differ depending on the browser you are using:
+Infy can work offline and append your own local files on your computer. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ## Chrome
 1. Navigate your browser to `chrome://extensions`
