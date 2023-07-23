@@ -7,7 +7,7 @@ There's two types of scripts you can write:
 2. Scripts that implement a MutationObserver
 
 ### Custom Events
-Whenever Infy appends a new element or page, you can have it trigger a [Custom Event](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events). This allows you to write a script that listens for these events and then execute some code.
+Whenever Infy appends a new element or page, you can have it trigger a [Custom Event](https://developer.mozilla.org/docs/Web/Events/Creating_and_triggering_events). This allows you to write a script that listens for these events and then execute some code.
 
 First, make sure you have Custom Events enabled by going into Infy's `Options` > `Extra` section and enabling the following checkbox:
 
@@ -65,7 +65,7 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
 ````
 
 ### MutationObserver
-Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the page (e.g. even if it's the website - not just Infy - that appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
+Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the page (e.g. even if it's the website - not just Infy - that appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
 
 This is a bit of a generic and rough example, but here's an outline to start with:
 
@@ -101,7 +101,7 @@ From simplest to complex:
 ## Custom Styles
 Need to inject your own custom stylesheet on the page? There's at least two ways to do this:
 1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written for that site.
-2. Append your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Scripts-and-Styles#GM_AutoPagerizeLoaded).
+2. Append your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Scripts-and-Styles#gm_autopagerizeloaded).
 
 ## Infy's Custom Scripts
 For some popular websites, Infy has its own custom scripts built into it that will fix the images so you don't have to yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search that will try to fix missing image thumbnails in the appended search results.
