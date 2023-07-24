@@ -75,32 +75,32 @@ Here's an example of a save:
 
 #### Metadata
 
-| Key | Example Values | Description
-| - | - | -
-| id  | `1` | The id of the save, sequenced in the order of creation
-| date | `"2022-12-22T16:09:42.920Z"` | The date the save was created or updated, optional
-| url | `"https://www.example.com"` `"*example.com*"` `"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
-| spa | `"^https://www\\.example\\.com"` | String - If this is an SPA, the URL pattern to match as a regular expression (usually the origin/domain of the site)
-| spaf | `"^https://www\\.example\\.com"` | String - Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API
-| type | `"pattern"` `"regex"` `"exact"` | The type of url you are saving, defaults to regex if omitted
-| action | `"next"` `"prev"` `"increment"` `"click"` `"list"` | The action to perform
-| append | `"page"` `"iframe"` `"element"` `"media"` `"none"` `"ajax"` | The append mode to use
+| Key | Type | Examples | Description
+| - | - | - | -
+| id  | Number | `1` | The id of the save, sequenced in the order of creation
+| date | String | `"2022-12-22T16:09:42.920Z"` | The date the save was created or last updated (Optional)
+| action | String | `"next"` `"prev"` `"increment"`<br>`"click"` `"list"` | The action to perform
+| append | String | `"page"` `"iframe"` `"element"`<br>`"media"` `"none"` `"ajax"` | The append mode to use
+| url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
+| type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Defaults to regex if omitted)
+| spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
+| spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
 
 ##### Next Link Action
 Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
 
 | Key | Example Values | Description
 | - | - | -
-| nextLink | `"[rel='next']"` `"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
+| nextLink | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
 | nextLinkType | `"selector"` `"xpath"` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | `["href"]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to `["href"]`) - May be removed in the future
-| nextLinkKeyword| `true` `"self attribute equals next>"` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a string to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to false)
+| nextLinkKeyword| `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a string to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to false)
 
 ##### Click Element Action
 
 | Key | Example Values | Description
 | - | - | -
-| clickElement | `"body > button"` `"//body/button"` | The Click Element Path (Selector or XPath)
+| clickElement | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
 | clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
@@ -111,8 +111,8 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | interval | `1` | Number indicating the interval in the Increment URL action, can be negative to decrement
 | selectionStart | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
 | selectionEnd | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
-| selectionStrategy | `"smart"` `"lastnumber"` `"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
-| base  | `10` `16` `"date"` `"decimal"` `"roman"` `"custom"` | The type of base the selection to increment, can be a Number or String
+| selectionStrategy | `"smart"` `"lastnumber"`<br>`"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
+| base  | `10` `16` `"date"`<br>`"decimal"` `"roman"` `"custom"` | The type of base the selection to increment, can be a Number or String
 | baseCase | `"lowercase"` `"uppercase"` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
 | errorSkip | `10` | Number, the maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
@@ -130,7 +130,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
 | iframeResize | `true` `false` | Boolean indicating whether to use the iframe resizer library or not to resize the iframes in the Iframe append mode
 | iframeDelay | `1000` `0`| Number indicating the delay in ms to await after loading the AJAX Iframe initially; for example, a delay may be useful on some sites if the click element cannot be clicked immediately upon loading the iframe
-| pageElement | `"body > *"` `"//body/*"` | The Page Element Path (Selector or XPath)
+| pageElement | `"body > *"`<br>`"//body/*"` | The Page Element Path (Selector or XPath)
 | pageElementIframe | `"trim"` `"import"` | String indicating the Page Element Iframe append mode to use, if selected (Optional)
 | pageElementType | `"selector"` `"xpath"` | String indicating the Page Element Path Type (Optional, as it will be auto-detected)
 | insertBefore | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
