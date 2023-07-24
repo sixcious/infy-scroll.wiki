@@ -81,8 +81,8 @@ Here's an example of a save:
 | date | String | `"2022-12-22T16:09:42.920Z"` | The date the save was created or last updated (Optional)
 | action | String | `"next"` `"prev"` `"increment"`<br>`"click"` `"list"` | The action to perform
 | append | String | `"page"` `"iframe"` `"element"`<br>`"media"` `"none"` `"ajax"` | The append mode to use
-| url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The url, either a pattern, regular expression, or exact url
-| type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Defaults to regex if omitted)
+| url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The URL to activate on; either a pattern, regular expression (regex), or exact url
+| type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Optional, defaults to regex if omitted)
 | spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
 | spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
 
