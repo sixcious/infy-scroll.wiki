@@ -47,7 +47,7 @@ Infy lets you specify how often it should auto-update the database, from 1-7 Day
 Infy uses the following locations to download the databases. If your databases appear to be empty, please check to make sure you can access the following locations. It may be that your ISP has blocked access to them, or even your browser (for example, Firefox is now blocking requests to non `https` URLs, such as wedata).
 
 - https://cdn.jsdelivr.net (may redirect to jsdelivr.com)
-- https://cdn.statically.io
+- https://cdn.statically.io (may redirect to statically.io)
 - https://github.io (may redirect to pages.github.com)
 - http://wedata.net
 
