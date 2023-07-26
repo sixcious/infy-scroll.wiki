@@ -92,7 +92,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | Key | Type | Examples | Description
 | - | - | - | -
 | nextLink | String | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
-| nextLinkType | String | `"selector"` `"xpath"` | The Next Link Path's type (Optional, as the path type will be auto detected if this is omitted)
+| nextLinkType | String | `"selector"`<br>`"xpath"` | The Next Link Path's type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | Array | `["href"]` | The property (can be a single property or multiple nested ones) of the next link element that contains the link (Optional, defaults to `["href"]`) [May be removed in the future]
 | nextLinkKeyword | Boolean<br>String | `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be a Boolean (e.g. `true`) to indicate to use the globally defined keywords or a String to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to `false`)
 
