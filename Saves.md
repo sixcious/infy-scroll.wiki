@@ -86,17 +86,17 @@ Here's an example of a save:
 | spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
 | spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
 
-##### Next Link Action
+#### Next Link Action
 Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
 
-| Key | Example Values | Description
-| - | - | -
-| nextLink | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
-| nextLinkType | `"selector"` `"xpath"` | The nextLink's path type (Optional, as the path type will be auto detected if this is omitted)
-| nextLinkProperty | `["href"]` | The properties (can be one or many that are nested) of the next link element that contains the link as an array (Optional, defaults to `["href"]`) - May be removed in the future
-| nextLinkKeyword| `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be boolean (true) to indicate to use the globally defined keywords or a string to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to false)
+| Key | Type | Examples | Description
+| - | - | - | -
+| nextLink | String | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
+| nextLinkType | String | `"selector"` `"xpath"` | The Next Link Path's type (Optional, as the path type will be auto detected if this is omitted)
+| nextLinkProperty | Array | `["href"]` | The property (can be a single property or multiple nested ones) of the next link element that contains the link (Optional, defaults to `["href"]`) [May be removed in the future]
+| nextLinkKeyword | Boolean<br>String | `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be a Boolean (e.g. `true`) to indicate to use the globally defined keywords or a String to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to `false`)
 
-##### Click Element Action
+#### Click Element Action
 
 | Key | Example Values | Description
 | - | - | -
@@ -104,7 +104,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
 | clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
-##### Increment URL Action
+#### Increment URL Action
 
 | Key | Example Values | Description
 | - | - | -
@@ -117,13 +117,13 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | errorSkip | `10` | Number, the maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional)
 | shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
 
-##### URL List Action
+#### URL List Action
 
 | Key | Example Values | Description
 | - | - | -
 | list | `["https://www.ex.com/1", "https://www.ex.com/2"]` | The array of URL strings the list comprises of
 
-##### Append Modes
+#### Append Modes
 
 | Key | Example Values | Description
 | - | - | -
@@ -136,14 +136,14 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | insertBefore | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
 | mediaType | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
 
-##### AJAX Native Append Mode
+#### AJAX Native Append Mode
 The native AJAX append mode is extremely experimental and has several unlisted keys not found in the UI. Note that this append mode will be significantly changed in the future and these keys may be changed or removed.
 
 | Key | Example Values | Description
 | - | - | -
 | removeElement | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Append Mode (Optional)
 
-##### Scroll Options
+#### Scroll Options
 Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Example Values | Description
@@ -163,7 +163,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | color | `"#555555"` | 
 | pageLimit | `5` | 
 
-##### Extra Options
+#### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Example Values | Description
