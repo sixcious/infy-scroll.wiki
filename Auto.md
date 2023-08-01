@@ -10,5 +10,13 @@ Note that when Auto is enabled, you will not see error skipping or other action 
 ## Persistence
 The Auto settings you set (e.g. the AUTO Switch itself and `Times` and `Seconds`) will be remembered and will be set up again for you the next time you open the UI Window. However, Saves and Database URLs will never auto-activate with AUTO turned on by default.
 
-## Focus (Not auto appending pages)
-Recent versions of Chromium browsers (Chrome and Edge) -- starting around Version 114, or June 2023 -- have started to require that the tab be focused for Auto to continue to work in the background as scheduled. Basically, after ~1 minute after the tab has lost focus, Auto will now only run once per minute until you bring the tab back in focus. Based on the knowledge I have now, I would recommend using Firefox or another browser (e.g. pre 114 Chromium) for your auto-appending sessions, or to open another window with the tab focused and in view while you browse in the other window.
+## Tab Inactivity (Not Auto Appending pages)
+Recent versions of Chromium browsers (Chrome and Edge) have started to require that the tab be focused for Auto's timer to continue to work in the background as scheduled. Basically, starting around Chromium 111 (released in 2023), after only 1 minute after the tab has lost focus, Auto will now be throttled and only run once per minute until you bring the tab back in focus. This "tab inactivity grace period" has existed for a while, but only used to be 5 minutes in prior versions. Based on the knowledge I have now, I would recommend opening another window with the tab focused and in view while you browse in the other window. Alternatively, you can try using Firefox or another browser (e.g. [Chromium 110](https://commondatastorage.googleapis.com/chromium-browser-snapshots/index.html?prefix=Win_x64/1084030/)) for your auto-appending sessions, although I can't officially support older browser versions.
+
+| Chromium Version | Tab Inactivity Grace Period 
+| - | - 
+| 1 - 87 | None
+| 88 - 110 | 5 minutes, then only runs every 1 minute after
+| 111+ | 1 minute, then only runs every 1 minute after
+
+More information about this change can be found here: https://developer.chrome.com/blog/timer-throttling-in-chrome-88/
