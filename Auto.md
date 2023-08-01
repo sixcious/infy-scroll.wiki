@@ -15,7 +15,7 @@ Recent versions of Chromium browsers (Chrome and Edge) have started to require t
 
 | Chromium Version | Tab Inactivity Grace Period 
 | - | - 
-| 1 - 87 | Unlimited minutes
+| 1 - 87 | Unlimited
 | 88 - 110 | 5 minutes, then only runs every 1 minute after
 | 111+ | 1 minute, then only runs every 1 minute after
 
