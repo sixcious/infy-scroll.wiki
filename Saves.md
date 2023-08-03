@@ -98,24 +98,25 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 
 #### Click Element Action
 
-| Key | Example Values | Description
+| Key | Type | Examples | Description
 | - | - | -
-| clickElement | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
-| clickElementType | `"selector"` `"xpath"` | The click element's path type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementPosition | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
+| clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
+| clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
+| clickElementPosition | String | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
 #### Increment URL Action
 
-| Key | Example Values | Description
+| Key | Type | Examples | Description
 | - | - | -
-| interval | `1` | Number indicating the interval in the Increment URL action, can be negative to decrement
-| selectionStart | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
-| selectionEnd | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
-| selectionStrategy | `"smart"` `"lastnumber"`<br>`"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
-| base  | `10` `16` `"date"`<br>`"decimal"` `"roman"` `"custom"` | The type of base the selection to increment, can be a Number or String
-| baseCase | `"lowercase"` `"uppercase"` | If incrementing letters, whether they should be lowercase or uppercase (Applies only when base is 11-36)
-| errorSkip | `10` | Number, the maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional)
-| shuffleURLs | `true` | Boolean, whether to shuffle the next URLs (Optional, if omitted assumes false)
+| interval | Number | `1` | The amount to increment by, can be a negative number to decrement
+| selectionStart | Number | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
+| selectionEnd | Number | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
+| selectionStrategy | String | `"smart"` `"lastnumber"`<br>`"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
+| selectionCustom | x | x
+| base  | Number<br>String | `10` `16` `"date"`<br>`"decimal"` `"roman"` `"custom"` | The selection's base type, can be a base number between 1-36, or a string for more complex bases (10 is the default and represents regular decimal numbers)
+| baseCase | String | `"lowercase"` `"uppercase"` | If incrementing bases that include letters, indicates whether they should be lowercase or uppercase in the URL (Optional, applies only when base is 11-36)
+| errorSkip | Number |`10` | The maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional, defaults to 0)
+| shuffleURLs | Boolean | `true` | Whether to shuffle the next URLs (Optional, defaults to false)
 
 #### URL List Action
 
