@@ -99,15 +99,15 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 #### Click Element Action
 
 | Key | Type | Examples | Description
-| - | - | -
+| - | - | - | -
 | clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementPosition | String | `1000` | If the click element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
+| clickElementPosition | String | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
 #### Increment URL Action
 
 | Key | Type | Examples | Description
-| - | - | -
+| - | - | - | -
 | interval | Number | `1` | The amount to increment by, can be a negative number to decrement
 | selectionStart | Number | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
 | selectionEnd | Number | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
