@@ -102,7 +102,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | - | -
 | clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementPosition | String | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
+| clickElementPosition | Number | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
 
 #### Increment URL Action
 
