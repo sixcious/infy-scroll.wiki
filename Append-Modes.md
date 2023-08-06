@@ -126,8 +126,8 @@ In other words, the URL must be sequential (either incrementable, or you provide
 
 In this mode, Infy will attempt to fetch the next image (e.g. `002.jpg`) and append it directly on the page, below the previous image, and keep doing so as you scroll down
 
-#### Viewing Local Media Files
-This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](https://github.com/sixcious/infy-scroll/wiki/Supporting-Private-(Incognito)-Windows-and-Local-Files) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
+#### Appending Local Media Files
+This mode can also be useful when you are viewing images on your computer locally in a directory. For example, you can navigate to `file:///C:/Users/My/Pictures/001.jpg` in your browser and use Infy's Increment URL action to append all your pictures starting from `001.jpg` to `100.jpg` (or however many you have) all on the same page. Just ensure you have [Allow access to file URLs](https://github.com/sixcious/infy-scroll/wiki/Local-Files) toggled on in your Browser's Extensions Options for Infy Scroll. You can also use Auto and Slideshow modes while doing this.
 
 ## None
 None only works with the Click Element action. Use this append mode if you only need Infy to click a button for you, such as a "Load More" or "Show More Results" button. It's expected that the website itself will append the elements, so this append mode will have Infy do nothing (aside from performing the action).
