@@ -19,4 +19,5 @@ Recent versions of Chromium browsers (Chrome and Edge) have started to require t
 | 88 - 110 | 5 minutes, then only runs every 1 minute after
 | 111+ | 1 minute, then only runs every 1 minute after
 
-More information about this (unfortunate) change can be found here: https://developer.chrome.com/blog/timer-throttling-in-chrome-88/
+More information about this (unfortunate) change can be found here:  
+https://developer.chrome.com/blog/timer-throttling-in-chrome-88/
