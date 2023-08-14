@@ -30,6 +30,9 @@ In Windows, using File Explorer you can copy the full paths to all the files lik
 
 You now have the paths to all the files in your clipboard. Before you can paste them into Infy's URL List text input, you need to manually remove the `"` characters. This can be done by pasting them into a text editor and using its "replace all" function, replacing `"` with an empty string. (I recommend using Notepad++.) In a future update, this step will no longer be needed as Infy can simply ignore the `"` characters.
 
+###### Firefox File Protocol Note
+This only applies to Firefox, but you may need to also prepend the file protocol before each URL in the list. For example, if the image URLs you copied all start with your drive letter `C:\`, you may need to prepend each one with a file protocol like `file:\\\`. This can be accomplished by using the replace all function in a text editor as described above. In the example noted, this can be done by replacing all instances of `C:\` with `file:\\\C:\`.
+
 ###### Alternative path solution
 In Windows, if you rename all the files to the same name, it will add a `(x)` to the file name, where `x` is a number starting with `1` and increments it. This can allow you to use the `Increment URL` action starting with the first file.
 
