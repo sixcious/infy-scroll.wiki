@@ -1,16 +1,18 @@
 Infy can work offline and allow you to infinitely scroll through your own local files on your computer. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
 
-## Chrome
+## Setting Up Permissions
+
+#### Chrome
 1. Navigate your browser to `chrome://extensions`
 2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Toggle on `Allow access to file URLs`
 
-## Edge
+#### Edge
 1. Navigate your browser to `edge://extensions`
 2. Find **Infy Scroll** in the Extension List and click the **Details** Button
 3. Check `Allow access to file URLs`
 
-## Firefox
+#### Firefox
 There shouldn't be any steps required in Firefox.
 
 ## Appending a Directory
