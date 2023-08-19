@@ -114,7 +114,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | selectionStart | Number | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
 | selectionEnd | Number | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
 | selectionStrategy | String | `"smart"` `"lastnumber"`<br>`"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
-| selectionCustom | x | x
+| selectionCustom | | 
 | base  | Number<br>String | `10` `16` `"date"`<br>`"decimal"` `"roman"` `"custom"` | The selection's base type, can be a base number between 1-36, or a string for more complex bases (10 is the default and represents regular decimal numbers)
 | baseCase | String | `"lowercase"` `"uppercase"` | If incrementing bases that include letters, indicates whether they should be lowercase or uppercase in the URL (Optional, applies only when base is 11-36)
 | errorSkip | Number |`10` | The maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional, defaults to 0)
@@ -122,64 +122,64 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 
 #### URL List Action
 
-| Key | Example Values | Description
-| - | - | -
-| list | `["https://www.ex.com/1", "https://www.ex.com/2"]` | The array of URL strings the list comprises of
+| Key | Type | Examples | Description
+| - | - | - | -
+| list | Array | `["https://www.ex.com/1", "https://www.ex.com/2"]` | The array of URL strings the list comprises of
 
 #### Append Modes
 
-| Key | Example Values | Description
-| - | - | -
-| iframePageOne | `true` `false` | Boolean indicating whether to load page 1 in an iframe in the Iframe append mode
-| iframeResize | `true` `false` | Boolean indicating whether to use the iframe resizer library or not to resize the iframes in the Iframe append mode
-| iframeDelay | `1000` `0`| Number indicating the delay in ms to await after loading the AJAX Iframe initially; for example, a delay may be useful on some sites if the click element cannot be clicked immediately upon loading the iframe
-| pageElement | `"body > *"`<br>`"//body/*"` | The Page Element Path (Selector or XPath)
-| pageElementIframe | `"trim"` `"import"` | String indicating the Page Element Iframe append mode to use, if selected (Optional)
-| pageElementType | `"selector"` `"xpath"` | String indicating the Page Element Path Type (Optional, as it will be auto-detected)
-| insertBefore | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
-| mediaType | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
+| Key | Type | Examples | Description
+| - | - | - | -
+| iframePageOne | Boolean | `true` `false` | Indicates whether to load page 1 in an iframe in the Iframe append mode
+| iframeResize | Boolean | `true` `false` | Indicates whether to use the iframe resizer library or not to resize the iframes in the Iframe append mode
+| iframeDelay | Number | `1000` `0`| The delay in ms to await after loading the AJAX Iframe initially; for example, a delay may be useful on some sites if the click element cannot be clicked immediately upon loading the iframe
+| pageElement | String | `"body > *"`<br>`"//body/*"` | The Page Element Path (Selector or XPath)
+| pageElementIframe | String | `"trim"` `"import"` | The Page Element Iframe append mode to use, if selected (Optional)
+| pageElementType | String | `"selector"` `"xpath"` | The Page Element Path Type (Optional, as it will be auto-detected)
+| insertBefore | String | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
+| mediaType | String | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
 
 #### AJAX Native Append Mode
 The native AJAX append mode is extremely experimental and has several unlisted keys not found in the UI. Note that this append mode will be significantly changed in the future and these keys may be changed or removed.
 
-| Key | Example Values | Description
-| - | - | -
-| removeElement | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Append Mode (Optional)
+| Key | Type | Examples | Description
+| - | - | - | -
+| removeElement | String | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Append Mode (Optional)
 
 #### Scroll Options
 Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
-| Key | Example Values | Description
-| - | - | -
-| scrollDetection | `"io"` `"sl"` | 
-| scrollBehavior | `"instant"` `"smooth"` | 
-| scrollUpdateAddress | `true` `false` | 
-| scrollUpdateTitle | `true` `false` | 
-| appendThreshold | `500` | 
-| appendDelay | `2000` | 
-| pageDivider | `"yes"` `"no"` `"element"` | 
-| pageDividerAlign | `"left"` `"center"` `"right"` | 
-| pageDividerButtons | `true` `false` | 
-| pageOverlay | `true` `false` | 
-| showIcon| `true` `false` | 
-| showLoading | `true` `false` | 
-| color | `"#555555"` | 
-| pageLimit | `5` | 
+| Key | Type | Examples | Description
+| - | - | - | -
+| scrollDetection | String | `"io"` `"sl"` | 
+| scrollBehavior | String | `"instant"` `"smooth"` | 
+| scrollUpdateAddress | Boolean | `true` `false` | 
+| scrollUpdateTitle | Boolean | `true` `false` | 
+| appendThreshold | Number | `500` | 
+| appendDelay | Number | `2000` | 
+| pageDivider | String | `"yes"` `"no"` `"element"` | 
+| pageDividerAlign | String | `"left"` `"center"` `"right"` | 
+| pageDividerButtons | Boolean | `true` `false` | 
+| pageOverlay | Boolean | `true` `false` | 
+| showIcon | Boolean | `true` `false` | 
+| showLoading | Boolean | `true` `false` | 
+| color | String | `"#555555"` | 
+| pageLimit | Number | `5` | 
 
 #### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
-| Key | Example Values | Description
-| - | - | -
-| customScriptsEnabled | `true` `false` | 
-| resizeMediaEnabled | `true` `false` | 
-| linksNewTabEnabled | `true` `false` | 
-| customEventsEnabled | `true` `false` | 
-| debugEnabled | `true` `false` | 
+| Key | Type | Examples | Description
+| - | - | - | -
+| customScriptsEnabled | Boolean | `true` `false` | 
+| resizeMediaEnabled | Boolean | `true` `false` | 
+| linksNewTabEnabled | Boolean | `true` `false` | 
+| customEventsEnabled | Boolean | `true` `false` | 
+| debugEnabled | Boolean | `true` `false` | 
 
 #### Other Keys
 Finally, saves can store the following keys that don't fit in anywhere else. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
-| Key | Example Values | Description
-| - | - | -
-| scrollIframeEnabled | `true` `false` | 
+| Key | Type | Examples | Description
+| - | - | - | -
+| scrollIframeEnabled | Boolean | `true` `false` | 
