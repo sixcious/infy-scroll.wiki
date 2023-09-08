@@ -5,7 +5,7 @@ Actions can find the next page in a series of pages. Most of the time, you'll li
 2. Increment URL
 4. URL List
 
-Note: Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more information.
+Important: Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more details.
 
 ## Next Link
 Many pages have a next link that take you to the next page.
