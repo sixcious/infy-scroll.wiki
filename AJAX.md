@@ -5,6 +5,11 @@ Before reading this section, it's really recommended to first read and understan
 - [Append Element Mode](https://github.com/sixcious/infy-scroll/wiki/Append-Modes/#element) - AJAX uses the same concept of there being a "Page Element"
 - [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths-(Selector,-XPath,-JS-Path)) - You'll need to construct the correct paths to the Click Element and Page Element necessary for AJAX
 
+There's three ways to handle AJAX sites. Infy currently offers the first two strategies:
+1. [AJAX Iframe](#ajax-iframe) - Mirror the page somewhere else (e.g. an iframe or offscreen document), and then import the elements to the user's page
+2. [AJAX Native](#ajax-native) - Disable the page from scrolling and removing elements each time the button is clicked
+3. [AJAX Request](#ajax-request) - Make the same AJAX request the page is making to the server and then append the response (elements) to the page
+
 To discuss AJAX, we'll use Pixiv as an example website.
 
 Here's an Example URL to follow along with:  
@@ -78,3 +83,26 @@ This path is optional in most cases. However, you may notice some extra nodes th
 On Pixiv using the AJAX Native append mode, we can see some ghost nodes being appended by the site.
 
 _(To be continued as time allows)_
+
+## AJAX Request
+Important: This AJAX mode is not currently implemented in Infy Scroll (but might be in the future). This is documented here for theoretical purposes so you can skip this section for now.
+
+There is a theoretical third way to handle AJAX sites. Using your browser's DevTools, under the Network tab, you can see the specific XHR/Fetch request that is being made to the server each time the button is clicked. Assuming the URL follows a simple pattern, like `https://ajax.example.com/p=N`, it's possible for Infy to make the AJAX request directly and then append the response to the page.
+
+Sites can choose to respond with HTML or JSON - usually the latter. This won't work with JSON type responses or responses that require custom script handling unless a custom script was also added into Infy for that specific site.
+
+For example, using the same Pixiv example we've been following, we can see that this is the specific AJAX request (URL) that is being made to fetch Page 2's elements:
+````
+https://www.pixiv.net/ajax/search/illustrations/オリジナル?word=オリジナル&order=date_d&mode=safe&p=2&s_mode=s_tag_full&type=illust_and_ugoira&lang=ja
+````
+
+And we can see that Pixiv's server responds with a JSON object that starts with:
+````
+{
+  "error": false,
+  "body": {
+    "illust": {
+      "data": [
+        ...
+}
+````
