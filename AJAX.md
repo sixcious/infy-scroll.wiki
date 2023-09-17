@@ -6,9 +6,9 @@ Before reading this section, it's really recommended to first read and understan
 - [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths-(Selector,-XPath,-JS-Path)) - You'll need to construct the correct paths to the Click Element and Page Element necessary for AJAX
 
 There's three ways to handle AJAX sites. Infy currently offers modes for the first two:
-1. [AJAX Iframe](#ajax-iframe) - Mirror the page somewhere else (e.g. an iframe or offscreen document), and then import the elements to the page
+1. [AJAX Iframe](#ajax-iframe) - Mirror the page (e.g. to an iframe or offscreen document) and then import the elements
 2. [AJAX Native](#ajax-native) - Disable the page from scrolling and removing elements each time the button is clicked
-3. [AJAX Request](#ajax-request) - Make the same AJAX request the page is making to the server and then append the response (elements) to the page
+3. [AJAX Request](#ajax-request) - Make the same AJAX request the page is making to the server and then append the response (elements)
 
 To discuss AJAX, we'll use Pixiv as an example website.
 
