@@ -91,7 +91,8 @@ There is a theoretical third way to handle AJAX sites. Using your browser's DevT
 
 Sites can choose to respond with HTML or JSON (usually the latter). This won't work with JSON type responses or responses that require custom script handling unless a custom script was also added into Infy for that specific site.
 
-For example, using the same Pixiv example we've been following, we can see that this is the specific AJAX request (URL) that is being made to fetch Page 2's elements:
+#### AJAX Request Example (Pixiv)
+For example, using the same Pixiv example we've been following, and by inspecting our browser's DevTools, we can see that this is the specific AJAX request (URL) that is being made to fetch Page 2's elements:
 ````
 https://www.pixiv.net/ajax/search/illustrations/オリジナル?word=オリジナル&order=date_d&mode=safe&p=2&s_mode=s_tag_full&type=illust_and_ugoira&lang=ja
 ````
