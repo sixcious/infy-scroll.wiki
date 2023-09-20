@@ -37,7 +37,7 @@ Here's a selected list of the Generic Database URL Patterns you may want to outr
 3. `(^https?://...)`
 4. `(^https?://.+)`
 
-I personally recommend blacklisting these URLs for a more stable experience.
+I personally recommend blacklisting these URLs (or at least the first one) for a more stable experience.
 
 ###### Generic Database URLs - Why are the parenthesis needed?
 When targeting generic database URLs in your Blacklist/Whitelist, you'll want to surround them in `(` and `)`. So, for example `^https?://.` would become `(^https?://.)`. This lets you exclude just the one database URL `^https?://.` specifically without excluding every other database URL that matches the generic regular expression.
