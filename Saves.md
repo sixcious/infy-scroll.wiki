@@ -7,6 +7,9 @@ You can add new saves in two ways:
 ## Important Note About Saved URLs
 Your Saved URLs should always be unique. Most users won't need to worry about this, but if you are going to be saving multiple generic URL patterns/regular expressions, you ought to make sure that they are different in some way. For example, instead of saving them all with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on.
 
+## Syncing Saves
+To keep your data as private as possible, Infy only stores your saves locally on your device. If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
+
 ## Save Types
 For convenience, you can choose between three types of Saves:
 1. `Pattern`
