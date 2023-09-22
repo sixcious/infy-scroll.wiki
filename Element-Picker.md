@@ -32,7 +32,7 @@ By using this strategy, our path is basically saying: "Choose the link that foll
 ## How to find the Page Element using the EP
 The page element is the "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
 
-The goal here is to try to find the "nearest parent" of all the child items. Using the EP, you can try clicking around, and if you can click to highlight just all the elements (e.g. all the Google Search results on the page), you're done. One other strategy you can try is to just click on any of the elements (e.g. any individual Google Search result item) and then keep clicking the "Up" DOM Traversal Button in the EP's window. This will keep moving the parent up one level. Stop when you see that all the elements are highlighted.
+The goal here is to try to find the "nearest parent" of all the elements you want appended. Using the EP, you can try clicking around, and if you can click to highlight just all the elements (e.g. all the Google Search results on the page), you're done. One other strategy you can try is to just click on any of the elements (e.g. any individual Google Search result item) and then keep clicking the "Up" DOM Traversal Button in the EP's window. This will keep moving the parent up one level. Stop when you see that all the elements are highlighted.
 
 After you've found your "nearest parent" using the EP, I recommend adding a `> *` (Selector) or `/*` (XPath) to target the children themselves, although this step isn't necessary most of the time.
 
