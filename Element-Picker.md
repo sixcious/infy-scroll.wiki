@@ -46,7 +46,7 @@ Important: If Infy Scroll has already activated itself and appended pages, you'l
 
 Note that the Element Picker is providing the path to the element based on the live (main) document you're interacting with. Behind the scenes, in Infy Scroll, when it's reporting whether the `Next Link Path` works or not in the UI Window, it's actually only checking the latest page's document that was fetched, not the live document you're viewing.
 
-For example, say Infy has already appended Page 2 and you then try use the EP. The EP might generate a working path for the next link using the live document that starts with something like `#infy-scroll-page-2 >`, which obviously isn't going to work with the latest page's document. In most cases, with some slight editing, you should be able to make it work by just removing the "infy-scroll" specific part of the path. If not, you can try turning Infy Scroll off and reload the page so that you start with the document in an unaltered state.
+For example, say Infy has already appended Page 2 and you then try using the EP. The EP might generate a working path for the next link using the live document that starts with something like `#infy-scroll-page-2 >`, which obviously isn't going to work with the latest page's document. In most cases, with some slight editing, you should be able to make it work by just removing the "infy-scroll" specific part of the path. If not, you can try turning Infy Scroll off and reload the page so that you start with the document in an unaltered state.
 
 ## Path Colors
 Almost always, Selector and XPath expressions will display in the normal color. However, you may see them show up in the following colors:
