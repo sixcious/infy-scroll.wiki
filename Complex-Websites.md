@@ -16,6 +16,11 @@ So, how can you tell if you're on an AJAX site or SPA? Here are three big giveaw
 - The site isn't using links for its pagination/next page button (inspect the HTML content and see if it's actually using any `a` elements for links)
 
 ###### Example Website
+
+[https://www.pixiv.net/tags/オリジナル/illustrations?mode=safe](https://www.pixiv.net/tags/%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB/illustrations?mode=safe)
+
+You can follow this example website more in depth [here](https://github.com/sixcious/infy-scroll/wiki/AJAX).
+
 It's difficult to give just one example website because this type encompasses a *lot* of sites, such as:
 - Many modern and newer websites
 - Manga or Comic Readers
