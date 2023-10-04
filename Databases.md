@@ -22,7 +22,7 @@ The table below provides an example of each type:
 
 | Type | Example | Description
 | - | - | -
-| Substring Pattern | `www.example.com/page` | This will match any URL that has the substring `www.example.com/page` in it
+| Substring Pattern | `www.example.com/page` | This will match any URL that has the string `www.example.com/page` anywhere in it
 | Wildcard Pattern | `*example.com/*/page*` | As indicated by the `*` characters in it, this wildcard pattern will match any URL that has `example.com` in it followed by any sub-path (the `/*/` part) that is then followed by `page`
 | Regular Expression | `/^https?://www\.example\.com/page/` | This is a regular expression, as indicated by the surrounding `/` characters with each `.` escaped by a `\`
 | Exact URL | `"https://www.example.com/this-exact-page"` | As indicated by the surrounding `"` characters, this is an Exact URL that will only match this one (single) URL
