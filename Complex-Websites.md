@@ -3,7 +3,7 @@ While Infy was designed to work with as many websites as possible, some sites us
 - AJAX Sites and SPAs (Single-page Applications)
 - JavaScript Links
 - Forms
-- Un-mirrorable Pages (Sites that require Puppeteering)
+- Sites that require Puppeteering
 
 Important: All of these strategies presented here require you to use the new [AJAX Append Mode](https://github.com/sixcious/infy-scroll/wiki/AJAX).
 
@@ -77,8 +77,8 @@ You should be able to make most of these sites work by using the `Click Element`
 ###### Alternate Strategy
 As a last resort, alternatively, you may be able to make it work by using the Increment URL action to construct a URL that contains both the form's action with the inputs the form is expecting. Try using DevTools to inspect the website and look at the HTML of the `form`. For example, if the form's `action` is `/search` and you can see the inputs inside the form's HTML are `query` and `page`, you could construct a URL like `https://www.example.com/search?query=foo&page=2` and have it keep incrementing the page number. This may not work if the website requires the form to be submitted via the `post` method, but is worth a try.
 
-## Un-mirrorable Pages (Sites that require Puppeteering)
-This is technically a sub-category of SPAs, but warrants its own category as it requires some special handling. Some sites are not only SPAs, but hide their page content in such a way that requires some form of manual clicking to load the content you want to load. Thus, they can't be mirrored normally in the AJAX Iframe.
+## Sites that require Puppeteering
+This is technically a sub-category of SPAs, but warrants its own category as it requires some special handling. Some sites are not only SPAs, but hide their page content in such a way that requires some form of manual clicking (puppeteering) to load the content you want to load. These sites require the AJAX Iframe append mode to mirror the page, as well as a puppeteering script.
 
 For example, consider sites that load their page content (the part you want infinite scrolling on) in:
 - Dialogs or Popups
@@ -92,7 +92,7 @@ There's an example website in the InfyScroll Database you can look at. This spec
 - Database Item: http://wedata.net/items/86120
 
 ###### Strategy
-In the UI Window, open the Scripts dialog and:
+First, make sure you are using the AJAX Iframe append mode. Then, open the Scripts dialog (bottom right corner) and:
 1. Check the `Mirror the page (Forms/SPAs)` setting and select the `By Puppeteering` option. You can then write a puppeteer-like script that contains the elements to click on.
 2. Also, you'll almost always want to enable the `Watch for changes on the page to help enable late activation (AJAX/SPA)` setting, so make sure to check it.
 
