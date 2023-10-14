@@ -36,7 +36,7 @@ You now have the paths to all the files in your clipboard. Before you can paste 
 This only applies to Firefox, but you may need to also prepend the file protocol before each URL in the list. For example, if the file URLs you copied all start with your drive letter `C:\`, you may need to prepend each one with a file protocol like `file:\\\`. This can be accomplished by using the replace all function in a text editor as described above. In the example noted, this can be done by replacing all instances of `C:\` with `file:\\\C:\`.
 
 ###### Alternative path solution
-In Windows, if you rename all the files to the same name, it will add a `(x)` to the file name, where `x` is a number starting with `1` and increments it. This can allow you to use the `Increment URL` action starting with the first file.
+In Windows, if you rename all the files to the same name, it will add a `(n)` to the file name, where `n` is a number starting with `1` and increments it. This can allow you to use the `Increment URL` action starting with the first file.
 
 ## Appending Local HTML Files
 In addition to appending local media/image files on your computer (using the `Media` Append Mode), it's also technically possible to load local HTML files (using the `URL List` or `Increment URL` Action and the `Page` or `Element` Append Modes, but you need to tell your browser it's OK to do so. It's a complex security issue, primarily because browsers don't want JavaScript code to be able to load your other local files without your permission.
