@@ -1,5 +1,5 @@
 ## Future Roadmap
-These are future ideas or plans that may (or may not) happen.
+Interested in what's coming down the pipeline? These are future ideas or plans that may (or may not!) happen.
 
 - [x] Integrate Web Components and Custom Elements using [Lit](https://lit.dev/)
 - [x] Replace Balloon.css tooltips with a custom implementation of [Floating UI](https://floating-ui.com) tooltips
