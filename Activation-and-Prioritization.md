@@ -1,5 +1,13 @@
 Infy Scroll can activate itself in a variety of ways because it supports multiple collections of URLs. Here's how Infy prioritizes the order of the collections and URLs and how it chooses which one to activate on.
 
+## Activation Indication
+When you click on the toolbar icon, the UI Window will open, and if Infy has already activated itself, it will open in a minimal view as shown below. In the top-right corner, an icon indicates how it activated:
+
+1. A heart icon indicates that it's from one of your saves
+2. A database icon indicates that it's from one of the databases
+
+You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID. If it's a database icon, you can also click on it to open a new tab that takes you to the database website where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
+
 ## Collection Priority
 Infy checks the following collections in this order until it finds a match for the current URL:
 1. Saves
