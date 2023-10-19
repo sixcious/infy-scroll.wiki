@@ -1,4 +1,4 @@
-Infy Scroll can activate itself in a variety of ways because it supports multiple collections of URLs. Here's how Infy prioritizes the order of the collections and URLs and how it chooses which one to activate on.
+Infy Scroll can activate itself in a variety of ways because it supports multiple collections of URLs. Here's how you can tell how Infy activated itself and how it prioritizes the order of the collections and URLs in order to choose which one to activate on.
 
 ## Activation Indication
 When you click on the toolbar icon, the UI Window will open, and if Infy has already activated itself, it will open in a minimal view as shown below. In the top-right corner, an icon indicates how it activated:
@@ -6,7 +6,13 @@ When you click on the toolbar icon, the UI Window will open, and if Infy has alr
 1. A heart icon indicates that it's from one of your saves
 2. A database icon indicates that it's from one of the databases
 
-You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID. If it's a database icon, you can also click on it to open a new tab that takes you to the database website where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" width="400">
+
+_This example shows that Infy activated itself from a Database URL_  
+
+You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID (which allows you to identify it in the Options screen). If it's a database icon, you can also click on it to open a new tab that takes you to the database website where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
+
+If the UI Window opens in full view (because you had turned Infy off), a snackbar message will appear at the bottom telling you what type of URL (Save or Database) it wants to activate itself on.
 
 ## Collection Priority
 Infy checks the following collections in this order until it finds a match for the current URL:
