@@ -77,6 +77,8 @@ Native uses a unique approach by disabling the site from doing 2 and 3; specific
 ````
 _Tip: You can copy the example above and add it to your Saves to test it out._
 
+_Note: AJAX Native best works with the Japanese version of Pixiv. You can click the language setting on the bottom of the page  or by changing your language settings (assuming you have a Pixiv account and are logged into it)._
+
 #### Remove Element Path
 This path is optional in most cases. However, you may notice some extra nodes that the website appends. These placeholder nodes, or what I like to call "ghost" nodes, can be removed by Infy. Normally, what the site is doing is appending these placeholder nodes temporarily while the real nodes are being fetched, and then removes them afterwards. Because Infy disables the site from removing elements, the nodes will remain on the page. You can therefore provide a path to the nodes. Just inspect them using your browser's DevTools and look for anything unique about them that can allow you to write a path targeting just them.
 
