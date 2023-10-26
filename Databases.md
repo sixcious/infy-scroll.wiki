@@ -15,6 +15,10 @@ When you have the `Activation Mode` setting set to Whitelist Mode, you'll instea
 ## 1-Click Database Blacklist and Whitelist Button
 When you're on a Database URL and click on Infy's toolbar icon to enter the UI Window, you will either see a "Ban" (Blacklist) or "Check" (Whitelist) button next to the "Power" button. This button allows you to blacklist or whitelist this URL. This will automatically add the website's domain to your blacklist/whitelist in one click, so you don't have to manually go into the Options screen and type it in. This button is togglable, so you can click it again to un-blacklist/un-whitelist the URL as well.
 
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
+
+_This example shows the UI Window activated on a Database URL (as indicated by the Database Icon) with the Blacklist Button next to the Power Button._
+
 ## Blacklist and Whitelist URL Examples
 You can manually enter the URLs to blacklist or whitelist in five different ways: Substring Patterns, Wildcard Patterns, Regular Expressions, Exact URLs, and Database URLs. Substring Patterns are the easiest to match against, as it only checks to see if the URL contains the pattern/text you enter anywhere in it.
 
