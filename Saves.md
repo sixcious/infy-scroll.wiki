@@ -1,16 +1,26 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
+_Important: Make sure that the `OPTIONS` > `SAVES` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL!_
+
 ## Adding Saves
-You can add new saves in two ways:
-1. Using the Popup UI Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
-2. Using the Options Screen's Saves section and by clicking the `ADD SAVE` Button
+You can add new saves from two different places:
+1. Popup UI Window
+2. Options Screen
 
-After you successfully save a URL, you should see a heart icon show in the top-right corner of the UI Window like so:
+#### Adding Saves from the Popup UI Window
+1. Click the Toolbar Icon to bring up the Popup UI Window and adjust the Action and Append Mode settings to your preference
+2. Click the Heart Button in the top-right corner to bring up the Save Dialog and enter a Save URL Pattern then click `YES` Button
+3. Click the `ACCEPT` Button to finalize the save
 
-_Important: Make sure that the `Options` > `Saves` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL._
+After you successfully save a URL, you should see a heart icon appear in the top-right corner of the Popup UI Window like so:
+
+#### Adding Saves from the Options Screen
+1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
+3. Click the `ADD SAVE` Button to bring up the Add Save Dialog and 
+4. Click the `SAVE` Button in the dialog when finished
 
 #### Saved URLs Should Always Be Unique
-Your Saved URLs should always be unique. Most users won't need to worry about this, but if you are going to be saving multiple generic URL patterns/regular expressions, you ought to make sure that they are different in some way. For example, instead of saving them all with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on (`A` and `B` can be any unique identifier text you wish to use).
+Most users won't need to worry about this, but if you are going to be saving multiple generic URLs, you ought to make sure that they are each unique. For example, instead of saving multiple URLs with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on (The `A` and `B` can be any unique identifier text you wish to use).
 
 ## Syncing Saves
 To keep your data as private as possible, Infy only stores your saves locally on your device. If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
@@ -92,7 +102,7 @@ Here's an example of a save:
 | url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The URL to activate on; either a pattern, regular expression (regex), or exact url
 | type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Optional, defaults to regex if omitted)
 | name | String | `"My Save"` | The name or title of the save (Optional)
-| comment | String | `"My cool comment."` | A comment or note about the save (Optional)
+| comment | String | `"My comment."` | A comment or note about the save (Optional)
 | spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
 | spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
 
