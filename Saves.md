@@ -5,8 +5,12 @@ You can add new saves in two ways:
 1. Using the Popup UI Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
 2. Using the Options Screen's Saves section and by clicking the `ADD SAVE` Button
 
-## Important Note About Saved URLs
-Your Saved URLs should always be unique. Most users won't need to worry about this, but if you are going to be saving multiple generic URL patterns/regular expressions, you ought to make sure that they are different in some way. For example, instead of saving them all with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on.
+After you successfully save a URL, you should see a heart icon show in the top-right corner of the UI Window like so:
+
+_Important: Make sure that the `Options` > `Saves` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL._
+
+#### Saved URLs Should Always Be Unique
+Your Saved URLs should always be unique. Most users won't need to worry about this, but if you are going to be saving multiple generic URL patterns/regular expressions, you ought to make sure that they are different in some way. For example, instead of saving them all with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on (`A` and `B` can be any unique identifier text you wish to use).
 
 ## Syncing Saves
 To keep your data as private as possible, Infy only stores your saves locally on your device. If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
@@ -23,7 +27,7 @@ Saving a Pattern lets you match multiple URLs easily in two ways:
 1. As `Substring Patterns`
 2. Or as `Wildcard Patterns`
 
-For example, you could save a `Substring Pattern` like `www.example.com/pictures/` to match all URLs that have the characters `www.example.com/pictures/` included anywhere in them (hence, as a substring). This allows you to easily shorten a URL to match multiple URLs. For example, say you're on `https://www.google.com/search?q=my-cool-search-term`. You could shorten the URL to the substring `https://www.google.com/search?` to match all Google Search URLs.
+For example, you could save a `Substring Pattern` like `www.example.com/pictures/` to match all URLs that have the characters `www.example.com/pictures/` included anywhere in them (hence, as a substring). This allows you to easily shorten a URL to match multiple URLs. For example, say you're on `https://www.google.com/search?q=my-search-term`. You could shorten the URL to the substring `https://www.google.com/search?` to match all Google Search URLs.
 
 If you include at least one `*` character, your pattern will be treated as a `Wildcard Pattern.` For example, you could save a `Wildcard Pattern` like `*www.example.com/*/*` to match both `https://www.example.com/pictures/` and `https://www.example.com/videos/`.
 
@@ -165,7 +169,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | pageDividerAlign | String | `"left"` `"center"` `"right"` | The page divider alignment or orientation
 | pageDividerButtons | Boolean | `true` `false` | Indicates whether to show page navigation buttons inside the page divider
 | pageOverlay | Boolean | `true` `false` | Indicates whether to show the page overlay that shows the current page number
-| showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon (in case the page has issues with SVGs)
+| showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon inside the page divider, loading section, or overlay
 | showLoading | Boolean | `true` `false` | Indicates whether to show the infinity animation when loading a page
 | color | String | `"#555555"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
 | pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
