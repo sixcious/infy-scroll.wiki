@@ -6,7 +6,7 @@ When you click on the toolbar icon, the UI Window will open, and if Infy has alr
 1. A heart icon indicates that it's from one of your saves
 2. A database icon indicates that it's from one of the databases
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" width="400">
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
 
 _This example shows that Infy activated itself from a Database URL_  
 
