@@ -14,10 +14,12 @@ You can add new saves from two different places:
 
 After you successfully save a URL, you should see a heart icon appear in the top-right corner of the Popup UI Window like so:
 
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
+
 #### Adding Saves from the Options Screen
 1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
-3. Click the `ADD SAVE` Button to bring up the Add Save Dialog and 
-4. Click the `SAVE` Button in the dialog when finished
+2. Click the `ADD SAVE` Button to bring up the Add Save Dialog and adjust the Action and Append mode settings to your preference
+3. Click the `SAVE` Button in the dialog when finished
 
 #### Saved URLs Should Always Be Unique
 Most users won't need to worry about this, but if you are going to be saving multiple generic URLs, you ought to make sure that they are each unique. For example, instead of saving multiple URLs with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on (The `A` and `B` can be any unique identifier text you wish to use).
