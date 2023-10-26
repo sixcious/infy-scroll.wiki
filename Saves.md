@@ -1,6 +1,10 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
-_Important: Make sure that the `OPTIONS` > `SAVES` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL._
+****Important: Make sure that the `OPTIONS` > `SAVES` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL.****
+
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
+
+_Tip: Whenever you visit a Saved URL, you will always see a heart icon appear in the top-right corner of the Popup UI Window as shown above._
 
 ## Adding Saves
 You can add new saves from two different places:
@@ -12,9 +16,8 @@ You can add new saves from two different places:
 2. Click the Heart Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Heart Button should now be filled in)
 3. Click the `ACCEPT` Button to finalize the save
 
-After you successfully save a URL, you should see a heart icon appear in the top-right corner of the Popup UI Window like so:
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="600">
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
 
 #### Adding Saves from the Options Screen
 1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
