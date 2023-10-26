@@ -1,5 +1,6 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
+## Adding Saves
 You can add new saves in two ways:
 1. Using the Popup UI Window and by clicking the `Heart Button` in the top-right corner, followed by `YES`, and then `ACCEPT` to finalize the save
 2. Using the Options Screen's Saves section and by clicking the `ADD SAVE` Button
@@ -154,35 +155,36 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 
 | Key | Type | Examples | Description
 | - | - | - | -
-| scrollDetection | String | `"io"` `"sl"` | 
-| scrollBehavior | String | `"instant"` `"smooth"` | 
-| scrollUpdateAddress | Boolean | `true` `false` | 
-| scrollUpdateTitle | Boolean | `true` `false` | 
-| appendThreshold | Number | `500` | 
-| appendDelay | Number | `2000` | 
-| pageDivider | String | `"yes"` `"no"` `"element"` | 
-| pageDividerAlign | String | `"left"` `"center"` `"right"` | 
-| pageDividerButtons | Boolean | `true` `false` | 
-| pageOverlay | Boolean | `true` `false` | 
-| showIcon | Boolean | `true` `false` | 
-| showLoading | Boolean | `true` `false` | 
-| color | String | `"#555555"` | 
-| pageLimit | Number | `5` | 
+| scrollDetection | String | `"io"` `"sl"` | The Scroll Detection API to use (Intersection Observer or Scroll Listener)
+| scrollBehavior | String | `"instant"` `"smooth"` | The Scroll Behavior to use when Infy scrolls to a page programatically
+| scrollUpdateAddress | Boolean | `true` `false` | Indicates whether to update the address bar (URL) when the current page is scrolled into view
+| scrollUpdateTitle | Boolean | `true` `false` | Indicates whether to update the document title when the current page is scrolled into view
+| appendThreshold | Number | `500` | The number of pixels from the bottom of the content before Infy will start to append the next page
+| appendDelay | Number | `2000` | The number of milliseconds to wait after appending a page before the next page is allowed to be appended
+| pageDivider | String | `"yes"` `"no"` `"element"` | Indicates whether or not a page divider will appear on the page
+| pageDividerAlign | String | `"left"` `"center"` `"right"` | The page divider alignment or orientation
+| pageDividerButtons | Boolean | `true` `false` | Indicates whether to show page navigation buttons inside the page divider
+| pageOverlay | Boolean | `true` `false` | Indicates whether to show the page overlay that shows the current page number
+| showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon (in case the page has issues with SVGs)
+| showLoading | Boolean | `true` `false` | Indicates whether to show the infinity animation when loading a page
+| color | String | `"#555555"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
+| pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
 
 #### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Type | Examples | Description
 | - | - | - | -
-| customScriptsEnabled | Boolean | `true` `false` | 
-| resizeMediaEnabled | Boolean | `true` `false` | 
-| linksNewTabEnabled | Boolean | `true` `false` | 
-| customEventsEnabled | Boolean | `true` `false` | 
-| debugEnabled | Boolean | `true` `false` | 
+| customScriptsEnabled | Boolean | `true` `false` | Enables Infy's own custom scripts for a select number of websites
+| resizeMediaEnabled | Boolean | `true` `false` | Resizes all media elements if they are bigger than the screen width
+| linksNewTabEnabled | Boolean | `true` `false` | Makes all links open in a new tab (starting only with page 2)
+| linksNewTabOneEnabled | Boolean | `true` `false` | Makes all links open in a new tab (starting with page 1)
+| customEventsEnabled | Boolean | `true` `false` | Triggers custom events, allowing your custom scripts to listen for them
+| debugEnabled | Boolean | `true` `false` | Enables Debug Mode, allowing you to see a debug overlay and hidden iframes
 
 #### Other Keys
 Finally, saves can store the following keys that don't fit in anywhere else. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
 | Key | Type | Examples | Description
 | - | - | - | -
-| scrollIframeEnabled | Boolean | `true` `false` | 
+| scrollIframeEnabled | Boolean | `true` `false` | Scrolls the hidden AJAX Iframe or Element Iframe to allow media elements to lazy load
