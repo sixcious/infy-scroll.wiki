@@ -1,14 +1,14 @@
 After you install Infy, it should automatically download the AutoPagerize (AP) and InfyScroll (IS) Databases, allowing it to work out of the box on thousands of websites.
 
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
+
+_Tip: Whenever you visit a Database URL, you will always see a database icon appear in the top-right corner of the Popup UI Window as shown above. You'll also see a Blacklist/Whitelist Button next to the Power Button._
+
 ## What are the databases?
 The databases are a user-curated list of URLs with the settings needed to find the next link and page element to append. A database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time they were updated/downloaded. You can also manually update/download them at any time or even delete them from your storage space if you prefer not to use them.
 
 ## The Most Important Database Setting: Activation Mode
 The single-most important setting in Infy Scroll is the `Activation Mode` setting (near the bottom), which is set to Blacklist Mode by default. This controls if Infy should activate on all those thousands of Database URLs by default, and how you filter the URLs. Depending on how it is checked, you will have one of two types of filters: a blacklist or a whitelist. If you want Infy to work on as many websites as possible automatically, you'll probably want to keep it on Blacklist mode. If you only want Infy to automatically work on just a few websites of your own choosing, you'll want to use Whitelist mode.
-
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
-
-_This example shows the UI Window activated on a Database URL (as indicated by the Database Icon) with the Blacklist Button next to the Power Button._
 
 ## Database Blacklist
 When you have the `Activation Mode` setting set to Blacklist Mode, you'll have a `Database Blacklist.` **This lets you allow all Database URLs by default, but specify a small "blacklist" of URLs that Infy should never auto-activate on.** This mode is useful for entering in a few websites that you simply don't want to enable infinite scrolling for, or where the website no longer works right.
