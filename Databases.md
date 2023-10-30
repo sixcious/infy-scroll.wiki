@@ -27,10 +27,10 @@ The table below provides an example of each type:
 | Type | Example | Description
 | - | - | -
 | Substring Pattern | `www.example.com/page` | This will match any URL that has the string `www.example.com/page` anywhere in it
-| Wildcard Pattern | `*example.com/*/page*` | As indicated by the `*` characters in it, this wildcard pattern will match any URL that has `example.com` in it followed by any sub-path (the `/*/` part) that is then followed by `page`
-| Regular Expression | `/^https?://www\.example\.com/page/` | This is a regular expression, as indicated by the surrounding `/` characters with each `.` escaped by a `\`
+| Wildcard Pattern | `*example.com/*/page*` | As indicated by the `*` characters in it, this is a wildcard pattern that will match any URL that has `example.com` in it followed by any sub-path (the `/*/` part) that is then followed by `page`
+| Regular Expression | `/^https?://www\.example\.com/page/` | As indicated by the surrounding `/` characters, this is a Regular Expression with each `.` escaped by a `\` to match it literally, e.g. `\.com`
 | Exact URL | `"https://www.example.com/this-exact-page"` | As indicated by the surrounding `"` characters, this is an Exact URL that will only match this one (single) URL
-| Database URL | `(^https?://.)` | This Database URL, as indicated by the surrounding `( )` characters, will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still keeping all the other Database URL rules
+| Database URL | `(^https?://.)` | As indicated by the surrounding `( )` characters, this is a Database URL that will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still allowing all the other Database URLs that would have otherwise matched the generic regular expression
 
 ## Generic Database URL Patterns
 Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element or prevent you from getting to the bottom of the page and see content you care more about (such as seeing the comments below a blog post, rather than seeing the next page's blog post).
