@@ -1,7 +1,5 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
-****Important: Make sure that the `OPTIONS` > `SAVES` > `ENABLE SAVES` Switch is enabled or Infy will not auto-activate or recognize your saved URL.****
-
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
 
 _Tip: Whenever you visit a Saved URL, you will always see a heart icon appear in the top-right corner of the Popup UI Window as shown above._
@@ -18,7 +16,6 @@ You can add new saves from two different places:
 
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="600">
 
-
 #### Adding Saves from the Options Screen
 1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
 2. Click the `ADD SAVE` Button to bring up the Add Save Dialog and adjust the Action and Append mode settings to your preference
@@ -26,6 +23,9 @@ You can add new saves from two different places:
 
 #### Saved URLs Should Always Be Unique
 Most users won't need to worry about this, but if you are going to be saving multiple generic URLs, you ought to make sure that they are each unique. For example, instead of saving multiple URLs with the same regular expression of `.*`, you should save each one as a unique regular expression like `.*[A]?`, `.*[B]?`, and so on (The `A` and `B` can be any unique identifier text you wish to use).
+
+## Disabling or Enabling Saves
+In the Options Screen's `SAVES` section, if you have at least one save, you will see an `ENABLE SAVES` Switch in the top-left part of the screen. If you wish, you can disable saves by turning this switch off. When you want to enable your saves again, you can come back to this screen and turn the switch on. This option allows you to disable your saves temporarily without deleting them if you need to test something.
 
 ## Syncing Saves
 To keep your data as private as possible, Infy only stores your saves locally on your device. If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
