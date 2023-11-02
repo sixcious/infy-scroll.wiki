@@ -2,7 +2,7 @@ After you install Infy, it should automatically download the AutoPagerize (AP) a
 
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
 
-_Tip: Whenever you visit a Database URL, you will always see a database icon appear in the top-right corner of the Popup UI Window as shown above. You'll also see a Blacklist/Whitelist Button next to the Power Button._
+_Tip: Whenever you visit a Database URL, you will always see a database icon appear in the top-right corner of the Popup UI Window as shown above. You'll also see a Blacklist/Whitelist Button next to the Power Button that lets you blacklist or whitelist the Database URL in one click._
 
 ## What are the databases?
 The databases are a user-curated list of URLs with the settings needed to find the next link and page element to append. A database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time they were updated/downloaded. You can also manually update/download them at any time or even delete them from your storage space if you prefer not to use them.
