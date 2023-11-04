@@ -12,9 +12,11 @@ You can add new saves from two different places:
 #### Adding Saves from the Popup UI Window
 1. Click the Toolbar Icon to bring up the Popup UI Window and adjust the Action and Append Mode settings to your preference
 2. Click the Heart Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Heart Button should now be filled in)
-3. Click the `ACCEPT` Button to finalize the save
+3. Click the `ACCEPT` Button at the bottom to finalize the save
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="600">
+<img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="500">
+
+_Note that you must click `YES` in the Save Dialog and then `ACCEPT` before closing the Popup UI Window_
 
 #### Adding Saves from the Options Screen
 1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
