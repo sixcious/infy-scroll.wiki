@@ -15,10 +15,6 @@ To discuss AJAX, we'll use Pixiv as an example website.
 Here's an Example URL to follow along with:  
 https://www.pixiv.net/tags/オリジナル/illustrations?mode=safe
 
-And here's an example demo showing the AJAX Native append mode working on Pixiv:
-
-<img src="https://raw.githubusercontent.com/sixcious/infy-scroll/main/assets/ajax.gif">
-
 ## Click Element
 AJAX is only compatible with the "Click Element" action; it's assumed we are clicking a button and having the page append the elements itself. There are no links (though they may look like it or be provided by the site as a fallback), so do not use the more conventional "Next Link" action for this append mode (you'll get an error warning you to select the right action in case you forget).
 
