@@ -10,7 +10,7 @@ When you click on the toolbar icon, the UI Window will open, and if Infy has alr
 
 _This example shows that Infy activated itself from a Database URL_  
 
-You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID (which allows you to identify it in the Options screen). If it's a database icon, you can also click on it to open a new tab that takes you to wedata.net where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
+You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID (which allows you to identify it in the Options screen). If it's a database icon, you can also click on it to open a new tab that takes you to the original database website where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
 
 If the UI Window opens in full view (because you had turned Infy off), a snackbar message will appear at the bottom telling you what type of URL (Save or Database) it found and is prepared to activate itself on.
 
@@ -25,17 +25,7 @@ In other words, Saved URLs have higher priority over Database URLs. This essenti
 ## URL Priority
 URLs inside each collection are sorted and checked by their length, with the longest URLs being checked first. This allows Infy to prioritize URLs based on how specific (or long) they are. This strategy also helps to ensure that the Generic Database URL patterns (for example, `^https?://.`) are checked last since they tend to have the shortest URL length.
 
-If multiple saves have the same URL length, then they are sorted by ID from lowest to highest as a tie-breaker. The following are the compare functions that are used to sort the saves and databases.
-
-#### Saves Compare Function
-````
-saves.sort((a, b) => b.url?.length - a.url?.length || a.id - b.id);
-````
-
-#### Database Compare Function
-````
-database.sort((a, b) => b.url?.length - a.url?.length);
-````
+If multiple saves have the same URL length, then they are sorted by ID from lowest to highest as a tie-breaker.
 
 ## Activation
 In order for Infy to activate itself (turn itself on), there's essentially three tests that need to pass validation:
