@@ -45,10 +45,12 @@ Some sites have a next link that doesn't point to a normal URL, but rather a `ja
 https://www.fanfiction.net
 
 ###### Example Code
+Example 1
 ````
 <a href="javascript:navigateToNextURL('foo', 2);">Next</a>
 ````
 
+Example 2
 ````
 <a href="#" onclick="self.location='/foo/2'; return false;">Next</a>
 ````
