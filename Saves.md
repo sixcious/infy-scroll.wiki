@@ -2,7 +2,7 @@ Saving URLs lets you save your custom infinite-scroll settings for any of your f
 
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
 
-_Tip: Whenever you visit a Saved URL, you will always see a heart icon appear in the top-right corner of the Popup UI Window as shown above._
+_Tip: Whenever you visit a Saved URL, you will always see a heart icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
 
 ## Adding Saves
 You can add new saves from two different places:
