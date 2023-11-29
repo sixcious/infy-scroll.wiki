@@ -1,4 +1,4 @@
-If you encounter any issues, there are a variety of ways to debug and troubleshoot the problem.
+If you encounter any issues, there are a variety of ways to debug and troubleshoot the problem. Doing this may also be helpful if you need to [report an issue](https://github.com/sixcious/infy-scroll/issues).
 
 ## Copy Debug Data
 You can check your settings (or post them when reporting an issue) to help troubleshoot and confirm things are working as expected. The settings include information about the current URL you are on.
