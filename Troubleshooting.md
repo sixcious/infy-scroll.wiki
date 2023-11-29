@@ -12,7 +12,7 @@ Instructions:
 
 The debug data should look something like below, but with about ~150 more lines: 
 
-````
+```
 {
   "enabled": true,
   "scrollEnabled": true,
@@ -21,9 +21,9 @@ The debug data should look something like below, but with about ~150 more lines:
   "tabId": 1,
   ....
 }
-````
+```
 
-If you are reporting the issue on GitHub, if you could, please also put a new line containing four tildes like this: ```` before and after the pasted data so it's formatted properly like above (but you don't have to).
+If you are reporting the issue on GitHub, if you could, please also put a new line containing three backticks/tildes like this: ``` before and after the pasted data so it's [formatted properly](https://docs.github.com/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#quoting-code) like above (but you don't have to).
 
 ## Enable Debug Mode
 Debug Mode is only intended for advanced users who have at least a basic understanding of how Infy Scroll works. You'll be able to see a debug overlay appear on the screen that reports some current stats.
