@@ -8,7 +8,7 @@ Instructions:
 2. Scroll down until the problem occurs (for example, if it stops appending pages)
 3. Click the toolbar icon to open the Popup UI Window, and if the UI Window has a Pencil Button, click it to go to the Setup Window
 4. Click the `?` Button (Help) in the bottom-right corner
-5. Click the `Copy Debug Data` Button and then paste the entire JSON text in your reply
+5. Click the `Copy Debug Data` Button to copy the data to your clipboard. You can then paste the entire JSON text in your GitHub Issue or in a text editor for examination
 
 The debug data should look something like below, but with about ~150 more lines: 
 
