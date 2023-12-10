@@ -86,7 +86,7 @@ What if the `a` is not a direct child of the `li` (instead, the `li` has a `div`
 - XPath `//li[.//a[@class='current-page']]`
 
 #### Parent that doesn't contain a specific child (XPath Only)
-This is the opposite of the above and selects a parent `li` that doesn't contain a `div` child with the class of image.
+This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
 - XPath `//li[not(.//a[@class='current-page'])]`
 
 ## Selector and XPath Tutorial
