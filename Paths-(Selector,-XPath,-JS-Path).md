@@ -87,7 +87,7 @@ What if the `a` is not a direct child of the `li` (instead, the `li` has a `div`
 
 #### Parent that doesn't contain a specific child (XPath Only)
 This is the opposite of the above and selects a parent `li` that doesn't contain a `div` child with the class of image.
-- XPath `//li[@class='list-item'][not(.//div[@class='image'])]`
+- XPath `//li[not(.//a[@class='current-page'])]`
 
 ## Selector and XPath Tutorial
 My goal is to eventually have this guide serve as a tutorial when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
