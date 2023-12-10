@@ -69,10 +69,18 @@ This is more of an advanced topic, but you may need to write a path that targets
 For example, consider a list of paginated links like `1 2 3 4`. This is a list (`ul`), with each list item (`li`) containing the link (`a`). The HTML looks like this: 
 ````
 <ul class="pagination">
-  <li> <a class="current-page">1</a>
-  <li> <a>2</a> </li>
-  <li> <a>3</a> </li>
-  <li> <a>4</a> </li>
+  <li>
+    <a class="current-page">1</a>
+  </li>
+  <li>
+    <a>2</a>
+  </li>
+  <li>
+    <a>3</a>
+  </li>
+  <li>
+    <a>4</a>
+  </li>
 </ul>
 ````
 
