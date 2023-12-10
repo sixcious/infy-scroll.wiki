@@ -64,9 +64,26 @@ Consider a situation where you have a series of `a` elements in a paginated list
 - Selector: `div.pagination-list > a:last-child`
 
 #### Parent that contains a specific child (XPath Only)
-This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this. The first path selects the parent element `ul` that contains a specific direct child element `li`. If the child element is not a direct descendant of the parent, replace the `/` with `//` as shown in the second line:
-- XPath `//ul[@class='grid'][./li[@class='bad-li']]`
-- XPath `//ul[@class='grid'][.//a[@class='bad-a']]`
+This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this.
+
+For example, consider a list (`ul`) of paginated links like `1 2 3 4`, with each list item (`li`) containing the link (`a`). The HTML looks like this: 
+````
+<ul class="pagination">
+  <li> <a class="current-page">1</a>
+  <li> <a>2</a> </li>
+  <li> <a>3</a> </li>
+  <li> <a>4</a> </li>
+</ul>
+````
+
+We want to target the `li` parent that has the `a` child with the class `current-page`: in this case, that would be the first li. To do this, we can write:
+- XPath `//li[./a[@class='current-page']]`
+
+Taking this a step further, let's say we want to write a path that goes to the next li's a, so that it targets the next page (if the current page is Page 1, then it will find Page 2). This can be done like so:
+- XPath: `//li[./a[@class='current-page']]/following-sibling::li[1]/a`
+
+What if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? Simply add two backslashes before the `a` instead of one like so:
+- XPath `//li[.//a[@class='current-page']]`
 
 #### Parent that doesn't contain a specific child (XPath Only)
 This is the opposite of the above and selects a parent `li` that doesn't contain a `div` child with the class of image.
