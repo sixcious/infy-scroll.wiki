@@ -66,7 +66,7 @@ Consider a situation where you have a series of `a` elements in a paginated list
 #### Parent that contains a specific child (XPath Only)
 This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this.
 
-For example, consider a list (`ul`) of paginated links like `1 2 3 4`, with each list item (`li`) containing the link (`a`). The HTML looks like this: 
+For example, consider a list of paginated links like `1 2 3 4`. This is a list (`ul`), with each list item (`li`) containing the link (`a`). The HTML looks like this: 
 ````
 <ul class="pagination">
   <li> <a class="current-page">1</a>
