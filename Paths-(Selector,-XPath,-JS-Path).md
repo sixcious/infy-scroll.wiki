@@ -110,6 +110,9 @@ XPath can return multiple elements that match. For some actions like Click Eleme
 
 `//div[@class='current-page-number']/following-sibling::div[1]`
 
+## XPath and SVGs
+A note about SVG Elements and XPath: When dealing with [SVG Elements](https://developer.mozilla.org/en-US/docs/Web/SVG/Element), you'll need to be careful in how you write paths for them. The reason is because they belong to a different namespace URI. So, to select an SVG, instead of writing `//svg`, write `//*[name()='svg']`.
+
 ## JS Paths
 JS (JavaScript) Paths can let you write paths that can find their way through shadow roots and same-origin iframes. You'll rarely need to write a JS Path, but you may run into a situation where you might need them for a site or two.
 
