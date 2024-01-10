@@ -97,8 +97,8 @@ Finally, what if the `a` is not a direct child of the `li` (instead, the `li` ha
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
 - XPath `//li[not(.//a[@class='current-page'])]`
 
-## Selector and XPath Tutorial
-My goal is to eventually have this guide serve as a tutorial when time allows. If you'd like to take a crash course right now, there are several guides and tutorials. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a decent guide to help start you out!
+## Selector and XPath Tutorials
+My goal in writing this section was to have it serve as a quick-start and reference guide. If you'd like to learn more, there are several guides and tutorials on the web. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a great guide!
 
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
