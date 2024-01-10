@@ -97,9 +97,6 @@ Finally, what if the `a` is not a direct child of the `li` (instead, the `li` ha
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
 - XPath `//li[not(.//a[@class='current-page'])]`
 
-## Selector and XPath Tutorials
-My goal in writing this section was to have it serve as a quick-start and reference guide. If you'd like to learn more, there are several guides and tutorials on the web. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a great guide!
-
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
 1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
@@ -132,3 +129,6 @@ And in the extremely rare case that it's using multiple shadow roots or iframes,
 
 The Element Picker can also generate JS Paths, and will do so automatically if you happen to click on an element that is inside an iframe or shadow root. 
  In short, use JS Paths when you need to select elements that are in a different context than the top-level document, like an iframe or shadow root.
+
+## Selector and XPath Tutorials
+My goal in writing this section was to have it serve as a quick-start and reference guide. If you'd like to learn more, there are several guides and tutorials on the web. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a great guide!
