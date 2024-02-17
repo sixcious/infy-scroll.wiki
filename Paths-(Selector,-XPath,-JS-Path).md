@@ -105,7 +105,7 @@ There's a couple of tools available that can do all the dirty work and generate 
 2. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
 
 ## XPath and Multiple Matches
-XPath can return multiple elements that match. For some actions like Click Element, Infy always internally picks the last match it finds. If you want it to pick the first one instead, you may need to add a `[1]` at the end of the expression. Here's an example:
+XPath can return multiple elements that match. For some actions like Click Element, the app's algorithm always internally picks the last match it finds. If you want it to pick the first one instead, you may need to add a `[1]` at the end of the expression. Here's an example:
 
 `//div[@class='current-page-number']/following-sibling::div[1]`
 
