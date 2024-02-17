@@ -87,17 +87,17 @@ For example, consider a list of paginated links like `1 2 3 4`. This is a list (
 ````
 
 We want to target the `li` parent that has the `a` child with the class `current-page`. In this case, that would be the first `li` (Page 1). To do this, we can write our XPath like so:
-- XPath `//li[./a[@class='current-page']]`
+- XPath: `//li[./a[@class='current-page']]`
 
 Taking this a step further, to make this more useful, let's say we want to write a path that goes to the next `li`'s `a`, so that it targets the next page. In other words, if the current page is Page 1, then it will give us Page 2. This can be done like so:
 - XPath: `//li[./a[@class='current-page']]/following-sibling::li[1]/a`
 
 Finally, what if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? Simply add two backslashes before the `a` instead of one like so:
-- XPath `//li[.//a[@class='current-page']]`
+- XPath: `//li[.//a[@class='current-page']]`
 
 #### Parent that doesn't contain a specific child (XPath Only)
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
-- XPath `//li[not(.//a[@class='current-page'])]`
+- XPath: `//li[not(.//a[@class='current-page'])]`
 
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
