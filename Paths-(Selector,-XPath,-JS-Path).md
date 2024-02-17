@@ -19,11 +19,13 @@ You can enter paths to find the following elements:
 4. Page Element (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
-Selectors (or CSS Selectors) are the language used in stylesheets (.css files) and were intended to be used by developers to help "select" (or target) elements to style on the page. For that reason, they're generally more popular and accessible.
+Both accomplish the same thing and help you tell the browser how to find and select an element on the page, but each has its own syntax and features.
 
-XPath is a powerful query language that offers more features/functions, but is harder to use. For example, with XPath, you can select an element based on its textContent, like: "_find the anchor that has the text 'next page' inside of it_."
+Selectors (or more formerly, CSS Selectors) are the language used in stylesheets (`.css` files) and were intended to be used by developers to help "select" (or find) elements to style on the page. For that reason, they're generally more popular and accessible.
 
-If you're a complete beginner, it's recommended to start with Selectors.
+XPath is a powerful query language that offers more features and functions, but is harder to master. For example, with XPath, you can select an element based on its textContent (something you can't do with Selectors), like: "_select the anchor that has the text 'next page' inside of it_."
+
+If you're a complete beginner, it's recommended to start with Selectors as XPath queries can become quite verbose and complex.
 
 ## Selector and XPath Examples
 Here are some examples that may help you write your own CSS Selector and XPath expressions. These examples use single quote `'` characters, but you could also replace them with double quote `"` characters.
@@ -127,8 +129,9 @@ And in the extremely rare case that it's using multiple shadow roots or iframes,
 
 `document.querySelector("#shadow").shadowRoot.querySelector("#iframe").contentDocument.querySelector("#next-link")`
 
-The Element Picker can also generate JS Paths, and will do so automatically if you happen to click on an element that is inside an iframe or shadow root. 
- In short, use JS Paths when you need to select elements that are in a different context than the top-level document, like an iframe or shadow root.
+The Element Picker can also generate JS Paths, and will do so automatically if you happen to click on an element that is inside an iframe or shadow root.
+
+In short, use JS Paths when you need to select elements that are in a different context than the top-level document, like an iframe or shadow root.
 
 ## Selector and XPath Tutorials
 My goal in writing this section was to have it serve as a quick-start and reference guide. If you'd like to learn more, there are several guides and tutorials on the web. Just search for "CSS Selector Tutorial" or "XPath Tutorial" and I'm sure you'll find a great guide!
