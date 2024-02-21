@@ -215,5 +215,5 @@
 - Added xhr() fallback to fetch
 
 ## Version 0.1
-<b>Released on 8/1/2020</b>
+<b>Released on 08/01/2020</b>
 - First release after 5 years of development (Project start date was July 2015)
