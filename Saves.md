@@ -163,7 +163,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | pageElementType | String | `"selector"` `"xpath"` | The Page Element Path Type (Optional, as it will be auto-detected)
 | insertBefore | String | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
 | mediaType | String | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
-| ajaxMode | String | `"iframe"` `"native"` | The AJAX mode to use when using the AJAX append mode (Optional, defaults to `"iframe"`)
+| ajaxMode | String | `"iframe"` `"native"` | The AJAX mode to use when using the AJAX append mode (Optional, defaults to `"iframe"` if omitted)
 
 #### AJAX Native Append Mode
 The native AJAX append mode is extremely experimental and has several unlisted keys not found in the UI. Note that this append mode will be significantly changed in the future and these keys may be changed or removed.
