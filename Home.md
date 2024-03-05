@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/sixcious/assets/main/repository/infy-scroll/infy.png" height="600" align="left" title="Infy">
 
-Welcome to the Infy Scroll Wiki and Help Guide! This guide tries to cover any question you might have.
+Welcome to the Infy Scroll Help Guide!
 
 ### Getting Started
 The first couple things you will want to do after installing Infy are to:
