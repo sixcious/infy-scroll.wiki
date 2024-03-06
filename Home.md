@@ -13,7 +13,7 @@ The first couple things you will want to do after installing Infy are to:
 ### Report an Issue
 Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see in Infy? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/infy-scroll/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
-### Discord Community (Beta)
-You can also ask (or help answer) questions by joining the new [Discord](https://discord.gg/Z63tmCx4q5).
+### Other Ways to Get Help
+You can also ask (or help answer) questions by joining the new Discord or via other means. Check the [Sticky](https://github.com/sixcious/infy-scroll/issues/50) for the link!
 
 Thanks for using Infy. 💜 
