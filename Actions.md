@@ -1,14 +1,22 @@
-Actions can find the next page in a series of pages. Most of the time, you'll likely be using the `Next Link` action, but there's four different actions available:
+Actions allow you to find the next page in a series of pages.
 
+These are the four available Actions:
 1. Next Link
 3. Click Element
 2. Increment URL
 4. URL List
 
-Important: Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more details.
+Note: Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more details.
+
+## How to decide on which action to use?
+This depends on the website, as each site is designed differently.
+
+Many websites feature a link to the next page, so you'll probably want to first try using the `Next Link` action. More modern AJAX sites that don't have links will require you to use the `Click Element` action. If the URL has an incrementable sequence like a `page=1` in it, you can use the `Increment URL` action. Finally, if you already have a list of URLs to navigate to, you can use the `URL List` action.
+
+These actions cover practically every possible use-case you might run into.
 
 ## Next Link
-Many pages have a next link that take you to the next page.
+Many pages have a link that take you to the next page.
 
 #### Automatically Finding the Next Link
 Infy will automatically try to find the next link using its algorithm, so you may not need to configure anything. The algorithm first attempts to use the `Next Link Path` (Selector or XPath). The default Selector path `[rel='next']` works on many websites. If it can't find a link using the path, it then tries using the `Next Keywords` (found in the Options Page) to parse the entire page for a link that has one of those keywords. You can edit the path in Infy's Window and Infy will re-try to find the next link automatically, giving you total control.
@@ -56,7 +64,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 4. `Copy selector` or `Copy Xpath` to get the path for the button element. You may want to alter the path if it seems too verbose/specific
 
 ## Increment URL
-If the URL has a number or something that can be incremented, you can try using this action. Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented, and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets you define.
+If the URL has a number or something that can be incremented like a `page=1`, you can try using this action. Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented (e.g. the `1` in the above example), and Infy will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however Infy can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets you define!
 
 #### Decrementing URLs
 Need to decrement instead? Just negate the `Interval` and use a negative number like -1.
