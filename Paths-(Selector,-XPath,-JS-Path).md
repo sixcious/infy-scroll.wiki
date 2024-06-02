@@ -1,8 +1,10 @@
-Paths let you tell the browser how to find an element on the page, such as a Next Link.
+## About Paths
+
+Paths are important because they let you tell the browser how to find an element on the page, such as a Next Link.
 
 ## Path Types
 
-There are three different types of paths supported. The following list also includes the label abbreviations used in the UI Window (in parenthesis).
+There are three different path types supported. The following list also includes the label abbreviations used in the UI Window (in parenthesis).
 1. Selector (SE)
 2. XPath (XP)
 3. JS Paths (JS)
@@ -19,7 +21,7 @@ You can enter paths to find the following elements:
 4. Page Element (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
-Both accomplish the same thing and help you tell the browser how to find and select an element on the page, but each has its own syntax and features.
+Both path types accomplish the same thing and help you tell the browser how to find and select an element on the page, but each has its own syntax and features.
 
 Selectors (or more formerly, CSS Selectors) are the language used in stylesheets (`.css` files) and were intended to be used by developers to help "select" (or find) elements to style on the page. For that reason, they're generally more popular and accessible.
 
