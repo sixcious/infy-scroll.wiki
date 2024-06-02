@@ -2,6 +2,8 @@
 
 Paths are important because they let you tell the browser how to find an element on the page, such as a Next Link.
 
+To help you visualize the elements you are making paths for (and to help go along with the examples), you can `Right Click > Inspect` to view your browser's DevTools and see the rendered HTML and elements of the page you are viewing.
+
 ## Path Types
 
 There are three different path types supported. The following list also includes the label abbreviations used in the UI Window (in parenthesis).
