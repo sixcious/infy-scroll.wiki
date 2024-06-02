@@ -70,4 +70,4 @@ Important: The AutoPagerize (AP) Database is currently only compatible with the 
 The Login API that Wedata uses is OpenID, which is unfortunately slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. Although not intended for this purpose, the provider I last used and recommend is this one:
 https://openid.dbcls.jp/
 
-If you know a little XPath and would like to help out, I hope you'll consider contributing! 💜 
+If you know a little XPath and would like to help out, I hope you'll consider contributing!
