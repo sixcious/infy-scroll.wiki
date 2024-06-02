@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/sixcious/assets/main/repository/infy-scroll/infy.png" height="600" align="left" title="Infy">
-
 Welcome to the Infy Scroll Help Guide!
 
 ### Getting Started
