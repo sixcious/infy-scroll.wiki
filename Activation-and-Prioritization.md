@@ -42,7 +42,7 @@ If a website matches one of your saves by its URL pattern, but fails to match by
 
 There's one "small" exception to this recognition rule: URL patterns that are 13 characters or smaller will never be recognized in the UI Window because those are assumed to be generic URL patterns and would otherwise always be recognized on every new URL you try to save. In order to provide a balanced approach for recognition, if you have shorter generic URL patterns, you should edit them in the Options screen if you need to make changes.
 
-## Saves vs Database Items - What's the difference?
+## Saves vs Database Items
 When possible, Saves use the same keys as Database items. For example, `nextLink`, `pageElement`, and `url` are used by the Databases and are also the same keys used by Saves. The main difference between the two is that Save keys are all flat in one level (see below example), whereas the database items use a `data` sub-object/key that contains the main properties. Saves and Database items may contain keys that are different from one another as shown below as well.
 
 Example of a Database item:
