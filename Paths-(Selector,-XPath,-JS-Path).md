@@ -103,6 +103,21 @@ Finally, what if the `a` is not a direct child of the `li` (instead, the `li` ha
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
 - XPath: `//li[not(.//a[@class='current-page'])]`
 
+#### Element A, but not B or C
+This is not common, but you may run into a situation where you want to append certain elements, but not others (say, an ad or a repetitive element like a footer that is part of the Page Element Path). For example, consider a situation where you want to append the following `content` div, but only the divs inside of it that don't have the class `ad`:
+
+````
+<div id="content">
+  <div class="ad"></div>
+  <div>...</div>
+  <div>...</div>
+  <div>...</div>
+</div>
+````
+
+With XPath, you can do this using the `not()` function. Here's an example:
+- XPath: `//id('search')/*[not(self::div[contains(@class, 'ad')])]`
+
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
 1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
