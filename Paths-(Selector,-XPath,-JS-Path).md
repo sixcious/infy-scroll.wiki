@@ -116,7 +116,7 @@ This is not common, but you may run into a situation where you want to append ce
 ````
 
 With XPath, you can do this using the `not()` function. Here's an example:
-- XPath: `//id('search')/*[not(self::div[contains(@class, 'ad')])]`
+- XPath: `//id('content')/*[not(self::div[contains(@class, 'ad')])]`
 
 ## Generating Selector and XPath Expressions Automatically
 There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
