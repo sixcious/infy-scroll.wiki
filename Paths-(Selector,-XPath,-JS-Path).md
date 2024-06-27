@@ -103,7 +103,7 @@ Finally, what if the `a` is not a direct child of the `li` (instead, the `li` ha
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
 - XPath: `//li[not(.//a[@class='current-page'])]`
 
-#### Element A, but not B or C
+#### Element A, but not B
 This is not common, but you may run into a situation where you want to append certain elements, but not others (say, an ad or a repetitive element like a footer that is part of the Page Element Path). For example, consider a situation where you want to append the following `content` div, but only the divs inside of it that don't have the class `ad`:
 
 ````
