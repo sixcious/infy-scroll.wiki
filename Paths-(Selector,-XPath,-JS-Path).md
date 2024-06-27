@@ -2,7 +2,7 @@
 
 Paths are important because they let you tell the browser how to find an element on the page, such as a Next Link.
 
-To help you visualize the elements you are making paths for (and to help go along with the examples), you can `Right Click > Inspect` to view your browser's DevTools and see the rendered HTML and elements of the page you are viewing.
+To help you visualize the elements you are making paths for (and to help go along with the examples), it's recommended you use your browser's [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools) to see the rendered HTML and elements on the page.
 
 ## Path Types
 
