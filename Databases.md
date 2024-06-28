@@ -32,7 +32,7 @@ The table below provides an example of each type:
 | Exact URL | `"https://www.example.com/this-exact-page"` | As indicated by the surrounding `"` characters, this is an Exact URL that will only match this one (single) URL
 | Database URL | `(^https?://.)` | As indicated by the surrounding `( )` characters, this is a Database URL that will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still allowing all the other Database URLs that would have otherwise matched the generic regular expression
 
-#### Reminder: Do not escape URLs
+#### Reminder: Do not enter String escaped URLs
 JavaScript treats `\` (Backslash) as an escape character when it is inside a String and so to display `\` literally (as it's commonly used in regular expressions), it needs to be entered as `\\`. When entering URLs in your Blacklist/Whitelist, however, you are not entering them enclosed in Strings, so please do not escape them with that extra `\`. Notably, the Options Screen's Database Items dialog displays them like this, so please do not copy Database URLs from the dialog in your Blacklist. For example:
 
 This is incorrect:
