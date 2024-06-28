@@ -32,6 +32,19 @@ The table below provides an example of each type:
 | Exact URL | `"https://www.example.com/this-exact-page"` | As indicated by the surrounding `"` characters, this is an Exact URL that will only match this one (single) URL
 | Database URL | `(^https?://.)` | As indicated by the surrounding `( )` characters, this is a Database URL that will only match the generic database URL `^https?://.` so you can disallow it specifically from ever being used while still allowing all the other Database URLs that would have otherwise matched the generic regular expression
 
+#### Reminder: Do not escape URLs
+JavaScript treats `\` (Backslash) as an escape character when it is inside a String and so to display `\` literally (as it's commonly used in regular expressions), it needs to be entered as `\\`. When entering URLs in your Blacklist/Whitelist, however, you are not entering them enclosed in Strings, so please do not escape them with that extra `\`. Notably, the Options Screen's Database Items dialog displays them like this, so please do not copy Database URLs from the dialog in your Blacklist. For example:
+
+This is incorrect:
+````
+^https?://.*(showthread\\.php\\?|forum|threads?)
+````
+
+This is correct:
+````
+^https?://.*(showthread\.php\?|forum|threads?)
+````
+
 ## Generic Database URL Patterns
 Inside the AP Database are what's known as generic (short) URL patterns that cover a wide range of URLs -- essentially, any URL that starts with `http`. You may wish to exclude these generic `http` Database URLs inside your Blacklist, as they sometimes get the wrong page element or prevent you from getting to the bottom of the page and see content you care more about (such as seeing the comments below a blog post, rather than seeing the next page's blog post).
 
