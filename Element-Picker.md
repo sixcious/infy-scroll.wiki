@@ -1,4 +1,4 @@
-![elment-picker](https://github.com/user-attachments/assets/581e2edc-9f9c-4b35-9572-a21caedd38d0)
+![elment-picker](https://github.com/user-attachments/assets/d1424822-0e03-41c9-a9eb-baaa2cbafb0c)
 
 The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/infy-scroll/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
 
