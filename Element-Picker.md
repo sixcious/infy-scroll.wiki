@@ -1,3 +1,5 @@
+![elment-picker](https://github.com/user-attachments/assets/581e2edc-9f9c-4b35-9572-a21caedd38d0)
+
 The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/infy-scroll/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
 
 ## Saving Paths
@@ -14,8 +16,6 @@ While optional, to make the most out of using the EP, it's recommended to learn 
 Finding a path for the next link might prove to be tricky. The problem is that the next link's position generally "moves" around from page to page, so your path needs to be robust enough for it to work on *any* possible page, not just the current page you're on.
 
 Important: When finding the next link, you almost always want to be looking for `A` elements. If you click on a "link" and it isn't an `A` (perhaps it's an `SVG` or `SPAN`), try using the DOM Traversal Buttons to move up or down until you reach the `A`. If there simply isn't an `A`, the website may not be using links, but rather its own JavaScript code to navigate you to the next page, in which case you won't be able to generate a Next Link path. (In that case, you'll probably want to use the `Click Element` action instead.)
-
-<img src="https://raw.githubusercontent.com/sixcious/assets/main/wiki/pagination.png" width="600px" title="Pagination">
 
 #### Strategy 1 - Generate a path for the next link directly
 Your first strategy should be to click on what you first think is the next page's link. So, if you're on Page 1, and you click on a  `>` Link or a `Next` button, look closely at the Selector or XPath. If you see `nth-of-type(1-9)` or `nth-child(1-9)` (for Selector) or `[1-9]` (for XPath) anywhere in the last segment of the generated path, this will probably fail eventually, because the path is trying to use the hardcoded position of the link (for the current page), and the website is likely going to be moving that around as you go from page to page. If the website is using unique class names for the next link, the generated path should hopefully be robust enough to work on future pages.
