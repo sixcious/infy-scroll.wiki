@@ -1,4 +1,4 @@
-Infy can work offline and allow you to infinitely scroll through your own local files on your computer. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
+You can make the app work locally with your own files offline. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ## Setting Up Permissions
 
@@ -13,7 +13,8 @@ Infy can work offline and allow you to infinitely scroll through your own local 
 3. Check `Allow access to file URLs`
 
 #### Firefox
-There shouldn't be any steps required in Firefox.
+There shouldn't be any steps required in Firefox because Infy Scroll doesn't need to modify the URL to append pages. However, please note the following bug on Bugzilla:  
+https://bugzilla.mozilla.org/show_bug.cgi?id=1266960
 
 ## Appending a Directory
 It's possible to append an entire folder of files. First, you'll want to open up the first file into a tab in your browser.
