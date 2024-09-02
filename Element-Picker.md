@@ -1,7 +1,7 @@
 The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/infy-scroll/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
 
 ## Saving Paths
-Click the `Check Button` to save the Selector or XPath. Depending on your browser and version, the app may automatically re-open the UI Window for you with the path you saved. If it doesn't, just click on the Toolbar Icon again to see the path you saved. Finally, make any adjustments if needed, and click the `ACCEPT` Button to finalize your settings.
+Click the Check Button to save the Selector or XPath. Depending on your browser and version, the app may automatically re-open the UI Window for you with the path you saved. If it doesn't, just click on the Toolbar Icon again to see the path you saved. Finally, make any adjustments if needed, and click the ACCEPT Button to finalize your settings.
 
 ## Understanding Paths
 While optional, to make the most out of using the EP, it's recommended to learn how to construct paths manually. This way, you can edit the generated path to something that might work better across multiple pages. View the [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths) section to learn more.
@@ -25,7 +25,7 @@ Instead of trying to generate a path for the next link directly, try generating 
 
 Important: Before settling on the current page path, make sure you can go to the next link via the EP's `Next Element` DOM Traversal Button (otherwise you may not be on the right "level" and may need to go up or down a level using the buttons).
 
-We now have a path for the current page number. Now, when you go back to the UI, you'll want to modify the path as follows to point it to its sibling (the next link) like so:
+We now have a path for the current page number. However, you'll want to modify the path as follows to point it to its sibling (the next link) like so:
 - Selector: Add ` + a` to the end of the path. (Or add ` + * a` if the `a` might be on a lower level in the subtree.)
 - XPath: Add `/following-sibling::a` to the end of the path.
 
