@@ -39,7 +39,7 @@ If the element you want clicked is a simple "Load More" or "Show More" type butt
 
 If you're dealing with a series of elements in a Pagination style of "links," you'll want to employ the same strategy discussed in the Next Link section above.
 
-## How to find a Page Element using the EP
+## How to find a Page Element using the EP (Infy Scroll Only)
 A page element is the "part" of the page you want to see. For example, on Google Search, the page element is going to be the search result items located on the middle of the page.
 
 The goal here is to try to find the "nearest parent" of all the elements you want appended. Using the EP, you can try clicking around, and if you can click to highlight just all the elements (e.g. all the Google Search results on the page), you're done. One other strategy you can try is to just click on any of the elements (e.g. any individual Google Search result item) and then keep clicking the "Up" DOM Traversal Button in the EP's window. This will keep moving the parent up one level. Stop when you see that all the elements are highlighted.
