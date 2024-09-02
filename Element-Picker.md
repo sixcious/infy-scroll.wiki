@@ -2,15 +2,18 @@
 
 The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/infy-scroll/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
 
+## Basic Tips
+- You can zoom out via `CTRL -` to make the EP Window take up a smaller space on the page and zoom back in `CTRL 0` or `CTRL +` when done. You can also use this to gauge how big an element is if it's taking up more vertical space on your screen.
+- Have a favorite corner for the EP Window? The EP remembers the last-used corner you moved it to so it will always launch there. It will also remember if you minimized it or not.
+
 ## Saving Paths
 Click the Check Button to save the Selector or XPath. Depending on your browser and version, the app may automatically re-open the UI Window for you with the path you saved. If it doesn't, just click on the Toolbar Icon again. Finally, make any adjustments to the path if needed, and click the ACCEPT Button to finalize your settings.
 
 ## Understanding Paths
 While optional, to make the most out of using the EP, it's recommended to learn how to construct paths manually. This way, you can edit the generated path to something that might work better across multiple pages. View the [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths) section to learn more.
 
-## General Tips and Tricks
-- You can zoom out via `CTRL -` to make the EP Window take up a smaller space on the page and zoom back in `CTRL 0` or `CTRL +` when done. You can also use this to gauge how big an element is if it's taking up more vertical space on your screen.
-- Have a favorite corner for the EP Window? The EP remembers the last-used corner you moved it to so it will always launch there. It will also remember if you minimized it or not.
+## Traversing the DOM
+The Up, Down, Right, and Left Arrow Buttons allow you to target a nearby element that you may have trouble clicking on. Take note of the elements' tag names to help you decide which element you want to target.
 
 ## How to find a Next Link using the EP
 Finding a path for the next link might prove to be tricky. The problem is that the next link's position generally "moves" around from page to page, so your path needs to be robust enough for it to work on *any* possible page, not just the current page you're on.
