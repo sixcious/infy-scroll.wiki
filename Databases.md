@@ -1,6 +1,6 @@
 After you install Infy, it should automatically download the AutoPagerize (AP) and InfyScroll (IS) Databases, allowing it to work out of the box on thousands of websites.
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
+<img src="https://github.com/user-attachments/assets/af94e36a-c1ab-494c-9b16-ab1cc9dac449" height="100">
 
 _Tip: Whenever you visit a Database URL, you will always see a database icon appear in the top-right corner of the Popup UI Window as shown above. You can hover over the icon for more information or click on the icon to visit the Wedata.net site for it. You'll also see a Blacklist/Whitelist Button next to the Power Button that lets you blacklist or whitelist the Database URL in one click._
 
