@@ -2,7 +2,7 @@ Saving URLs lets you save your custom infinite-scroll settings for any of your f
 
 <img src="https://github.com/user-attachments/assets/ef93c0a9-71ea-4201-b6bd-e393e6ebda09" height="100">
 
-_Tip: Whenever you visit a Saved URL, you will always see a Star Icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
+_Tip: Whenever you visit a Saved URL, you will always see a star icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
 
 ## Adding Saves
 You can add new saves from two different places:
