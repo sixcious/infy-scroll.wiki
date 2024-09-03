@@ -2,7 +2,7 @@ Saving URLs lets you save your custom infinite-scroll settings for any of your f
 
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/d0d8a269-38f6-437b-a57c-c50c5863e05b" height="150">
 
-_Tip: Whenever you visit a Saved URL, you will always see a heart icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
+_Tip: Whenever you visit a Saved URL, you will always see a Star Icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
 
 ## Adding Saves
 You can add new saves from two different places:
@@ -11,7 +11,7 @@ You can add new saves from two different places:
 
 #### Adding Saves from the Popup UI Window
 1. Click the Toolbar Icon to bring up the Popup UI Window and adjust the Action and Append Mode settings to your preference
-2. Click the Heart Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Heart Button should now be filled in)
+2. Click the Star Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Star Button should now be filled in)
 3. Click the `ACCEPT` Button at the bottom to finalize the save
 
 <img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="500">
