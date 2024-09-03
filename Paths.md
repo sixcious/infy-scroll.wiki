@@ -2,11 +2,11 @@
 
 Paths are important because they let you tell the browser how to find an element on the page, such as a Next Link.
 
-To help you visualize the elements you are making paths for (and to help go along with the examples), it's recommended you use your browser's [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools) to see the rendered HTML and elements on the page.
+To help you visualize the elements you are making paths for (and to help go along with the examples), it's recommended you use your browser's [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools) to see the rendered HTML and elements on the page. You can also follow along by using the [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker).
 
 ## Path Types
 
-There are three different path types supported. The following list also includes the label abbreviations used in the UI Window (in parenthesis).
+There are three different path types supported. The following list also includes the label abbreviations sometimes used (in parenthesis).
 1. Selector (SE)
 2. XPath (XP)
 3. JS Paths (JS)
@@ -117,11 +117,6 @@ This is not common, but you may run into a situation where you want to append ce
 
 With XPath, you can do this using the `not()` function. Here's an example:
 - XPath: `//id('content')/*[not(self::div[contains(@class, 'ad')])]`
-
-## Generating Selector and XPath Expressions Automatically
-There's a couple of tools available that can do all the dirty work and generate those CSS Selector and XPath expressions. You can use the built-in Element Picker or use your Browser's DevTools:
-1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
-2. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
 
 ## XPath and Multiple Matches
 XPath can return multiple elements that match. For some actions like Click Element, the app's algorithm always internally picks the last match it finds. If you want it to pick the first one instead, you may need to add a `[1]` at the end of the expression. Here's an example:
