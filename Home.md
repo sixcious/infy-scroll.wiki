@@ -2,7 +2,7 @@ Welcome to the Infy Scroll Help Guide!
 
 ### Getting Started
 1. Setup the [Databases](https://github.com/sixcious/infy-scroll/wiki/Databases) and choose your preferred activation mode
-2. Learn how to [Save a few URLs](https://github.com/sixcious/infy-scroll/wiki/Saves)
+2. Learn how to [Save URLs](https://github.com/sixcious/infy-scroll/wiki/Saves)
 3. Learn about [Selectors and XPath](https://github.com/sixcious/infy-scroll/wiki/Paths)
 4. Learn how to fix [Missing Images or Blank Pages](https://github.com/sixcious/infy-scroll/wiki/Missing-Images-or-Blank-Pages)
 5. See how to make Infy work with [Complex Websites](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites)
