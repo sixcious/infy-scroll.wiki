@@ -1,4 +1,4 @@
-If you want Infy to work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
+If you want the app to work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ## Chrome
 1. Navigate your browser to `chrome://extensions`
