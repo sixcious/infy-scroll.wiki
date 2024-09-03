@@ -1,6 +1,7 @@
 Chrome for Android doesn't currently support extensions; however, other Android browsers like Kiwi, Firefox, and Edge Canary do support them!
 
-Important: Mobile support is still very much experimental. The UI may not look great and some features may not work correctly. Also, Edge Canary is a nightly build and is not recommended for stable use.
+#### Important Note
+Mobile support is still very much experimental. The UI may not look great and some features may not work correctly. Also, Edge Canary is a nightly build and is not recommended for stable use.
 
 #### Infy Scroll Note
 Some Database URLs may not work correctly on your device because the mobile version of the website is coded differently than the desktop version. This is notably the case with Google Search, so you'll want to configure Infy to work on some of these mobile websites manually.
