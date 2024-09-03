@@ -6,7 +6,8 @@ These are the four available Actions:
 2. Increment URL
 4. URL List
 
-Note: Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more details.
+###### Infy Scroll Note
+Actions are only compatible with certain append modes. See the [compatibility chart](https://github.com/sixcious/infy-scroll/wiki/Append-Modes#action-and-append-mode-compatibility) for more details.
 
 ## How to decide on which action to use?
 This depends on the website, as each site is designed differently.
