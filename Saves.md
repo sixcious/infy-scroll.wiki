@@ -14,8 +14,6 @@ You can add new saves from two different places:
 2. Click the Star Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Star Button should now be filled in)
 3. Click the `ACCEPT` Button at the bottom to finalize the save
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/779ee4d9-3f96-448d-a824-23a16f596265" height="500">
-
 _Note that you must click `YES` in the Save Dialog and then `ACCEPT` before closing the Popup UI Window_
 
 #### Adding Saves from the Options Screen
