@@ -1,6 +1,6 @@
 Chrome for Android doesn't currently support extensions; however, other Android browsers like Kiwi, Firefox, and Edge Canary do support them.
 
-#### Important Note
+**Important Note**  
 Mobile support is still very much experimental. The UI may not look great and some features may not work correctly.
 
 #### Infy Scroll Note
