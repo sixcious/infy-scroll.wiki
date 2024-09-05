@@ -1,6 +1,4 @@
-Increment dates and times in URLs by changing the `Base` to `Date Time` and providing a date format that is based on the selection!
-The "smallest" part of the date you selected will then be incremented.
-For example, if you selected a pattern like month/day/year, then day will be incremented by the interval.
+Increment dates and times in URLs by changing the `Base` to `Date Time` and providing a date format that is based on the selection. The smallest part of the date you selected will then be incremented. For example, if you selected a pattern like month/day/year, then the "day" part will be incremented by the interval.
 
 Important: Each part of the date needs to be separated by a non date-format character (like a `/` or a `-`, e.g. `2018/01/25`) or the format needs to contain only fixed-width date formats without any separators (e.g. `20180125`).
 
