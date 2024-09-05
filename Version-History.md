@@ -1,3 +1,29 @@
+## Version 8 Eightfinity Edition
+<b>Released on 09/01/2024</b>
+
+###### Major Changes
+- Update to Manifest V3
+- New Version numbering system (0.8 > 8)
+- New Lit framework to integrate Web Components and allow for faster development
+- New Floating UI tooltips
+- New Mobile UI improvements
+- New Custom Styles (CSS) support (Scripts and Styles)
+- New Auto-scroll Page option (Scripts and Styles)
+- New Check for Duplicates option (Scripts and Styles)
+- New Context Menu shortcuts (Options)
+- New Multi-Language support (Options) [Experimental]
+- New Auto append shortcut command (Appends 10 pages automatically)
+- New Generic URL Blacklist option for a more stable experience
+- New Database Dialog in the UI Window when clicking on the database icon
+- Updating page filters/sort orders on Page 1 will now take effect for appended pages in AJAX Iframe, and Element Iframe append modes by adding `"clickListener": true` to a Save item and in AJAX Native (by appending the AJAX script as late possible),
+
+###### Minor Changes
+- New star icon for Saves and heart icon for Special
+- Replaced items.scrollBehavior option `auto` with `instant`
+- New `initDelay` property to delay initialization on some problematic websites that replace their content on page load
+- Fixed MDCSelect:change event from firing twice
+- JS paths now work on page 2 and up when the path is pointing to an element inside an iframe
+
 ## Version 0.8 Eightfinity Edition
 <b>Released on 05/25/2023</b>
 - New AJAX Append Mode [Iframe and Native] (Experimental)
@@ -216,4 +242,4 @@
 
 ## Version 0.1
 <b>Released on 08/01/2020</b>
-- First release after 5 years of development (Project start date was July 2015)
+- First release after 5 years of development (July 2015)
