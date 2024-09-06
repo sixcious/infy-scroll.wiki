@@ -1,4 +1,4 @@
-Bases are the "types" of numbers we can increment. Think of them like different alphabets. You can increment all sorts of bases, even your own made-up custom ones!
+Bases are the "types" of numbers we can increment. Think of them like different alphabets. You can increment all sorts of bases, even your own made-up custom ones.
 
 ## Common Bases
 - 2 Binary - 0s and 1s
