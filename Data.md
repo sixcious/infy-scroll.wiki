@@ -23,7 +23,7 @@ If you're restoring data, select, copy, and paste the entire contents of the bac
 You can change where the backup is saved by clicking the Download Settings button or by going to the download settings in your browser's settings page.
 
 ## Reset Data
-If you made a mistake in setting some settings or the app's data seems to be corrupted, you can reset you entire data cleanly. This will be a two-step process that brings up a dialog that will you allow to confirm or deny the reset. If applicable, Saves will not be reset, and neither will your Stats.
+If you made a mistake in setting some settings or the app's data seems to be corrupted, you can reset you entire data cleanly. This will be a two-step process that brings up a dialog that will you allow to confirm or deny the reset. If applicable, Saves will not be reset, and neither will your Stats, so this is a relatively safe operation to perform when needed.
 
 ## FAQ
 Q: Can I backup/restore data between different browsers (e.g. Edge to Chrome)?
