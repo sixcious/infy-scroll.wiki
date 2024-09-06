@@ -1,4 +1,4 @@
-Multi lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)! Select the part as normal and optionally adjust the interval or base, then click the Multi `+++` button near Selection. Repeat for each additional part, then click `ACCEPT`. You'll then see a new set of color-coded Increment Decrement buttons allowing you to increment just that one part or simultaneously increment all parts.
+Multi Incrementing lets you increment up to 3 parts of the URL individually, simultaneously, or in ranges. You can even increment the same selection in multiple ways (for example, different intervals)! Select the part as normal and optionally adjust the interval or base, then click the Multi `+++` button near Selection. Repeat for each additional part, then click `ACCEPT`. You'll then see a new set of color-coded Increment Decrement buttons allowing you to increment just that one part or simultaneously increment all parts.
 
 Note: You can always reset the multi parts by just clicking on the `+++` button again (after three parts have been selected).
 
