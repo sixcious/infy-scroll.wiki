@@ -27,12 +27,12 @@ Say you have defined a 5-character custom `Alphabet` of `aB!9?`. This is how it 
     ?a ?B ?! ?9 ??
     
 
-#### Custom Base Examples
+**Custom Base Examples**  
 Here are some common custom bases you can copy/paste into the `Alphabet` input:
 
 - Base 62 `0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
 - Base 64 (A) `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
 - Base 64 (B) `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
 
-###### Base 64 Note
+**Base 64 Note**  
 There are two versions of Base 64 noted here. Version `A` is the Standard Non-URL Friendly +/ Version Without = Padding. Version `B` is the Modified URL Friendly -_ Version Without = Padding.
