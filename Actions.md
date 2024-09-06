@@ -52,7 +52,7 @@ If the website you're dealing with doesn't have a next link or incrementable URL
 1. Some websites have an annoying `Load More Button`, and the app can click that button for you.
 2. The website is an AJAX site and you will need it to click a `Next` button.
 
-You'll need to provide the path for the button the same way you did for finding the next link.
+You'll need to provide the path for the click element the same way you did for finding the next link.
 
 ## Increment URL
 If the URL has a number or something that can be incremented like a `page=1`, you can try using this action. Incrementing a URL is fairly straightforward: simply select the part of the URL you want incremented (e.g. the `1` in the above example), and the app will increment it based on the settings you set. The `Base Type` should be `Default` (or `Base 10`) for most numbers, however the app can increment all sorts of things, from Dates to Roman Numerals and even Custom Alphabets you define.
