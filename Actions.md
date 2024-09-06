@@ -17,7 +17,7 @@ For example, many websites feature a link to the next page, so you'll probably w
 These four actions will cover practically every possible use-case you might run into.
 
 ## Actions and Paths
-Actions like Next Link and Click Element rely on a path to the link or element. You have two tools available to you for generating the path.
+Actions like Next Link and Click Element rely on a path to the link or element. You have two tools available to you for generating the path:
 1. [Element Picker](https://github.com/sixcious/infy-scroll/wiki/Element-Picker)
 2. [DevTools](https://github.com/sixcious/infy-scroll/wiki/DevTools)
 
