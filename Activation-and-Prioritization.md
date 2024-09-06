@@ -3,10 +3,10 @@ Infy Scroll can activate itself in a variety of ways because it supports multipl
 ## Activation Indication
 When you click on the toolbar icon, the UI Window will open, and if Infy has already activated itself, it will open in a minimal view as shown below. In the top-right corner, an icon indicates how it activated:
 
-1. A heart icon indicates that it's from one of your saves
+1. A star icon indicates that it's from one of your saves
 2. A database icon indicates that it's from one of the databases
 
-<img src="https://github.com/sixcious/infy-scroll/assets/1027814/6ca37c9a-d61f-490d-9795-ff7ed49dbe7c" height="150">
+<img src="https://github.com/user-attachments/assets/af94e36a-c1ab-494c-9b16-ab1cc9dac449" height="100">
 
 _This example shows that Infy activated itself from a Database URL_  
 
