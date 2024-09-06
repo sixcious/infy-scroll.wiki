@@ -25,7 +25,7 @@ Actions like Next Link and Click Element rely on a path to the link or element. 
 Many pages have a link that take you to the next page.
 
 #### Automatically Finding the Next Link
-The app will automatically try to find the next link using its algorithm, so you may not need to configure anything. The algorithm first attempts to use the `Next Link Path` (Selector or XPath). The default Selector path `[rel='next']` works on many websites. If it can't find a link using the path, it then tries using the `Next Keywords` (found in the Options Page) to parse the entire page for a link that has one of those keywords. You can edit the path in the UI Window and the app will re-try to find the next link automatically, giving you total control.
+The app will automatically try to find the next link using its algorithm, so you may not need to configure anything. The algorithm first attempts to use the `Next Link Path` (Selector or XPath). The default Selector path `[rel='next']` works on many websites. If it can't find a link using the path, it then tries using the `Next Link Keywords` (found in the Options Page) to parse the entire page for a link that has one of those keywords. You can edit the path in the UI Window and the app will re-try to find the next link automatically, giving you total control.
 
 **Important Note About Next Links**  
 You should also make sure there actually *is* a link on the page. Some websites are actually AJAX sites or Single-page Applications that use AJAX techniques, not links. You'll need to inspect the page using DevTools to verify there's a link. For example, you may be on a [Complex Website](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites), which requires the Click Element action instead.
