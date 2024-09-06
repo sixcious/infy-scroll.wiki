@@ -26,7 +26,7 @@ You can change where the backup is saved by clicking the Download Settings butto
 If you made a mistake in setting some settings or the app's data seems to be corrupted, you can reset you entire data cleanly. This will be a two-step process that brings up a dialog that will you allow to confirm or deny the reset. If applicable, Saves will not be reset, and neither will your Stats, so this is a relatively safe operation to perform when needed.
 
 ## FAQ
-Q: Can I backup/restore data between different browsers (e.g. Edge to Chrome)?
+Q: Can I backup/restore data between different browsers (e.g. Firefox to Chrome)?
 
 Yes
 
@@ -34,6 +34,6 @@ Q: Can I restore an older version's data into a newer version (e.g. Version 1 to
 
 Yes
 
-Q: Can I do a combination of the above two questions (e.g. Edge 1 to Chrome 2)?
+Q: Can I do a combination of the above two questions (e.g. Firefox 1 to Chrome 2)?
 
 Yes
