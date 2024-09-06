@@ -12,7 +12,7 @@ Bases are the "types" of numbers we can increment. Think of them like different 
 For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
 
 ## Custom Bases
-Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
+Change the `Base Type` to `Custom Base` and instantly define a custom alphabet to increment.
 The alphabet can contain special characters, including !@#$%^&*()_+=-.
 You can even use normal alphabets and just exclude certain letters.
 The order of characters in the alphabet matters; also the first character is treated like "0" in our decimal number system.
