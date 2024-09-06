@@ -43,7 +43,7 @@ For example, say it found the next link using the path initially (on page 1), an
 
 After spending several hours testing several websites, I found this strategy to hit that "just right" Goldilocks approach and keep it from being too aggressive.
 
-##### Overriding The Algorithm
+**Overriding The Algorithm**  
 That said, you can always override this and have it always fall back on Keywords no matter what. You can do this by manually going into the UI Window, entering Setup, and checking the `Look for links using keywords if the path fails` checkbox.
 
 ## Click Element
