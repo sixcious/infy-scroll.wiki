@@ -16,4 +16,4 @@ You can adjust the `Shuffle Amount` in the Shuffle URLs Dialog to set a max uppe
 ## Shuffle and Auto
 You can enable Shuffling with `AUTO` toggled on as well, but note that Shuffle only works when using the `Increment URL` Action (i.e. you can't shuffle next links). In Auto mode, the Shuffle Amount value is not used since it is simply the Auto `Times` value you set (see the above Auto example).
 
-If appliable, you can also turn on `Auto Slideshow` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
+If applicable, you can also turn on `Auto Slideshow` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
