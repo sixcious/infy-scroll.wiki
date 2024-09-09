@@ -99,7 +99,7 @@ From simplest to complex:
 3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll.
 
 ## Custom Styles
-Need to inject your own custom stylesheet on the page? Use the Scripts and Styles Dialog and check the Custom Style/CSS checkbox. Input the custom style you want to apply to the page and Infy will append it for you. You can save the URL and Infy will remember to append each time you visit the page (assuming the action and append mode settings are still valid).
+Need to inject your own custom stylesheet on the page? Use the Scripts and Styles Dialog and check the Custom Style/CSS checkbox. Input the custom style you want to apply to the page and Infy will append it for you. You can save the URL and Infy will remember to append it each time you visit the page (assuming the action and append mode settings are still valid).
 
 Alternatively, you can:
 1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written for that site.
