@@ -2,7 +2,7 @@ After you install Infy, it should automatically download the AutoPagerize (AP) a
 
 <img src="https://github.com/user-attachments/assets/af94e36a-c1ab-494c-9b16-ab1cc9dac449" height="100">
 
-_Tip: Whenever you visit a Database URL, you will always see a database icon appear in the top-right corner of the Popup UI Window as shown above. You can hover over the icon for more information or click on the icon to visit the Wedata.net site for it. You'll also see a Blacklist/Whitelist Button next to the Power Button that lets you blacklist or whitelist the Database URL in one click._
+_Tip: Whenever you visit a Database URL, if you click the toolbar icon to open the UI Window, you will always see a database icon appear in the top-right corner as shown above. You can hover over or click the database icon to view more information. You'll also see a Blacklist/Whitelist Button next to the Power Button that lets you blacklist or whitelist the Database URL in one click._
 
 ## About Databases
 The databases are a user-curated list of URLs with the settings needed for Infy Scroll to provide infinite scrolling on each website. Each website is different, and a database is what allows AutoPagerize extensions and Infy to work automatically on lots of websites. Under Infy's Database Options section, you can view the database items themselves, check their stats, and see the last time they were updated/downloaded. You can also manually update/download them at any time or even delete them from your storage space if you prefer not to use them.
