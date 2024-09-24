@@ -114,7 +114,7 @@ Because the scripts are hardcoded though, an update will be required if the webs
 Unfortunately, due to the new Manifest V3 restrictions, Infy can no longer append each page's scripts and styles. However, there's a great workaround: you can change the append mode to Iframe or Element Iframe (Trim) and the scripts and styles will be appended inside an iframe. This will actually work better as the scripts and styles will run in an isolated frame for each page and not affect the top-level document. Also, if the website doesn't support iframes, try using [Xframey](https://github.com/sixcious/xframey) or a similar app/extension.
 
 ## Overriding UI Styling
-It's possible to override some of the custom UI elements that Infy appends. Because these elements use inline CSS that is reset with `all: initial` and then hardened with `!important`, you'll want to use a custom script instead of a custom stylesheet. For example, if you have the Page Overlay option enabled (OPTIONS > SCROLL), you could override its styling and produce a transparent background effect with the below script.
+It's possible to override some of the custom UI elements that Infy appends. Because these elements use inline CSS that is reset with `all: initial` and then hardened with `!important`, you'll want to use a custom script instead of a custom stylesheet. For example, if you have the Page Overlay option enabled (OPTIONS > SCROLL), you could override its styling and lower its opacity (making it more transparent) with the below script.
 
 This example script can be added into a userscript manager like Violentmonkey.
 1. It first adds an event listener to listen for when Infy Scroll has activated itself (turned itself "ON")
@@ -129,8 +129,8 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
       if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
         const overlay = mutation.target?.querySelector("#infy-scroll-overlay");
         if (overlay) {
-          // Do your style modifications, e.g. make the overlay have a transparent background:
-          document.querySelectorAll("#infy-scroll-overlay, #infy-scroll-overlay > span").forEach(el => el.style.background = "rgba(0,0,0,0)");
+          // Do your style modifications, e.g. make the overlay have an opacity of 0.5:
+          overlay.style.setProperty("opacity", "0.5", "important");
           observer.disconnect();
         }
       }
