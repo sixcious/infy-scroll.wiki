@@ -24,7 +24,7 @@ Supported Events:
 This event may be the most useful of the three, as it gives you access to the actual node that was appended.
 
 Example:
-````
+````js
 document.addEventListener("AutoPagerize_DOMNodeInserted", function (event) {
   const node = event.target;
   const detail = event.detail;
@@ -39,7 +39,7 @@ document.addEventListener("AutoPagerize_DOMNodeInserted", function (event) {
 This event is useful if you want to write a script that does something special when all the nodes have been appended to the page, but you won't have direct access to the individual nodes unless you can query for them specifically.
 
 Example:
-````
+````js
 document.addEventListener("GM_AutoPagerizeNextPageLoaded", function (event) {
   console.log("GM_AutoPagerizeNextPageLoaded - A new page has been appended.");
   // Do something with the nodes, e.g. remove a class or modify their opacity (for demonstration purposes)
@@ -54,7 +54,7 @@ document.addEventListener("GM_AutoPagerizeNextPageLoaded", function (event) {
 This event triggers whenever Infy simply turns itself `ON`, in case you need to execute a custom script for that type of situation. For example, you could use this event to do one-time initialization work, such as appending a custom stylesheet that will apply to the top-level document and all the appended pages (assuming they aren't in iframes).
 
 Example:
-````
+````js
 document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
   console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
   // Append a stylesheet to the document, e.g. add pink borders to the imgs and hide the footer!:
@@ -69,7 +69,7 @@ Instead of listening for custom events to be triggered by Infy, you can execute 
 
 This is a bit of a generic and rough example, but here's an outline to start with:
 
-```
+```js
 // 1. Create the callback function the MutationObserver will call
 function callback(mutations, observer) {
   for (const mutation of mutations) {
@@ -112,3 +112,30 @@ Because the scripts are hardcoded though, an update will be required if the webs
 
 ## Appending Each Page's Scripts and Styles
 Unfortunately, due to the new Manifest V3 restrictions, Infy can no longer append each page's scripts and styles. However, there's a great workaround: you can change the append mode to Iframe or Element Iframe (Trim) and the scripts and styles will be appended inside an iframe. This will actually work better as the scripts and styles will run in an isolated frame for each page and not affect the top-level document. Also, if the website doesn't support iframes, try using [Xframey](https://github.com/sixcious/xframey) or a similar app/extension.
+
+## Overriding UI Styling
+It's possible to override some of the custom UI elements that Infy appends. Because these elements use inline CSS that is reset with `all: initial` and then hardened with `!important`, you'll want to use a custom script instead of a custom stylesheet. For example, if you have the Page Overlay option enabled (OPTIONS > SCROLL), you could override its styling and produce a transparent background effect with the below script.
+
+This example script can be added into a userscript manager like Violentmonkey.
+1. It first adds an event listener to listen for when Infy Scroll has activated itself (turned itself "ON")
+2. It then adds a mutation observer to listen for when the overlay has been added, then does the style modifications, and then disconnects the observer so it doesn't trigger on any further DOM mutations
+
+Remember to enable the `Trigger custom events so that external custom scripts can be enabled` checkbox (OPTIONS > EXTRA).
+
+````js
+document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
+  const observer = new MutationObserver((mutations, observer) => {
+    for (const mutation of mutations) {
+      if (mutation.type === "childList" && mutation.addedNodes.length > 0) {
+        const overlay = mutation.target?.querySelector("#infy-scroll-overlay");
+        if (overlay) {
+          // Do your style modifications, e.g. make the overlay have a transparent background:
+          document.querySelectorAll("#infy-scroll-overlay, #infy-scroll-overlay > span").forEach(el => el.style.background = "rgba(0,0,0,0)");
+          observer.disconnect();
+        }
+      }
+    }
+  });
+  observer.observe(document.body, { childList: true });
+}, false);
+````
