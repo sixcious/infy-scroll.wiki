@@ -97,10 +97,12 @@ First, make sure you are using the AJAX Iframe append mode. Then, open the Scrip
 
 Currently, Infy only supports scripts that can click elements and the paths must be CSS Selectors (XPath is not allowed here). So each line in the Puppeteer script must look something like this:
 
-`await page.click("<selector>");`
+````javascript
+await page.click("<selector>");
+````
 
 Here's an example script for the above example website that clicks on its reviews accordion and then clicks a button opened by the accordion that opens the reviews in a dialog (a more complex case).
-````
+````javascript
 await page.click("[data-test='reviewsAccordionClick'] > summary");
 await page.click("button[data-test='more-reviews']");
 ````
