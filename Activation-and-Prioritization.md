@@ -47,7 +47,7 @@ When possible, Saves use the same keys as Database items. For example, `nextLink
 
 Example of a Database item:
 
-````
+````json
 {
   "database_resource_url": "http://wedata.net/databases/AutoPagerize",
   "name": "My Database Item",
@@ -65,7 +65,7 @@ Example of a Database item:
 
 Here's an example of a Save:
 
-````
+````json
 {
   "id": 1,
   "name": "My Save",
