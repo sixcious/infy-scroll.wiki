@@ -83,7 +83,7 @@ Saves are stored as an array `[]` of objects `{}` in JSON format.
 
 Here's an example of a save:
 
-````
+````json
 {
   "id": 1,
   "action": "next",
