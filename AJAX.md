@@ -24,7 +24,7 @@ You'll need to provide a path to the Click Element as you would normally for the
 This is the default AJAX mode because it's the most stable and safest. This appends a hidden iframe on the page that continually clicks the next button and imports the elements to the page. It also scrolls the iframe very carefully to ensure that all images/media have lazily loaded before being imported to the page. You can observe what's **really** going on by going to Options > Extra and checking the `Enable Debug Mode` checkbox, then visiting the Example URL. You'll notice there's another page on the page you're on (this is the iframe) and it's doing a lot of strange things like scrolling itself continuously.
 
 #### AJAX Iframe Example (Pixiv)
-````
+````json
 {
   "action": "click",
   "append": "ajax",
@@ -60,7 +60,7 @@ Typically, the workflow goes like this:
 Native uses a unique approach by disabling the site from doing 2 and 3; specifically, it tries to prevent the site from removing any elements and from scrolling you back to the top (while still allowing the site to append the next page's elements each time the next button is clicked).
 
 #### AJAX Native Example (Pixiv)
-````
+````json
 {
   "action": "click",
   "append": "ajax",
@@ -96,12 +96,13 @@ https://www.pixiv.net/ajax/search/illustrations/オリジナル?word=オリジ�
 ````
 
 And we can see that Pixiv's server responds with a JSON object that looks something like this:
-````
+````json
 {
   "error": false,
   "body": {
     "illust": {
-      "data": [
-        ...
+      "data": ["..."]
+    }
+  }
 }
 ````
