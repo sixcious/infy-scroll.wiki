@@ -12,14 +12,13 @@ Instructions:
 
 The debug data should look something like below, but with about ~150 more lines: 
 
-```
+```json
 {
   "enabled": true,
   "scrollEnabled": true,
   "multiEnabled": false,
   "via": "items",
-  "tabId": 1,
-  ....
+  "tabId": 1
 }
 ```
 
