@@ -65,7 +65,7 @@ document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
 ````
 
 ### MutationObserver
-Instead of listening for custom events to be triggered by Infy, you can execute custom JavaScript code via the [MutationObserver](https://developer.mozilla.org/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the page (e.g. even if it's the website - not just Infy - that appends an element). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
+Instead of listening for custom events to be triggered by Infy, you can simply listen for *any* mutation on the page via the [MutationObserver](https://developer.mozilla.org/docs/Web/API/MutationObserver) API. This is a bit more crude because it will trigger every time a node is added to the page (i.e. even if it's the website - not just Infy - that appends a node). To mitigate this, you could check that the node is the one you want before doing anything with it (for example, checking the node is an `img` or has a specific class name you're targeting).
 
 This is a bit of a generic and rough example, but here's an outline to start with:
 
@@ -91,19 +91,16 @@ observer.observe(document.body, { childList: true, subtree: true });
 ```
 
 ## Executing Custom Scripts
-Since "built-in" scripts are not currently possible, you'll need to write your custom scripts outside of Infy Scroll. There's three ways to do this:
+Since Infy isn't allowed to append custom scripts, the best way to execute a script is to add it as new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). You'll just need to give it the URL pattern you want it to activate on.
 
-From simplest to complex:
-1. Paste the script in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code.
-2. Add a new userscript via a Userscript Manager extension like [Violentmonkey](https://github.com/violentmonkey/violentmonkey). (You'll need to give it the URL pattern you want it to activate on.)
-3. Write your own extension. You can develop a local/unpublished extension by enabling your Browser's `Developer Mode` and then have it load alongside Infy Scroll.
+You can also paste the code in your browser's console (`Right Click > Inspect` or `Ctrl+Shift+J`). This won't persist when you refresh the page but is a quick way to test your code.
 
 ## Custom Styles
 Need to inject your own custom stylesheet on the page? Use the Scripts and Styles Dialog and check the Custom Style/CSS checkbox. Input the custom style you want to apply to the page and Infy will append it for you. You can save the URL and Infy will remember to append it each time you visit the page (assuming the action and append mode settings are still valid).
 
-Alternatively, you can:
-1. Use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus). You can use a Userstyle Manager to write your own site-specific custom styles or even use custom styles others have written for that site.
-2. Append your own `style` element programmatically by following the example for the [GM_AutoPagerizeLoaded Custom Event](https://github.com/sixcious/infy-scroll/wiki/Scripts-and-Styles#gm_autopagerizeloaded).
+Alternatively, you can also use a Userstyle Manager extension like [Stylus](https://github.com/openstyles/stylus) to write your own site-specific custom styles or even use custom styles others have written for that site.
+
+Important: If the styling you want to inject needs to override inline CSS that is hardened with `!important`, you'll want to programmatically override the styling by following the [Overriding UI Styling](https://github.com/sixcious/infy-scroll/wiki/Scripts-and-Styles#overriding-ui-styling) example.
 
 ## Infy's Custom Scripts
 For some popular websites, Infy has its own custom scripts built into it that will fix the images so you don't have to yourself. For example, there are two scripts already included just for Google Search and Microsoft Bing Search that will try to fix missing image thumbnails in the appended search results.
