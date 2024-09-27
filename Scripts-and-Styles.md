@@ -56,7 +56,7 @@ This event triggers whenever Infy simply turns itself `ON`, in case you need to 
 Example:
 ````js
 document.addEventListener("GM_AutoPagerizeLoaded", function (event) {
-  console.log("GM_AutoPagerizeLoaded - The extension is now \"ON.\"");
+  console.log("GM_AutoPagerizeLoaded - Infy Scroll is now \"ON.\"");
   // Append a stylesheet to the document, e.g. add pink borders to the imgs and hide the footer!:
   const style = document.createElement("style");
   style.textContent = "img { border: 8px solid pink !important; } footer { display: none !important; }";
