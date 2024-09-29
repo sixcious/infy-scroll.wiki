@@ -20,6 +20,8 @@ Supported Events:
 2. GM_AutoPagerizeNextPageLoaded
 3. GM_AutoPagerizeLoaded
 
+**Important**: In the future, Infy Scroll may no longer support AutoPagerize event names and may switch over to using event names named after itself.
+
 #### AutoPagerize_DOMNodeInserted
 This event may be the most useful of the three, as it gives you access to the actual node that was appended.
 
