@@ -77,7 +77,7 @@ function callback(mutations, observer) {
       const node = mutation.target;
       // Do something with this node and/or its child nodes e.g. change the opacity
       node.querySelectorAll("img").forEach(img => {
-        img.style.opacity = "0.5";
+        img.style.setProperty("opacity", "0.5", "important");
       });
     }
   }
