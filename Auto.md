@@ -1,17 +1,26 @@
 To start an AUTO session, you can toggle on the `AUTO Switch` in the bottom-left area of the UI Window, set the Auto Settings, and then click the `ACCEPT Button`.
 
+Infy Scroll Only: You can also quickly enable an AUTO appending session by using the `Auto append ten pages` Keyboard or Context menu shortcut.
+
 ## Auto Settings
 
 #### Times
-`Times` is the number of times you want to perform the action. 
+`Times` is the number of times you want to perform the action.
 
 #### Seconds
-`Seconds` refers to how long it will wait on the page before appending the next page. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere between `2` and `5` is a good starting point for most websites.
+`Seconds` refers to how long it will wait on the page before performing the action again. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere around `5` is a good starting point for most websites to avoid getting IP banned.
 
-You can also enable the `Auto Repeat/Slideshow` checkbox and scroll down to each page automatically and repeat from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
+#### Slideshow
+You can also enable the `Auto Slideshow` checkbox and scroll down to each page automatically and repeat from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
 
-If `Show times left` is checked, the extension's icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
-Note that when Auto is enabled, you will not see error skipping or other action icon feedback badges (if you have `Debug Mode` enabled in the Options).
+#### Show Times Left
+If `Show times left` is checked, the toolbar icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
+
+#### Show Button
+If you want to have an Auto Pause/Resume Button appear on the page, check this option.
+
+#### Unlocked Auto Settings
+It's possible to set the Times to a higher value than the maximum or the Seconds to a lower value than the minimum, but you must have Special Mode enabled (Heart Button).
 
 ## Pausing/Resuming Auto
 
@@ -29,9 +38,9 @@ You can stop Auto by:
 3. Enter the Turn On/Off Shortcut command (if set)
 4. Select the Turn On/Off context menu item (if enabled)
 
-## Saved Settings
+## Saving Auto Settings
 
-The Auto settings you set (for example, the AUTO Switch itself being on and `Times` and `Seconds` values) will be saved and will be set up again for you the next time you open the UI Window. However, for your protection, Saves and Database URLs will never auto-activate with AUTO turned on by default the next time you visit the URL.
+The Auto settings you set (for example, the AUTO Switch itself being on and `Times` and `Seconds` values) will be saved and will be set up again for you the next time you open the UI Window. However, for your protection, the app will never auto-activate with AUTO turned on by default the next time you visit a URL; you must manually open the UI Window and click the ACCEPT Button to re-enable AUTO.
 
 ## Tab Inactivity - Not Auto Appending Pages (Infy Scroll Only)
 
