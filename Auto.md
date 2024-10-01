@@ -29,8 +29,8 @@ It's possible to set the Times to a higher value than the maximum or the Seconds
 You can pause or resume Auto in a variety of ways:
 1. Click the `orange pause/play` button in the UI Window
 2. Click the `orange pause/play` button on the web page itself (if the option is set)
-3. Enter the Auto Shortcut command (if set)
-4. Select the Auto context menu item (if enabled)
+3. Enter the Pause Auto Shortcut command (if set)
+4. Select the Pause Auto context menu item (if enabled)
 
 ## Stopping Auto
 
