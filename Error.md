@@ -8,7 +8,7 @@ This can be caused by a variety of issues, here are some possible reasons and so
 3. As a last resort, you can try uninstalling and reinstalling it again, although this will clear and reset your entire data.
 
 ### Report an Issue
-If none of these solutions work, you can also [open an issue](https://github.com/sixcious/infy-scroll/issues) I'll reply to you with a fix as soon as I can.
+If none of these solutions work, you can also [open an issue](https://github.com/sixcious/infy-scroll/issues) I'll reply to you as soon as I can.
 
 ### Storage Data Fix
 To fix storage or data issues, you can try reseting your data normally:
