@@ -9,7 +9,7 @@ If you're seeing this page, you might have run into an error with the app. Here 
 | E3T | [Couldn't query for this tab](#e3t-couldnt-query-for-this-tab) |
 | E4S | [The content script couldn't load](#e4s-the-content-script-couldnt-load) |
 | E5P | [This is a protected page](#e5p-this-is-a-protected-page) |
-| E0X | [An exception was encountered](#e5x-an-exception-was-encountered) |
+| E0X | [An exception was encountered](#e0x-an-exception-was-encountered) |
 
 ### E1C The chrome object is undefined
 This error indicates that the browser base object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
