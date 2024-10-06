@@ -61,7 +61,7 @@ This error is the most common error you'll see. It occurs whenever you try invok
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](#report-an-issue).
 
 ### Report an issue
-You can always [report an issue](wiki/Home#report-an-issue) and I'll reply to you as soon as I can.
+You can always [report an issue](Home#report-an-issue) and I'll reply to you as soon as I can.
 
 ### Last resort option
 As a last resort, you can try uninstalling and reinstalling it again, although this will clear and reset your entire data.
