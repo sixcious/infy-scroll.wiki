@@ -2,13 +2,15 @@
 
 If you're seeing this page, you might have run into an error with the app. As a last resort, you can try uninstalling and reinstalling it again, although this will clear and reset your entire data.
 
-There are three possible types of errors:
+Here are the following types of error codes with links to solutions on how to fix them:
 
 | Code | Error | Solution |
 | ---- | ----- | -------- |
-| E1C | chrome is undefined | [Solution](#chrome-is-undefined) |
-| E2I | Your storage items is undefined | [Solution](#your-storage-items-is-missing) |
-| E3X | An exception was encountered | [Solution](#exception-encountered) |
+| E1C | The chrome object is undefined | [Solution](#chrome-is-undefined) |
+| E2I | Your storage items are missing | [Solution](#your-storage-items-is-missing) |
+| E3T | Couldn't query for this tab | [Solution](#) |
+| E4S | The content script couldn't load | [Solution](#) |
+| E5X | An exception was encountered | [Solution](#exception-encountered) |
 
 ### Chrome is undefined
 The Browser base object, `chrome`, is undefined 
