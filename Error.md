@@ -52,7 +52,17 @@ As a last resort, you can try uninstalling and re-installing it again although t
 This error is unlikely to ever occur. The app needs to query the tab to see the URL you are currently on and if this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
 
 ### E4S The content script couldn't load
-This error indicates the content script could not be injected on the page. It is possible that the page is a protected page and it does not have permission to work on this page. If you feel like the app should be working on the page, please [report an issue](Home#report-an-issue).
+This error indicates the content script could not be injected on the page.
+
+This can be caused by a variety of issues:
+1. This usually means you just need to wait a few more seconds for this page to finish loading, as the content script isn't injected until the page is idle.
+2. In very rare situations, the browser may not have injected the content script correctly and you may just need to refresh this page again.
+3. The extension no longer has its \"Site Access\" set to \"On all sites\"; please check your Browser's Extension Settings Page (in Chrome: `chrome://extensions`) by clicking the **Manage Button**.
+3. You might have another extension that is interfering with it; please try disabling all your other extensions to see if the issue persists. Also, try disabling and re-enabling it.
+4. It might not have permission to work on this page (for example, protected browser pages).
+5. The data may be corrupted and may ou just need to reset the app's data (OPTIONS > DATA).
+
+If none of these solutions work, please [report an issue](Home#report-an-issue).
 
 ### E5P This is a protected page
 This error is the most common error you'll see. It occurs whenever you try invoking the toolbar icon on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. For example, this can also include pages like your browser's web stores (e.g. the Chrome Web Store or AMO). If you feel like the app should be working on the page, please [report an issue](Home#report-an-issue).
