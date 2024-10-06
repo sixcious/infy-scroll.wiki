@@ -60,5 +60,5 @@ This error is the most common error you'll see. It occurs whenever you try invok
 ### E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
 
-### Last resort fix
+### Last resort solution
 As a last resort, you can try uninstalling and reinstalling it again, although this will clear and reset your entire data.
