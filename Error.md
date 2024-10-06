@@ -7,7 +7,7 @@ Here are the following types of error codes with links to solutions on how to fi
 | Code | Error | Solution |
 | ---- | ----- | -------- |
 | E1C | The chrome object is undefined | [Solution](#e1c-the-chrome-object-is-undefined) |
-| E2I | Your storage items are missing | [Solution](#e2i-your-storage-items-is-missing) |
+| E2I | Your storage items are missing | [Solution](#e2i-your-storage-items-are-missing) |
 | E3T | Couldn't query for this tab | [Solution](#e3t-couldnt-query-for-this-tab) |
 | E4S | The content script couldn't load | [Solution](#e4s-the-content-script-couldnt-load) |
 | E5X | An exception was encountered | [Solution](#e5x-an-exception-was-encountered) |
