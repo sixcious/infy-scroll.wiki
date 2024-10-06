@@ -1,13 +1,15 @@
-**Sorry for the inconvenience.** If you're seeing this page, you might have run into an error with the app. Here are the following types of error codes with links to solutions on how to fix them:
+**Sorry for the inconvenience.**
 
-| Code | Error | Solution |
-| ---- | ----- | -------- |
-| E1C | The chrome object is undefined | [Solution](#e1c-the-chrome-object-is-undefined) |
-| E2I | Your storage items are missing | [Solution](#e2i-your-storage-items-are-missing) |
-| E3T | Couldn't query for this tab | [Solution](#e3t-couldnt-query-for-this-tab) |
-| E4S | The content script couldn't load | [Solution](#e4s-the-content-script-couldnt-load) |
-| E5P | This is a protected page | [Solution](#e5p-this-is-a-protected-page) |
-| E0X | An exception was encountered | [Solution](#e5x-an-exception-was-encountered) |
+If you're seeing this page, you might have run into an error with the app. Here are the following types of error codes with links to more details about them.
+
+| Code | Error |
+| ---- | ----- |
+| E1C | [The chrome object is undefined](#e1c-the-chrome-object-is-undefined) |
+| E2I | [Your storage items are missing](#e2i-your-storage-items-are-missing) |
+| E3T | [Couldn't query for this tab](#e3t-couldnt-query-for-this-tab) |
+| E4S | [The content script couldn't load](#e4s-the-content-script-couldnt-load) |
+| E5P | [This is a protected page](#e5p-this-is-a-protected-page) |
+| E0X | [An exception was encountered](#e5x-an-exception-was-encountered) |
 
 ### E1C The chrome object is undefined
 This error indicates that the browser base object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
