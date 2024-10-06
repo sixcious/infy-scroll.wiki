@@ -12,7 +12,7 @@ Here are the following types of error codes with links to solutions on how to fi
 | E4S | The content script couldn't load | [Solution](#e4s-the-content-script-couldnt-load) |
 | E5X | An exception was encountered | [Solution](#e5x-an-exception-was-encountered) |
 
-### E1C - The chrome object is undefined
+### E1C The chrome object is undefined
 This error indicates that the browser base object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 **Chrome**
@@ -30,7 +30,7 @@ This error indicates that the browser base object, `chrome`, is undefined, which
 2. Click **Infy Scroll** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
-### E2I - Your storage items are missing
+### E2I Your storage items are missing
 This error indicates that your storage data somehow got reset or corrupted and needs to be rebuilt. To fix storage or data issues, you can try reseting your data.
 
 The normal way to do this:
@@ -47,13 +47,13 @@ If the Options screen is blank or non-functional and you are unable to reset you
 
 As a last resort, you can try uninstalling and re-installing it again although this will clear all your data, including any saved data.
 
-### E3T - Couldn't query for this tab
+### E3T Couldn't query for this tab
 This error is unlikely to ever occur. The app needs to query the tab to see the URL you are currently on and if this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](#report-an-issue) if you see this error.
 
-### E4S - The content script couldn't load
+### E4S The content script couldn't load
 This error is the most common error you'll see. It occurs whenever you try invoking the toolbar icon on protected browser or extension pages, or even the new tab page, or any URL in which it doesn't have permission to work on. For example, this can also include pages like your browser's web stores (e.g. the Chrome Web Store or AMO).
 
-### E5X - An exception was encountered
+### E5X An exception was encountered
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](#report-an-issue).
 
 ### Report an issue
