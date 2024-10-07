@@ -188,8 +188,9 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | pageOverlay | Boolean | `true` `false` | Indicates whether to show the page overlay that shows the current page number
 | showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon inside the page divider, loading section, or overlay
 | showLoading | Boolean | `true` `false` | Indicates whether to show the infinity animation when loading a page
-| color | String | `"#555555"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
 | pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
+| color | String | `"#555555"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
+| cssGrid | String | `"modify"` | If the page element is a css grid, modifies the grid to allow the page divider to not break it
 
 #### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
@@ -200,12 +201,6 @@ Saves can also store any of the global Extra options. Important: These fields ar
 | resizeMediaEnabled | Boolean | `true` `false` | Resizes all media elements if they are bigger than the screen width
 | linksNewTabEnabled | Boolean | `true` `false` | Makes all links open in a new tab (starting only with page 2)
 | linksNewTabOneEnabled | Boolean | `true` `false` | Makes all links open in a new tab (starting with page 1)
+| scrollIframeEnabled | Boolean | `true` `false` | Scrolls the hidden AJAX Iframe or Element Iframe to allow media elements to lazy load
 | customEventsEnabled | Boolean | `true` `false` | Triggers custom events, allowing your custom scripts to listen for them
 | debugEnabled | Boolean | `true` `false` | Enables Debug Mode, allowing you to see a debug overlay and hidden iframes
-
-#### Other Keys
-Finally, saves can store the following keys that don't fit in anywhere else. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
-
-| Key | Type | Examples | Description
-| - | - | - | -
-| scrollIframeEnabled | Boolean | `true` `false` | Scrolls the hidden AJAX Iframe or Element Iframe to allow media elements to lazy load
