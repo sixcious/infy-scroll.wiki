@@ -5,7 +5,7 @@ If you're seeing this page, you might have run into an error with the app. Here 
 | Code | Error |
 | ---- | ----- |
 | E1C | [The chrome object is undefined](#e1c-the-chrome-object-is-undefined) |
-| E2I | [Your storage items are missing](#e2i-your-storage-items-are-missing) |
+| E2D | [Your data is missing](#e2d-your-data-is-missing) |
 | E3T | [Couldn't query for this tab](#e3t-couldnt-query-for-this-tab) |
 | E4S | [The content script couldn't load](#e4s-the-content-script-couldnt-load) |
 | E5P | [This is a protected page](#e5p-this-is-a-protected-page) |
@@ -29,24 +29,26 @@ This error indicates that the browser base object, `chrome`, is undefined, which
 2. Click **(App Name)** and then click the **Details** Tab
 3. Check `Run in Private Windows`
 
-### E2I Your storage items are missing
-This error indicates that your storage data somehow got cleared or corrupted and needs to be rebuilt.
+### E2D Your data is missing
+This error unfortunately indicates that your storage data somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
 
-To fix storage or data issues, you can try reseting your data.
+To fix this issue, you can try reseting your data back to the default values.
 
-To reset your data normally:
+**To reset your data normally:**
 1. Go to the Options Screen; if you notice a lot of empty or blank settings, you likely have missing or corrupt data
-2. If you are able to, click on the **DATA** section in the navigation menu
-3. Click the **Reset Data Button** and then click **YES** to reset your data
+2. An error dialog should open up
+3. Click the **Reset Data Button** in the error dialog to reset your data
 
-If the Options screen is blank or non-functional and you are unable to reset your data normally, try the alternative way:
+**If the Options screen is blank or non-functional and you are unable to reset your data normally, try the alternative way:**
 1. Go to the Options Screen and **Right Click > Inspect** anywhere to open up your browser's DevTools
 2. Click on **Console** tab
 3. In the Console, type and enter the following command: `Options.resetData();`
-4. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
-5. Infy Scroll Only: If you are relying on optional data like Databases, go to the DATABASES section and re-download them
 
-As a last resort, you can try uninstalling and re-installing it again although this will clear all your data, including any saved data.
+**After reseting your data:**
+1. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
+2. Infy Scroll Only: If you are relying on optional data like Databases, go to the DATABASES section and re-download them
+
+As a last resort, you can try uninstalling and re-installing it again.
 
 ### E3T Couldn't query for this tab
 This error is unlikely to ever occur. The app needs to query the tab to see the URL you are currently on and if this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
