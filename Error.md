@@ -12,7 +12,7 @@ If you're seeing this page, you might have run into an error with the app. Here 
 | E0X | [An exception was encountered](#e0x-an-exception-was-encountered) |
 
 ### E1C The chrome object is undefined
-This error indicates that the browser base object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
+This error indicates that the base browser object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 **Chrome**
 1. Navigate your browser to `chrome://extensions`
@@ -30,7 +30,7 @@ This error indicates that the browser base object, `chrome`, is undefined, which
 3. Check `Run in Private Windows`
 
 ### E2D Your data is missing
-This error unfortunately indicates that your storage data somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
+This error unfortunately indicates that your storage data/settings somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
 
 To fix this issue, you can try reseting your data back to the default values.
 
