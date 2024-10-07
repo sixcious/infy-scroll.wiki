@@ -35,7 +35,7 @@ This error unfortunately indicates that your storage data somehow got cleared or
 To fix this issue, you can try reseting your data back to the default values.
 
 **To reset your data normally:**
-1. Go to the Options Screen; if you notice a lot of empty or blank settings, you likely have missing or corrupt data
+1. Go to the Options Screen
 2. An error dialog should open up
 3. Click the **Reset Data Button** in the error dialog to reset your data
 
