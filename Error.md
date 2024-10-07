@@ -39,9 +39,9 @@ To fix this issue, you can try reseting your data back to the default values.
 2. An error dialog should open up
 3. Click the **Reset Data Button** in the error dialog to reset your data
 
-**If the Options screen is blank or non-functional and you are unable to reset your data normally, try the alternative way:**
+**If the Options Screen or Error Dialog is blank or non-functional, try the alternative way:**
 1. Go to the Options Screen and **Right Click > Inspect** anywhere to open up your browser's DevTools
-2. Click on **Console** tab
+2. Click on the **Console** tab
 3. In the Console, type and enter the following command: `Options.resetData();`
 
 **After reseting your data:**
