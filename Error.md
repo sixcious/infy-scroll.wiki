@@ -65,7 +65,7 @@ This can be caused by a variety of issues:
 If none of these solutions work, please [report an issue](Home#report-an-issue).
 
 ### E5P This is a protected page
-This error is the most common error you'll see. It occurs whenever you try invoking the toolbar icon on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. For example, this can also include pages like your browser's web stores (e.g. the Chrome Web Store or AMO). There isn't much that can be done in this situation because the browser itself is preventing it from working on the page. If you feel like the app should be working on the page, please feel free to [report an issue](Home#report-an-issue).
+This error is the most common error you'll see. It occurs whenever you try invoking the toolbar icon on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. For example, this can also include pages like your browser's web stores (e.g. the Chrome Web Store or AMO). Usually, there isn't much that can be done in this situation because the browser itself is preventing it from working on the page. If you feel like the app should be working on the page though, definitely feel free to [report an issue](Home#report-an-issue).
 
 ### E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
