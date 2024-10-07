@@ -36,8 +36,8 @@ To fix this issue, you can try reseting your data back to the default values.
 
 **To reset your data normally:**
 1. Go to the Options Screen
-2. An error dialog should open up
-3. Click the **Reset Data Button** in the error dialog to reset your data
+2. An Error Dialog should open up
+3. Click the **Reset Data Button** in the Error Dialog to reset your data
 
 **If the Options Screen or Error Dialog is blank or non-functional, try the alternative way:**
 1. Go to the Options Screen and **Right Click > Inspect** anywhere to open up your browser's DevTools
