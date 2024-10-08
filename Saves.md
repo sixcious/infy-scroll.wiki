@@ -189,7 +189,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon inside the page divider, loading section, or overlay
 | showLoading | Boolean | `true` `false` | Indicates whether to show the infinity animation when loading a page
 | pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
-| color | String | `"#555555"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
+| color | String | `"#55555F"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
 | cssGrid | String | `"modify"` | If the page element is a css grid, modifies the grid to allow the page divider to not break it
 
 #### Extra Options
