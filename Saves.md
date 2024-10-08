@@ -1,6 +1,6 @@
 Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
-<img src="https://github.com/user-attachments/assets/ef93c0a9-71ea-4201-b6bd-e393e6ebda09" height="100">
+<img src="https://github.com/user-attachments/assets/945f2938-8c71-46d1-b91a-b273e0c5fd7b" height="100">
 
 _Tip: Whenever you visit a Saved URL, you will always see a star icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
 
