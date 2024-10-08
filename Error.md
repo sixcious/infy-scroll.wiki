@@ -57,12 +57,12 @@ This error is unlikely to ever occur. The app needs to query the tab to see the 
 This error indicates the content script could not be injected on the page.
 
 This can be caused by a variety of issues:
-1. This usually means you just need to wait a few more seconds for this page to finish loading, as the content script isn't injected until the page is idle.
-2. In very rare situations, the browser may not have injected the content script correctly and you may just need to refresh this page again.
-3. The extension no longer has its \"Site Access\" set to \"On all sites\"; please check your Browser's Extension Settings Page (in Chrome: `chrome://extensions`) by clicking the **Manage Button**.
-3. You might have another extension that is interfering with it; please try disabling all your other extensions to see if the issue persists. Also, try disabling and re-enabling it.
-4. It might not have permission to work on this page (for example, protected browser pages).
-5. The data may be corrupted and may ou just need to reset the app's data (OPTIONS > DATA).
+- This usually means you just need to wait a few more seconds for this page to finish loading, as the content script isn't injected until the page is idle.
+- In very rare situations, the browser may not have injected the content script correctly and you may just need to refresh this page again.
+- The extension no longer has its \"Site Access\" set to \"On all sites\"; please check your Browser's Extension Settings Page (in Chrome: `chrome://extensions`) by clicking the **Manage Button**.
+- You might have another extension that is interfering with it; please try disabling all your other extensions to see if the issue persists.
+- It might not have permission to work on this page (for example, protected browser pages).
+- The data may be corrupted and you may just need to reset the app's data (OPTIONS > DATA).
 
 If none of these solutions work, please [report an issue](Home#report-an-issue).
 
@@ -72,5 +72,7 @@ This error is the most common error you'll see. It occurs whenever you try invok
 ### E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
 
-### Last resort solution
-As a last resort, you can try uninstalling and reinstalling it again, although this will clear and reset your entire data.
+### Last resort solutions
+As a last resort, you can try:
+- Disabling and re-enabling it.
+- Uninstalling and reinstalling it again, although this will clear and reset your entire data.
