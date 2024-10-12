@@ -12,7 +12,9 @@ If you're seeing this page, you might have run into an error with the app. Here 
 | E0X | [An exception was encountered](#e0x-an-exception-was-encountered) |
 
 ### E1C The chrome object is undefined
-This error indicates that the base browser object, `chrome`, is undefined, which is a severe/catastrophic error. If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
+This error indicates that the base browser object, `chrome`, is undefined, which is a severe/catastrophic error.
+
+If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 **Chrome**
 1. Navigate your browser to `chrome://extensions`
@@ -28,6 +30,8 @@ This error indicates that the base browser object, `chrome`, is undefined, which
 1. Navigate your browser to `about:addons`
 2. Click **(App Name)** and then click the **Details** Tab
 3. Check `Run in Private Windows`
+
+If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
 ### E2D Your data is missing
 This error unfortunately indicates that your storage data/settings somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
@@ -48,7 +52,7 @@ To fix this issue, you can try reseting your data back to the default values.
 1. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
 2. Infy Scroll Only: If you are relying on optional data like Databases, go to the DATABASES section and re-download them
 
-As a last resort, you can try uninstalling and re-installing it again.
+If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
 ### E3T Couldn't query for this tab
 This error is unlikely to ever occur. The app needs to query the tab to see the URL you are currently on and if this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
@@ -73,6 +77,7 @@ This error is the most common error you'll see. It occurs whenever you try invok
 This error indicates that the app ran into an exception at runtime. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
 
 ### Last resort solutions
-As a last resort, you can try:
-- Disabling and re-enabling it.
-- Uninstalling and reinstalling it again, although this will clear and reset your entire data.
+As a last resort, you can try the following:
+- Disable and re-enable it.
+- Uninstall and reinstall it again, although this will clear and reset your entire data.
+- And lastly, as always, please feel free to [report an issue](Home#report-an-issue).
