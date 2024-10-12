@@ -69,7 +69,6 @@ Infy uses the following locations to download the databases. If your databases a
 
 - https://cdn.jsdelivr.net (may redirect to jsdelivr.com)
 - https://cdn.statically.io (may redirect to statically.io)
-- https://github.io (may redirect to pages.github.com)
 - http://wedata.net
 
 ## Contributing
