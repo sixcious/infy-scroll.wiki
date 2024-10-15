@@ -1,7 +1,8 @@
-## Version 8 Eightfinity Edition
-<b>Released on 09/01/2024</b>
+## Version 8
+**Eightfinity Edition**  
+*Released on 09/01/2024*
 
-###### Major Changes
+**Major Changes**
 - Update to Manifest V3
 - New Version numbering system (0.8 > 8)
 - New Lit framework to integrate Web Components and allow for faster development
@@ -17,15 +18,17 @@
 - New Database Dialog in the UI Window when clicking on the database icon
 - Updating page filters/sort orders on Page 1 will now take effect for appended pages in AJAX Iframe, and Element Iframe append modes by adding `"clickListener": true` to a Save item and in AJAX Native (by appending the AJAX script as late possible)
 
-###### Minor Changes
+**Minor Changes**
 - New star icon for Saves and heart icon for Special
 - Replaced items.scrollBehavior option `auto` with `instant`
 - New `initDelay` property to delay initialization on some problematic websites that replace their content on page load
 - Fixed MDCSelect:change event from firing twice
 - JS paths now work on page 2 and up when the path is pointing to an element inside an iframe
 
-## Version 0.8 Eightfinity Edition
-<b>Released on 05/25/2023</b>
+## Version 0.8
+**Eightfinity Edition**  
+*Released on 05/25/2023*
+
 - New AJAX Append Mode [Iframe and Native] (Experimental)
 - New SPA support [Navigation API, Late Activation, Mirroring] (Experimental)
 - New Dark Mode Theme (Experimental)
@@ -110,8 +113,10 @@
 - Redid Gallery Screens to reflect latest changes (new append modes, UI, screenshots)
 - Rewritten for Manifest V3 (MV3)
 
-## Version 0.7 Seven Hearts Edition
-<b>Released on 02/14/2022</b>
+## Version 0.7
+**Seven Hearts Edition**  
+*Released on 02/14/2022*
+
 - New Feature: Element Picker Mode (UI Window > Eyedropper Button)
 - New Feature: Auto Detect Page Element (UI Window > Search Button)
 - Redesigned the UI with a custom-made Material Design collapsable drawer
@@ -140,8 +145,10 @@
 - Fixed autofocus and outline on anchors in mdc-dialogs when they open. This was caused by an injected stylesheet by the browser (e.g. Chrome). We override the focus in mdc-dialog anchors to not have an outline
 - Now executing custom scripts in every append mode (e.g. iframe is now included)
 
-## Version 0.6.0.6 Starry Night Edition (Remix)
-<b>Released on 03/30/2021</b>
+## Version 0.6.0.6
+**Starry Night Edition (Remix)**  
+*Released on 03/30/2021*
+
 - Improved Fix Lazy Loading algorithm and now have it on by default on all appended pages
 - Fixed false positive "ON" badge for Saved URLs. Save URLs will no longer "activate" Infy if the action or append mode do not validate (on certain actions/append modes). Previously we would always validate as long as the URL matched the Saved URL
 - Added support to fix URL links' protocol (http or https) and links' hostname (`www.` or no `www.`) relative to the location's properties, assuming all else are equal
@@ -153,8 +160,10 @@
 - Added support for the AutoPagerize Microformat .* Database URL (this is the fallback rule that relies on websites storing the pageElement and nextLink using autopagerize class names)
 - Added a new useXHR property to the instance. If Infy starts using XHR, it will now continue to use XHR on the website instead of always attempting to first use the `fetch` api (avoids two requests for each page)
 
-## Version 0.6 Starry Night Edition
-<b>Released on 03/19/2021</b>
+## Version 0.6
+**Starry Night Edition**  
+*Released on 03/19/2021*
+
 - Added a new Dynamic Settings option to allow for both use-cases depending on user preferences (sticky default settings, or dynamic defualt settings)
 - Added a new Lazy Load Media/Images setting inside Scripts and Styles
 - Added a new Hybrid Iframe mode inside Append Element mode
@@ -183,8 +192,10 @@
 - Removed custom hard-coded scripts for websites that can be fixed via the new Fix Lazy Load option or Append Scripts option
 - Auto: Now stopping the Auto Timer correctly when the user clicks Accept in the Popup but Auto isn't toggled on anymore. Also added commented out class version of AutoTimer
 
-## Version 0.5 Happy Holidays Edition
-<b>Released on 11/20/2020</b>
+## Version 0.5
+**Happy Holidays Edition**  
+*Released on 11/20/2020*
+
 - Consolidated Actions. Combined the Next and Prev actions together and the Increment and Decrement actions together
 - Now displaying the Database URL and Saved URL to the icon titles in the button controls when you hover over them
 - Added a way to turn off UI messages when the message appears in the Popup. Now shows OK and Don't show this again
@@ -201,8 +212,10 @@
 - Added a way for the instance to get the tabId in two places: When the background sets the badge or when the Popup is opened. This is needed so that 
 - Reworked some stats and formatting in the Debug Mode's overlay (line breaks)
 
-## Version 0.4 Halloween Edition
-<b>Released on 10/31/2020</b>
+## Version 0.4
+**Halloween Edition**  
+*Released on 10/31/2020*
+
 - Added new "Off" state with an `Off Button`; this replaces the "Clear" (X) Button, which only stopped the current instance on the page. The extension can now be (globally) permanently turned off by clicking Off. It will then never auto-activate again until you click the Accept button in the Window
 - Controls/Buttons: Changed the order of the buttons slightly (Down and Up are reversed so Down isn't next to the Turn Off button) and added titles to them so users know what they do
 - Replaced the "clear" action/shortcut with "off" and "stop". The name clear was a carryover from URLI's logic and doesn't make sense in Infy at all, when it really just means stop here
@@ -224,14 +237,16 @@
 - Added stats in the Debug Mode's Overlay (e.g. bottom, offset)
 
 ## Version 0.3
-<b>Released on 10/13/2020</b>
+*Released on 10/13/2020*
+
 - Replaced all Percentage metrics (Append Threshold, Button) with Pixels from the bottom. Pixels scale perfectly no matter how many pages are on the screen
 - Added two new properties: append scripts and append styles. These two options may help in fixing broken HTML or missing images on some websites (similar to Append Iframe mode)
 - Added Auto Slideshow Behavior setting (this is transient and not saved to storage; its default value is derived from the Scroll Behavior setting in Options)
 - Save URL Dialog: Added note that you must also click Accept to finalize saving the URL
 
 ## Version 0.2
-<b>Released on 9/10/2020</b>
+*Released on 9/10/2020*
+
 - Much better integration with AutoPagerize Database. You can now download the database instead of having to input it into a textfield
 - Added Database Blacklist and a new Database Whitelist. The list that you use depends on whether you have Auto-activate on all Database URLs checked or not. Note: The Blacklist was named "Database Exclusions" in previous versions
 - Database much more space-optimized. It was previously storing everything from the JSON response (including unnecessary data like example URLs); now it only stores the 3 or 4 required properties for each Database URL (url, nextLink, pageElement, insertBefore)
@@ -241,5 +256,6 @@
 - Added xhr() fallback to fetch
 
 ## Version 0.1
-<b>Released on 08/01/2020</b>
+*Released on 08/01/2020*
+
 - First release after 5 years of development (July 2015)
