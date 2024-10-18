@@ -55,7 +55,7 @@ To fix this issue, you can try reseting your data back to the default values.
 If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
 ### E3T Couldn't query for this tab
-This error is unlikely to ever occur. The app needs to query the tab to see the URL you are currently on and if this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
+This error is unlikely to ever occur. The app needs to query the browser for the current tab you are on in order to see the current URL. If this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
 
 ### E4S The content script couldn't load
 This error indicates the content script could not be injected on the page.
