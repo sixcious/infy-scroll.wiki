@@ -1,6 +1,8 @@
 **Sorry for the inconvenience.**
 
-If you're seeing this page, you might have run into an error with the app. Here are the following types of error codes with links to more details about them.
+If you're seeing this page, you might have run into an error with the app.
+
+Here is a list of the possible error codes you might see with links to more details about how to resolve them.
 
 | Code | Error |
 | ---- | ----- |
