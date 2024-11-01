@@ -107,13 +107,13 @@ Here's an example of a save:
 | id  | Number | `1` | The id of the save, sequenced in the order of creation
 | date | String | `"2022-12-22T16:09:42.920Z"` | The date the save was created or last updated (Optional)
 | action | String | `"next"` `"prev"` `"increment"`<br>`"click"` `"list"` | The action to perform
-| append | String | `"page"` `"iframe"` `"element"`<br>`"media"` `"none"` `"ajax"` | The append mode to use
+| append | String | `"page"` `"iframe"` `"element"`<br>`"media"` `"none"` `"ajax"` | The append mode to use [Infy Scroll Only]
 | url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The URL to activate on; either a pattern, regular expression (regex), or exact url
 | type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Optional, defaults to regex if omitted)
 | name | String | `"My Save"` | The name or title of the save (Optional)
 | comment | String | `"My comment."` | A comment or note about the save (Optional)
-| spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
-| spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
+| spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional) [Infy Scroll Only]
+| spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional) [Infy Scroll Only]
 
 #### Next Link Action
 Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
@@ -131,7 +131,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | - | -
 | clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementPosition | Number | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional)
+| clickElementPosition | Number | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional) (Infy Scroll Only)
 
 #### Increment URL Action
 
