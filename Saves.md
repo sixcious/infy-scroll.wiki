@@ -1,4 +1,6 @@
-Saving URLs lets you save your custom infinite-scroll settings for any of your favorite websites. Infy will remember the settings you saved and auto-activate using those settings. Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
+Saving URLs lets you save your own custom settings for any of your favorite websites. The app will remember the settings you saved and will auto-activate itself using those settings.
+
+Infy Scroll Only: Saved URLs will always have higher priority over Database URLs, so you can also use this feature to override a Database URL's settings.
 
 <img src="https://github.com/user-attachments/assets/945f2938-8c71-46d1-b91a-b273e0c5fd7b" height="100">
 
@@ -10,7 +12,7 @@ You can add new saves from two different places:
 2. Options Screen
 
 #### Adding Saves from the Popup UI Window
-1. Click the Toolbar Icon to bring up the Popup UI Window and adjust the Action and Append Mode settings to your preference
+1. Click the Toolbar Icon to bring up the Popup UI Window and adjust the settings to your preference
 2. Click the Star Button in the top-right corner to bring up the Save Dialog and enter a URL Pattern, then click the `YES` Button (the Star Button should now be filled in)
 3. Click the `ACCEPT` Button at the bottom to finalize the save
 
@@ -18,7 +20,7 @@ _Note that you must click `YES` in the Save Dialog and then `ACCEPT` before clos
 
 #### Adding Saves from the Options Screen
 1. Go to the Options Screen by right clicking the toolbar icon (Chrome/Edge) or by clicking the GEAR Icon in the Popup UI Window and click `SAVES`
-2. Click the `ADD SAVE` Button to bring up the Add Save Dialog and adjust the Action and Append mode settings to your preference
+2. Click the `ADD SAVE` Button to bring up the Add Save Dialog and adjust the settings to your preference
 3. Click the `SAVE` Button in the dialog when finished
 
 #### Saved URLs Should Always Be Unique
@@ -28,10 +30,12 @@ Most users won't need to worry about this, but if you are going to be saving mul
 In the Options Screen's `SAVES` section, if you have at least one save, you will see an `ENABLE SAVES` Switch in the top-left part of the screen. If you wish, you can disable saves by turning this switch off. When you want to enable your saves again, you can come back to this screen and turn the switch on. You can use this option to disable your saves temporarily (without having to delete them) if you need to test something.
 
 ## Syncing Saves
-To keep your data as private as possible, Infy only stores your saves locally on your device. If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
+To keep your data as private as possible, the app only stores your saves locally on your device.
+
+Infy Scroll Only: If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
 
 ## Save Types
-For convenience, you can choose between three types of Saves:
+There are three types of saves you can choose from, based on how they match against the URL:
 1. `Pattern`
 2. `Regular Expression`
 3. `Exact`
@@ -68,15 +72,15 @@ Here are some notes explaining the regex:
 4. Finally we then used the dot in `.*` as a regex special character (not escaped) so we can use the `.` to mean "any character" followed by the `*` (0 or more "any characters")
 
 ##### Regular Expression Practice
-Regular Expressions can be some complex stuff! If you need help practicing regular expressions, the following website is very helpful: [https://regex101.com](https://regex101.com).
+Regular Expressions can be quite complex. If you need help practicing regular expressions, the following website is very helpful: [https://regex101.com](https://regex101.com).
 
 Here are two important things to keep in mind when using it:
 
 1. Make sure you set the `Flavor` to `ECMAScript (JavaScript)`
-2. Normally, you also need to escape the forward slash `/` character with a `\` (i.e. `https?:\/\/`, but you don't have to escape those forward slash characters in Infy Scroll because Infy uses the [RegExp Constructor](https://javascript.info/regexp-escaping#new-regexp) instead of the [Literal / Slash](https://javascript.info/regexp-escaping#a-slash) method to compile your regular expressions, which doesn't require this character to be escaped
+2. Normally, you also need to escape the forward slash `/` character with a `\` (i.e. `https?:\/\/`, but you don't have to escape those forward slash characters in the app because it uses the [RegExp Constructor](https://javascript.info/regexp-escaping#new-regexp) instead of the [Literal / Slash](https://javascript.info/regexp-escaping#a-slash) method to compile your regular expressions, which doesn't require this character to be escaped
 
 #### Exact
-This is the least commonly used option and is only used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, Infy will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and Infy pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and Infy will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
+This is used to match an exact URL (single URL) or, more commonly, when using the `Increment URL` action and when you manually changed the selection in the URL to increment. In the latter case, the app will actually remember the URL as a "pattern" and ignore the selection you selected, so it will match against multiple URLs. For example, say you wanted to save a URL like `https://www.example.com/page1/section1` and the app pre-selected the second `1`, but you wanted to increment the first `1` instead. You can paste in the URL exactly like this, and the app will know that it should auto-activate on any URL that is like `https://www.example.com/page?/section1` where the `?` can be any number.
 
 ## Save Format
 Saves are stored as an array `[]` of objects `{}` in JSON format.
