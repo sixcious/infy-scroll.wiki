@@ -4,24 +4,24 @@ Infy Scroll Only: You can also quickly enable an AUTO appending session by using
 
 ## Auto Settings
 
-#### Times
+**Times**  
 `Times` is the number of times you want to perform the action. In the case of Infy Scroll, this means the number of pages you want to append.
 
-#### Seconds
+**Seconds**  
 `Seconds` refers to how long it will wait on the page before performing the action again. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere around `5` is a good starting point for most websites to avoid getting IP banned.
 
-#### Slideshow
+**Slideshow**  
 You can also enable the `Auto Slideshow` checkbox and scroll down to each page automatically and repeat from the top.
 
 Infy Scroll Only: If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
 
-#### Show Times Left
+**Show Times Left**  
 If `Show times left` is checked, the toolbar icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
 
-#### Show Button
+**Show Button**  
 If you want to have an Auto Pause/Resume Button appear on the page, check this option.
 
-#### Unlocked Auto Settings
+**Unlocked Auto Settings**  
 It's possible to set the Times to a higher value than the maximum or the Seconds to a lower value than the minimum, but you must have Special Mode enabled (Heart Button).
 
 ## Pausing/Resuming Auto
