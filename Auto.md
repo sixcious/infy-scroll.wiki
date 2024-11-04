@@ -11,9 +11,9 @@ Infy Scroll Only: You can also quickly enable an AUTO appending session by using
 `Seconds` refers to how long it will wait on the page before performing the action again. You usually want to increase the seconds in order to not overburden a website's server. Setting the seconds to somewhere around `5` is a good starting point for most websites to avoid getting IP banned.
 
 **Slideshow**  
-You can also enable the `Auto Slideshow` checkbox and scroll down to each page automatically and repeat from the top.
+You can also enable the `Auto Slideshow` checkbox to have it repeat the Auto session when times reaches 0 and start over again continually.
 
-Infy Scroll Only: If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
+Infy Scroll Only: This will slide down to each page and repeat again from the top. If you want the scrolling effect to be smooth (instead of instant), you can check the `Smooth scroll` checkbox.
 
 **Show Times Left**  
 If `Show times left` is checked, the toolbar icon badge will show you the `Times` remaining; otherwise it will just display `AUTO`.
