@@ -44,9 +44,9 @@ You can stop Auto by:
 
 The Auto settings you set (for example, the AUTO Switch itself being on and `Times` and `Seconds` values) will be saved and will be set up again for you the next time you open the UI Window. However, for your protection, the app will never auto-activate with AUTO turned on by default the next time you visit a URL; you must manually open the UI Window and click the ACCEPT Button to re-enable AUTO.
 
-## Tab Inactivity - Not Auto Appending Pages (Infy Scroll Only)
+## Auto Tab Inactivity
 
-Recent versions of Chromium browsers (Chrome and Edge) and Firefox have started to require that the tab be focused for chained timers to continue to work in the background as scheduled. Basically, starting around Chromium 111 (released in 2023), after only 1 minute after the tab has lost focus, the Auto content script will now be throttled and only run once per minute until you bring the tab back in focus. This "tab inactivity grace period" has existed for a while, but only used to be 5 minutes in prior versions. If you wish to preven this from happening, I would recommend opening another window with the tab focused and in view while you browse in the other window.
+Recent versions of Chromium browsers (Chrome and Edge) and Firefox have started to require that the tab be focused for chained timers to continue to work in the background as scheduled. Basically, after only 1 minute after the tab has lost focus, the Auto timer will now be throttled and only run once per minute until you bring the tab back in focus. This "tab inactivity grace period" has existed for a while, but only used to be 5 minutes in prior versions. If you wish to preven this from happening, I would recommend opening another window with the tab focused and in view while you browse in the other window.
 
 | Chromium Version | Tab Inactivity Grace Period 
 | - | - 
