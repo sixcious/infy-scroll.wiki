@@ -46,7 +46,7 @@ The Auto settings you set (for example, the AUTO Switch itself being on and `Tim
 
 ## Auto Tab Inactivity
 
-Recent versions of Chromium browsers (Chrome and Edge) and Firefox have started to require that the tab be focused for chained timers to continue to work in the background as scheduled. Basically, after only 1 minute after the tab has lost focus, the Auto timer will now be throttled and only run once per minute until you bring the tab back in focus. This "tab inactivity grace period" has existed for a while, but only used to be 5 minutes in prior versions. If you wish to preven this from happening, it's recommended to try opening another window with the tab focused and in view while you browse in the other window.
+Recent versions of Chromium browsers (Chrome and Edge) and Firefox have started to require that the tab be focused for chained timers to continue to work in the background as scheduled. Basically, after only 1 minute after the tab has lost focus, the Auto timer will now be throttled and only run once per minute until you bring the tab back in focus. This "tab inactivity grace period" has existed for a while, but only used to be 5 minutes in prior versions. If you wish to prevent this from happening, it's recommended to try opening another window with the tab focused and in view while you browse in the other window.
 
 | Chromium Version | Tab Inactivity Grace Period 
 | - | - 
