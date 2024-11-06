@@ -13,7 +13,7 @@ Here is a list of the possible error codes you might see with links to more deta
 | E5P | [This is a protected page](#e5p-this-is-a-protected-page) |
 | E0X | [An exception was encountered](#e0x-an-exception-was-encountered) |
 
-### E1C The chrome object is undefined
+## E1C The chrome object is undefined
 This error indicates that the base browser object, `chrome`, is undefined, which is a severe/catastrophic error.
 
 If chrome is undefined, you may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
@@ -35,7 +35,7 @@ If chrome is undefined, you may have tried installing it in a private or incogni
 
 If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
-### E2D Your data is missing
+## E2D Your data is missing
 This error unfortunately indicates that your storage data/settings somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
 
 To fix this issue, you can try reseting your data back to the default values.
@@ -56,10 +56,10 @@ To fix this issue, you can try reseting your data back to the default values.
 
 If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
-### E3T Couldn't query for this tab
+## E3T Couldn't query for this tab
 This error is unlikely to occur. The app needs to query the browser for the current tab you are on in order to see the current URL. If this fails, this error will be displayed. There is no solution for fixing this so please [report an issue](Home#report-an-issue) if you see this error.
 
-### E4S The content script couldn't load
+## E4S The content script couldn't load
 This error indicates the content script could not be injected on the page.
 
 This can be caused by a variety of issues:
@@ -72,13 +72,13 @@ This can be caused by a variety of issues:
 
 If none of these solutions work, please [report an issue](Home#report-an-issue).
 
-### E5P This is a protected page
+## E5P This is a protected page
 This error is the most common error you'll see. It occurs whenever you try invoking the app on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. Usually, there isn't much that can be done in this situation because the browser itself is preventing the app from working on the page. If you feel like it should be working on the page, please feel free to [report an issue](Home#report-an-issue).
 
-### E0X An exception was encountered
+## E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. You should be able to see the reason for the exception displayed. One possible reason might be that you tried invoking the app on a protected page, like your browser's web store (e.g. the Chrome Web Store or AMO). Sometimes, it may also be due to a bug in the app. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
 
-### Last resort solutions
+## Last resort solutions
 As a last resort, you can try the following:
 - Disable and re-enable it.
 - Uninstall and reinstall it again, although this will clear and reset your entire data.
