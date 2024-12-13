@@ -5,7 +5,7 @@ While Infy was designed to work with as many websites as possible, some sites us
 - Forms
 - Sites that require Puppeteering
 
-Important: All of these strategies presented here require you to use the new [AJAX Append Mode](https://github.com/sixcious/infy-scroll/wiki/AJAX).
+Important: All of these strategies presented here require you to use the Click Element action and the new [AJAX Append Mode](https://github.com/sixcious/infy-scroll/wiki/AJAX).
 
 ## AJAX Sites and SPAs (Single-page Applications)
 This is the most common type you'll want to understand. Some sites are _not_ designed to be viewed as multiple pages, but rather as [AJAX Websites](https://developer.mozilla.org/docs/Glossary/AJAX) or [Single-page Applications (SPAs)](https://developer.mozilla.org/docs/Glossary/SPA). These sites typically don't feature links, so it makes it difficult to append pages for them.
