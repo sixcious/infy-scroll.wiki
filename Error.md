@@ -73,7 +73,7 @@ This can be caused by a variety of issues:
 If none of these solutions work, please [report an issue](Home#report-an-issue).
 
 ## E5P This is a protected page
-This error is the most common error you'll see. It occurs whenever you try invoking the app on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. Usually, there isn't much that can be done in this situation because the browser itself is preventing the app from working on the page. If you feel like it should be working on the page, please feel free to [report an issue](Home#report-an-issue).
+This error is the most common error you'll see. It occurs whenever you try invoking the app on protected browser pages, extension pages, error pages, the new tab page, or any URL in which it doesn't have permission to work on. This also includes missing file pages, which are considered to be protected error pages by your browser. Usually, there isn't much that can be done in this situation because the browser itself is preventing the app from working on the page. However, if you feel like it should be working on the page, please feel free to [report an issue](Home#report-an-issue).
 
 ## E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. You should be able to see the reason for the exception displayed. One possible reason might be that you tried invoking the app on a protected page, like your browser's web store (e.g. the Chrome Web Store or AMO). Sometimes, it may also be due to a bug in the app. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
