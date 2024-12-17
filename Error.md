@@ -38,7 +38,7 @@ If this doesn't work, please feel free to [report an issue](Home#report-an-issue
 ## E2D Your data is missing
 This error unfortunately indicates that your storage data/settings somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
 
-To fix this issue, you can try reseting your data back to the default values.
+To fix this issue, you can try reseting your data back to the default values using the below methods. ElemPick Only: Because ElemPick doesn't have an Options Screen, if you're using ElemPick, please [uninstall and reinstall it](#last-resort-solutions).
 
 **To reset your data normally:**
 1. Go to the Options Screen
@@ -53,9 +53,6 @@ To fix this issue, you can try reseting your data back to the default values.
 **After reseting your data:**
 1. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
 2. Infy Scroll Only: If you are relying on optional data like Databases, go to the DATABASES section and re-download them
-
-**ElemPick Only**  
-Because the app doesn't have an Options Screen, if you're using ElemPick, please [uninstall and reinstall it](#last-resort-solutions).
 
 If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
