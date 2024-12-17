@@ -54,6 +54,9 @@ To fix this issue, you can try reseting your data back to the default values.
 1. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
 2. Infy Scroll Only: If you are relying on optional data like Databases, go to the DATABASES section and re-download them
 
+**ElemPick Only**
+Because the app doesn't have an Options Screen, if you're using ElemPick, please [uninstall and reinstall it](#last-resort-solutions).
+
 If this doesn't work, please feel free to [report an issue](Home#report-an-issue).
 
 ## E3T Couldn't query for this tab
