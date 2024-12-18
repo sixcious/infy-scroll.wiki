@@ -1,3 +1,15 @@
+## Version 8.1
+**Eightfinity Edition**  
+*Released on 12/18/2024*
+
+- New Pattern Auto Detect Algorithm
+- New Prevent Duplicate Content Option
+- New Scroll Overlay Corner Option
+- New Auto Pause Button Option
+- New Special Internal Shortcuts
+- New Extra and Custom Style Options
+- Improved UI Window Flow
+
 ## Version 8
 **Eightfinity Edition**  
 *Released on 09/01/2024*
