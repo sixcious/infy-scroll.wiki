@@ -1,6 +1,6 @@
 By far, the most common problem you'll run across is when image thumbnails or video previews aren't loading in the appended pages. You may also not see anything (a blank or empty page). This will usually only happen when the Append Mode is either  `Page` or  `Element`.
 
-There's three ways to deal with this problem (frome easiest to hardest):
+There's three ways to deal with this problem (from easiest to hardest):
 1. Use the Iframe or Element Iframe Append Modes (Recommended)
 2. Fix Lazy Loading
 3. Custom Scripts and Styles
