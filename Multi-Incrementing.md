@@ -52,5 +52,8 @@ This will perform a compounded increment, such that it starts from `1/1/1`, and 
     2/3/1 2/3/2 2/3/3 2/3/4
 
 
+#### Multi-Range Memory Warning
+If you use very high multi-ranges (in the tens of thousands), you might run into risk of getting an `Out of Memory` exception in your browser. This is dependent on how long the URL strings are and your system's total available memory, so a hard-coded limit is not enforced in the app (to give you flexibility). To give you an idea, on an 8GB RAM device, about ~30,000 URLs was tested to be a safe total number of average-length URLs to use. Remember that to count the total number of URLs, you need to multiply each range, so for example `https://www.example.com/[1-5]/[1-20]/[1-100]` would be 5 * 20 * 100 = 10,000 URLs, which should be a safe amount for most devices to handle. It's recommended to not exceed 1,000-10,000 for any single range to keep the total within reasonable limits.
+
 ## Multi + Auto
 You can use Multi Incrementing with AUTO as well. It will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
