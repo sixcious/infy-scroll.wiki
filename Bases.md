@@ -9,8 +9,6 @@ Bases are the "types" of numbers we can increment. Think of them like different 
 - Base 62 - 0-9 A-Z a-z Similar to Hexatrigesimal except it also contains lowercase alphabet as well
 - Base 64 - Similar to Base 62 except additional characters are added like +/ Extremely popular, Hashing, Cryptography
 
-For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
-
 ## Custom Bases
 Change the `Base Type` to `Custom Base` and instantly define a custom alphabet to increment.
 The alphabet can contain special characters, including !@#$%^&*()_+=-.
