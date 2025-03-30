@@ -72,16 +72,30 @@ Infy uses the following locations to download the databases. If your databases a
 - http://wedata.net
 
 ## Contributing
-If you'd like to add a new URL to the databases (or update one that is no longer working), you can contribute to them on the Wedata.net website.
+Thanks so much for considering to contribute. You can contribute to the databases in two ways:
+1. GitHub
+2. Wedata.net
+
+#### Contributing via GitHub (Coming Soon)
+You can contribute your saves or database changes to the InfyScroll database by forking the database repository and then submitting a Pull Request (PR) with your change. 
+
+1. First, make sure you have a GitHub account and that you're logged into it
+2. Visit the [database](.) repository (Coming Soon)
+3. Click the "Create Fork" Button
+4. Make your changes to the InfyScroll database by adding, editing, or deleting a database item. To avoid complex history adjustments, changes to the AutoPagerize Database will not be accepted.
+5. When finished, submit your Pull Request (PR). If everything looks right, your changes then will be approved and merged. Please note that approval is a manual process and may take some time, so please be patient.
+
+#### Contributing via Wedata
+You can contribute to the Databases by visiting the Wedata.net website.
+
+Important: You may not be able to access parts of the Wedata.net website, as it may be currently experiencing several server errors. Please note that I do not own or operate this website. Issues with the Wedata website can be addressed [here](https://github.com/wedata/AutoPagerize) or [here](https://github.com/swdyh/autopagerize). Thank you.
 
 The Databases are located at:
 - http://wedata.net/databases/AutoPagerize/items
 - http://wedata.net/databases/InfyScroll/items
 
-Important: The AutoPagerize (AP) Database is currently only compatible with the `Next Link` action and `Element` append mode (not including Element Iframe) and only uses XPath and Regular Expressions. An AP database item typically only uses three keys: `url`, `nextLink`, `pageElement`, (and, optionally, `insertBefore`). Consider contributing to the AP Database when your settings are compatible with it so that it benefits other apps that use it. Otherwise, you can contribute items to the InfyScroll (IS) Database (especially if they use Infy Scroll-specific settings like Click Element and AJAX).
+The AutoPagerize (AP) Database is currently only compatible with the `Next Link` action and `Element` append mode (not including Element Iframe) and only uses XPath and Regular Expressions. An AP database item typically only uses three keys: `url`, `nextLink`, `pageElement`, (and, optionally, `insertBefore`). Consider contributing to the AP Database when your settings are compatible with it so that it benefits other apps that use it. Otherwise, you can contribute items to the InfyScroll (IS) Database (especially if they use Infy Scroll-specific settings like Click Element and AJAX).
 
-#### Registering
+###### Registering
 The Login API that Wedata uses is OpenID, which is unfortunately slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. Although not intended for this purpose, the provider I last used and recommend is this one:
 https://openid.dbcls.jp/
-
-If you know a little XPath and would like to help out, I hope you'll consider contributing!
