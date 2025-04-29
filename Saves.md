@@ -195,6 +195,7 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
 | color | String | `"#55555F"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
 | cssGrid | String | `"modify"` | If the page element is a css grid, modifies the grid to allow the page divider to not break it
+| style | String | `"body { color: rebeccapurple !important; } " | The custom CSS styles to inject on the page
 
 #### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
