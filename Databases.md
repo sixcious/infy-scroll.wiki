@@ -76,14 +76,14 @@ Thanks so much for considering to contribute. You can contribute to the database
 1. GitHub
 2. Wedata.net
 
-#### Contributing via GitHub (Coming Soon)
+#### Contributing via GitHub
 You can contribute your saves or database changes to the InfyScroll database by forking the database repository and then submitting a Pull Request (PR) with your change. 
 
-1. First, make sure you have a GitHub account and that you're logged into it
-2. Visit the [database](.) repository (Coming Soon)
-3. Click the "Create Fork" Button
-4. Make your changes to the InfyScroll database by adding, editing, or deleting a database item. To avoid complex history adjustments, changes to the AutoPagerize Database will not be accepted.
-5. When finished, submit your Pull Request (PR). If everything looks right, your changes then will be approved and merged. Please note that approval is a manual process and may take some time, so please be patient.
+1. First, make sure you have a GitHub account and that you're logged into it. If you don't have an account, you can [sign up here](https://github.com/signup)
+2. Visit the [cdnize database repository](https://github.com/cdnize/cdnize.github.io)
+3. Fork the repository by clicking the Fork Dropdown in the top-right and then click the Create Fork Button
+4. Make your changes to the `InfyScroll/items_all.json` file by adding, editing, or deleting a database item. If it's a new entry, please add it at the top/beginning. To avoid complex history adjustments, changes to the AutoPagerize Database can't be accepted. (If you need to edit or update an exisiting AP database item, you can create a new entry for it in the InfyScroll Database.)
+5. When finished, submit your Pull Request (PR). If everything looks right, your changes then will be approved and merged. Please note that approval is a manual process and may take a little time and that the CDNs will take about 24 hours to update. Thank you in advance for contributing 💜 
 
 #### Contributing via Wedata
 You can contribute to the Databases by visiting the Wedata.net website.
