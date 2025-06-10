@@ -44,12 +44,12 @@ Some sites have a next link that doesn't point to a normal URL, but rather a `ja
 ###### Example Code
 Example 1
 ````
-<a href="javascript:navigateToNextURL('foo', 2);">Next</a>
+<a href="javascript:navigateToNextURL('page', 2);">Next</a>
 ````
 
 Example 2
 ````
-<a href="#" onclick="self.location='/foo/2'; return false;">Next</a>
+<a href="#" onclick="self.location='/page/2'; return false;">Next</a>
 ````
 
 ###### Strategy
@@ -64,7 +64,7 @@ https://www.startpage.com
 ###### Example Code
 ````
 <form method="post" action="/search">
-  <input type="hidden" name="query" value="foo">
+  <input type="hidden" name="query" value="hello">
   <input type="hidden" name="page" value="2">
   <button type="submit">Next</button>
 </form>
