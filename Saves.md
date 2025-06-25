@@ -176,8 +176,8 @@ Saves can contain select keys from the Scripts and Styles dialog.
 | duplicatePrevent | String | `"page"` `"element"` | The Prevent Duplicate option to prevent duplicate full pages or individual elements
 | duplicateElement | String | `"body > *"`<br>`"//body/*"` | The Duplicate Element Path (Selector or XPath) (Optional, only needed if it is different than the Page Element Path when `duplicatePrevent` is `element`)
 | lazyLoad | String | `"manual"` | The lazy loading algorithm to employ, either "auto" or "manual" (Defaults to the global extra option when not set)
-| lazyLoadDestination | String | `"src"` | The lazy load destination attribute, usually "src"
-| lazyLoadSource | String | `"data-src"` | The lazy load source attribute, usually a data-* attribute like data-src
+| lazyLoadSource | String | `"data-src"` | The lazy load source attribute that contains the media's URL source, usually a data-* attribute like "data-src"
+| lazyLoadDestination | String | `"src"` | The lazy load destination attribute that should be modified with the source, usually "src"
 | mirrorPage | String | `"import"` `"puppet"` | SPA option used if mirroring the page (Only applies when using the AJAX append mode)
 | puppet | String | `"await page.click(\"#popup-button\");\nawait page.click(\"#accordian > .items\");"` | The Puppeteer-like script to execute to bring the AJAX Iframe to the same state as the current page on the screen (Only applies when mirrorPage is puppet)
 | spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
