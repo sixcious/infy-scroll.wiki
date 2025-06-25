@@ -112,8 +112,6 @@ Here's an example of a save:
 | type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Optional, defaults to regex if omitted)
 | name | String | `"My Save"` | The name or title of the save (Optional)
 | comment | String | `"My comment."` | A comment or note about the save (Optional)
-| spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional) [Infy Scroll Only]
-| spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional) [Infy Scroll Only]
 
 #### Next Link Action
 Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
@@ -175,6 +173,22 @@ The native AJAX append mode is extremely experimental and has several unlisted k
 | removeElement | String | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Native Append Mode (Optional)
 | disableScrollElement | String | `"//*"` | The Disable Scroll Element Path; the elements to disable scrolling for in the AJAX Native Append Mode (Optional)
 
+#### Scripts and Styles
+Saves can contain select keys from the Scripts and Styles dialog.
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| style | String | `"body { color: rebeccapurple !important; }"` | The custom CSS styles to inject on the page
+| duplicatePrevent | String | `"page"` `"element"` | The Prevent Duplicate option to prevent duplicate full pages or individual elements
+| duplicateElement | String | `"body > *"`<br>`"//body/*"` | The Duplicate Element Path (Selector or XPath) (Optional, only needed if it is different than the Page Element Path when `duplicatePrevent` is `element`)
+| lazyLoad | String | `"manual"` | The lazy loading algorithm to employ, either "auto" or "manual" (Defaults to the global extra option when not set)
+| lazyLoadDestination | String | `"src"` | The lazy load destination attribute, usually "src"
+| lazyLoadSource | String | `"data-src"` | The lazy load source attribute, usually a data-* attribute like data-src
+| mirrorPage | String | `"import"` `"puppet"` | SPA option used if mirroring the page (Only applies when using the AJAX append mode)
+| puppet | String | `"await page.click(\"#popup-button\");\nawait page.click(\"#accordian > .items\");"` | The Puppeteer-like script to execute to bring the AJAX Iframe to the same state as the current page on the screen (Only applies when mirrorPage is puppet)
+| spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
+| spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
+
 #### Scroll Options
 Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
 
@@ -193,9 +207,6 @@ Saves can store any of the global infinite scroll options as well. Important: Th
 | showIcon | Boolean | `true` `false` | Indicates whether to show the SVG infinity icon inside the page divider, loading section, or overlay
 | showLoading | Boolean | `true` `false` | Indicates whether to show the infinity animation when loading a page
 | pageLimit | Number | `5` | The maximum number of pages that are allowed on the screen
-| color | String | `"#55555F"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
-| cssGrid | String | `"modify"` | If the page element is a css grid, modifies the grid to allow the page divider to not break it
-| style | String | `"body { color: rebeccapurple !important; }"` | The custom CSS styles to inject on the page
 
 #### Extra Options
 Saves can also store any of the global Extra options. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
@@ -209,3 +220,11 @@ Saves can also store any of the global Extra options. Important: These fields ar
 | scrollIframeEnabled | Boolean | `true` `false` | Scrolls the hidden AJAX Iframe or Element Iframe to allow media elements to lazy load
 | customEventsEnabled | Boolean | `true` `false` | Triggers custom events, allowing your custom scripts to listen for them
 | debugEnabled | Boolean | `true` `false` | Enables Debug Mode, allowing you to see a debug overlay and hidden iframes
+
+#### Miscellaneous Options
+These keys are not found under any other section in the app. Important: These fields may be updated or removed in the future.
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| color | String | `"#55555F"` | The hex color of Infy-specific appended items, such as the page divider and infinity icon
+| cssGrid | String | `"modify"` | If the page element is a css grid, modifies the grid to allow the page divider to not break it
