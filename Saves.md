@@ -164,14 +164,8 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | insertBefore | String | `"//divider"` | The Insert Before Path (Selector or XPath) (Optional)
 | mediaType | String | `"image"` `"video"` `"audio"` | The type of media to append in the Media append mode
 | ajaxMode | String | `"iframe"` `"native"` | The AJAX mode to use when using the AJAX append mode (Optional, defaults to `"iframe"` if omitted)
-
-#### AJAX Native Append Mode
-The native AJAX append mode is extremely experimental and has several unlisted keys not found in the UI. Note that this append mode will be significantly changed in the future and these keys may be changed or removed.
-
-| Key | Type | Examples | Description
-| - | - | - | -
-| removeElement | String | `"ul > .ghostnodes"` | The Remove Element Path; the elements to remove in the AJAX Native Append Mode (Optional)
-| disableScrollElement | String | `"//*"` | The Disable Scroll Element Path; the elements to disable scrolling for in the AJAX Native Append Mode (Optional)
+| removeElement | String | `"ul > .ghost-nodes"` | The Remove Element Path; the elements to remove before appending the next page, or the ghost/placeholder nodes to remove when using the AJAX Native Append Mode (Optional, Experimental)
+| disableScrollElement | String | `"//*"` | The Disable Scroll Element Path; the elements to disable scrolling for in the AJAX Native Append Mode (Optional, Experimental)
 
 #### Scripts and Styles
 Saves can contain select keys from the Scripts and Styles dialog.
