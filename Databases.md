@@ -88,7 +88,7 @@ You can contribute your saves or database changes to the InfyScroll database by 
 #### Contributing via Wedata
 You can contribute to the Databases by visiting the Wedata.net website.
 
-Important: You may not be able to access parts of the Wedata.net website, as it may be currently experiencing several server errors. Please note that I do not own or operate this website. Issues with the Wedata website can be addressed [here](https://github.com/wedata/AutoPagerize) or [here](https://github.com/swdyh/autopagerize). Thank you.
+Important: You may not be able to access parts of the Wedata.net website, as it may be currently experiencing several server errors. Please note that I do not own or operate this website, but you can try reporting any issues [here](https://github.com/wedata/AutoPagerize) or [here](https://github.com/swdyh/autopagerize). 
 
 The Databases are located at:
 - http://wedata.net/databases/AutoPagerize/items
