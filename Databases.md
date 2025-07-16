@@ -73,8 +73,38 @@ Infy uses the following locations to download the databases. If your databases a
 
 ## Contributing
 Thanks so much for considering to contribute. You can contribute to the databases in two ways:
-1. GitHub (Coming soon)
+1. Google Forms (Recommended)
 2. Wedata.net
+
+#### Contributing via Google Forms (Recommended)
+
+Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header) and paste in your database item in JSON format.
+
+Here's an example template to use:
+
+##### Database Item Example
+
+````json
+{
+  "name": "Name of Website",
+  "resource_url": "",
+  "database_resource_url": "",
+  "created_by": "Your Username or Alias",
+  "created_at": "2025-08-01T00:00:00+00:00",
+  "updated_at": "2025-08-01T00:00:00+00:00",
+  "data": {
+    "action": "click",
+    "append": "ajax",
+    "clickElement": "//a[@id='next-button']",
+    "pageElement": "//div[@class='page-elements']",
+    "url": "^https?://example\\.com",
+    "exampleUrl": "https://example.com/search?q=infinity",
+    "comment": "A comment, if needed to add in any notes (Optional)"
+  }
+}
+````
+##### Database Item Example Notes
+Enter the name of the website. `resource_url` and `database_resource_url` can be left empty. Enter your username or alias for the `created_by` key to credit you by (do not enter your real name). Then update the `created_at` and `updated_at` dates with the date. Finally, fill in your action and append mode settings and the url in the `data` section. A `comment` is optional.
 
 #### Contributing via Wedata
 You can contribute to the Databases by visiting the Wedata.net website.
