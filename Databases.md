@@ -78,7 +78,7 @@ Thanks so much for considering to contribute. You can contribute to the database
 
 #### Contributing via Google Forms (Recommended)
 
-Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header) and paste in your database item in JSON format.
+Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header) and enter your database item in JSON format.
 
 Here's an example template to use:
 
