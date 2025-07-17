@@ -65,11 +65,10 @@ When targeting generic database URLs in your Blacklist/Whitelist, you'll want to
 Infy lets you specify how often it should auto-update the database, from 1-7 Days. It's recommended to keep this at 1 or 2 days, as websites can change their settings at any time. You can set it to 0 to disable auto-updating.
 
 ## Database Download Locations
-Infy uses the following locations to download the databases. If your databases appear to be empty, please check to make sure you can access the following locations. It may be that your ISP has blocked access to them, or even your browser (for example, Firefox is now blocking requests to non `https` URLs, such as wedata).
+Infy uses the following locations to download the databases. If your databases appear to be empty, please check to make sure you can access the following locations. It may be that your ISP has blocked access to them, or even your browser (for example, Firefox is now blocking requests to non `https` URLs).
 
 - https://cdn.jsdelivr.net (may redirect to jsdelivr.com)
 - https://cdn.statically.io (may redirect to statically.io)
-- http://wedata.net
 
 ## Contributing
 Thanks so much for considering to contribute. You can contribute to the databases in two ways:
@@ -78,9 +77,8 @@ Thanks so much for considering to contribute. You can contribute to the database
 
 #### Contributing via Google Forms (Recommended)
 
-Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header) and enter your database item in JSON format.
-
-You can also copy/paste your Saved Items in JSON format from the Options Screen. Here's an example:
+- Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header)
+- Enter your database item in JSON format. You can copy/paste one of your Saves from the Options Screen. Here's an example:
 
 ##### Database Item Example
 
@@ -99,15 +97,14 @@ You can also copy/paste your Saved Items in JSON format from the Options Screen.
 ````
 
 #### Contributing via Wedata
-You can contribute to the Databases by visiting the Wedata.net website.
+You can contribute to the AP Database by visiting the Wedata.net website.
 
 Important: You may not be able to access parts of the Wedata.net website, as it may be currently experiencing several server errors. Please note that I do not own or operate this website, but you can try reporting any issues [here](https://github.com/wedata/AutoPagerize) or [here](https://github.com/swdyh/autopagerize). 
 
-The Databases are located at:
+The AP Database is located at:
 - http://wedata.net/databases/AutoPagerize/items
-- http://wedata.net/databases/InfyScroll/items
 
-The AutoPagerize (AP) Database is currently only compatible with the `Next Link` action and `Element` append mode (not including Element Iframe) and only uses XPath and Regular Expressions. An AP database item typically only uses three keys: `url`, `nextLink`, `pageElement`, (and, optionally, `insertBefore`). Consider contributing to the AP Database when your settings are compatible with it so that it benefits other apps that use it. Otherwise, you can contribute items to the InfyScroll (IS) Database (especially if they use Infy Scroll-specific settings like Click Element and AJAX).
+The AutoPagerize (AP) Database is currently only compatible with the `Next Link` action and `Element` append mode (not including Element Iframe) and only uses XPath and Regular Expressions. An AP database item typically only uses three keys: `url`, `nextLink`, `pageElement`, (and, optionally, `insertBefore`). Consider contributing to the AP Database when your settings are compatible with it so that it benefits other apps that use it.
 
 ###### Registering
 The Login API that Wedata uses is OpenID, which is unfortunately slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. Although not intended for this purpose, the provider I last used and recommend is this one:
