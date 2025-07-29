@@ -71,11 +71,7 @@ Infy uses the following locations to download the databases. If your databases a
 - https://cdn.statically.io (may redirect to statically.io)
 
 ## Contributing
-Thanks so much for considering to contribute. You can contribute to the databases in two ways:
-1. Google Forms (Recommended)
-2. Wedata.net
-
-#### Contributing via Google Forms (Recommended)
+Here's how you can contribute to the database:
 
 - Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header)
 - Enter your database item in JSON format. You can copy/paste one of your Saves from the Options Screen. Here's an example:
@@ -96,16 +92,4 @@ Thanks so much for considering to contribute. You can contribute to the database
 }
 ````
 
-#### Contributing via Wedata
-You can contribute to the AP Database by visiting the Wedata.net website.
-
-Important: You may not be able to access parts of the Wedata.net website, as it may be currently experiencing several server errors. Please note that I do not own or operate this website, but you can try reporting any issues [here](https://github.com/wedata/AutoPagerize) or [here](https://github.com/swdyh/autopagerize). 
-
-The AP Database is located at:
-- http://wedata.net/databases/AutoPagerize/items
-
-The AutoPagerize (AP) Database is currently only compatible with the `Next Link` action and `Element` append mode (not including Element Iframe) and only uses XPath and Regular Expressions. An AP database item typically only uses three keys: `url`, `nextLink`, `pageElement`, (and, optionally, `insertBefore`). Consider contributing to the AP Database when your settings are compatible with it so that it benefits other apps that use it.
-
-###### Registering
-The Login API that Wedata uses is OpenID, which is unfortunately slowly being phased out. However, there are still a couple of OpenID providers available that you can use to create an account. Although not intended for this purpose, the provider I last used and recommend is this one:
-https://openid.dbcls.jp/
+Thanks so much for considering to contribute.
