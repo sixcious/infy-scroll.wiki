@@ -80,14 +80,12 @@ Here's how you can contribute to the database:
 
 ````json
 {
+  "name": "Website Name",
   "action": "click",
   "append": "ajax",
-  "date": "2025-08-01T00:00:00.000Z",
-  "id": 1,
-  "name": "Name of Website",
   "clickElement": "//a[@id='next-button']",
   "pageElement": "//div[@class='page-elements']",
-  "url": "^https?://example\\.com",
+  "url": "^https://example\\.com",
   "comment": "A comment, if needed to add in any notes (Optional)"
 }
 ````
