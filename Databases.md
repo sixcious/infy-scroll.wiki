@@ -71,15 +71,16 @@ Infy uses the following locations to download the databases. If your databases a
 - https://cdn.statically.io (may redirect to statically.io)
 
 ## Contributing
-Here's how you can contribute to the database:
+You'll soon be able to contribute to the Infy Scroll database. Here's how you can contribute to the database:
 
-- Visit the [Infy Scroll Database Contribution Google Forms Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=header)
+- Visit the Infy Scroll Database Contribution Page (Coming Soon)
 - Enter your database item in JSON format. You can copy/paste one of your Saves from the Options Screen. Here's an example:
 
 ##### Database Item Example
 
 ````json
 {
+  "created_by": "<Your username or alias>",
   "name": "Website Name",
   "action": "click",
   "append": "ajax",
