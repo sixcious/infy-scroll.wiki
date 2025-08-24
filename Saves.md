@@ -121,7 +121,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | nextLink | String | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
 | nextLinkType | String | `"selector"`<br>`"xpath"` | The Next Link Path's type (Optional, as the path type will be auto detected if this is omitted)
 | nextLinkProperty | Array | `["href"]` | The property (can be a single property or multiple nested ones) of the next link element that contains the link (Optional, defaults to `["href"]`) [May be removed in the future]
-| nextLinkAutodetect | String | `"keyword"`<br>`"pattern"` | The Next Link Autodetect algorithm to use, if applicable (keyword or pattern)
+| nextLinkAutodetect | String | `"keyword"`<br>`"pattern"` | The Next Link Autodetect algorithm to use, if not using a path (keyword or pattern)
 | nextLinkKeyword | Boolean<br>String | `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be a Boolean (e.g. `true`) to indicate to use the globally defined keywords or a String to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to `false`)
 
 #### Click Element Action
@@ -130,7 +130,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | - | -
 | clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
 | clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
-| clickElementAutodetect | String | `"keyword"`<br>`"pattern"` | The Click Element Autodetect algorithm to use, if applicable (keyword or pattern)
+| clickElementAutodetect | String | `"keyword"`<br>`"pattern"` | The Click Element Autodetect algorithm to use, if not using a path (keyword or pattern)
 | clickElementPosition | Number | `1000` | If the Click Element is to be detected manually, this is the number of pixels from the bottom of the page to the element's position (Optional) (Infy Scroll Only)
 
 #### Increment URL Action
