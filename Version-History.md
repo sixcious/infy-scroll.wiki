@@ -1,5 +1,4 @@
 ## Version 8.1
-**Eightfinity Edition**  
 *Released on 12/18/2024*
 
 - New Pattern Auto Detect Algorithm
@@ -10,11 +9,9 @@
 - New Extra and Custom Style Options
 - Improved UI Window Flow
 
-## Version 8
-**Eightfinity Edition**  
+## Version 8.0
 *Released on 09/01/2024*
 
-**Major Changes**
 - Update to Manifest V3
 - New Version numbering system (0.8 > 8)
 - New Lit framework to integrate Web Components and allow for faster development
@@ -29,8 +26,6 @@
 - New Generic URL Blacklist option for a more stable experience
 - New Database Dialog in the UI Window when clicking on the database icon
 - Updating page filters/sort orders on Page 1 will now take effect for appended pages in AJAX Iframe, and Element Iframe append modes by adding `"clickListener": true` to a Save item and in AJAX Native (by appending the AJAX script as late possible)
-
-**Minor Changes**
 - New star icon for Saves and heart icon for Special
 - Replaced items.scrollBehavior option `auto` with `instant`
 - New `initDelay` property to delay initialization on some problematic websites that replace their content on page load
