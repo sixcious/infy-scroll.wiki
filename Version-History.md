@@ -1,3 +1,14 @@
+## Version 9
+*Released on 09/05/2025*
+
+- XF — An innovative feature that improves compatibility
+- You can now contribute your saves to the database (optional)
+- The Click Element Auto Detect option is now unlocked for you
+- New Auto Notification option
+- New Page Skip scroll option to skip checking large pages
+- The Element Picker now persists highlighting an element
+- Optimized and reduced the number of page checks by ~50%
+
 ## Version 8.1
 *Released on 12/18/2024*
 
