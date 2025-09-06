@@ -70,14 +70,5 @@ Infy uses the following locations to download the databases. If your databases a
 - https://cdn.jsdelivr.net (may redirect to jsdelivr.com)
 - https://cdn.statically.io (may redirect to statically.io)
 
-## Contributing
-You can convert your saves into database items inside Infy Scroll and then contribute them if you wish.
-
-The following websites let you contribute to the database:
-
-- [Database Contribution Page](https://docs.google.com/forms/d/e/1FAIpQLSc_DxuY4eQHKs0-NJg04d48mNrGz1RtVAVzST8ZTcvkyRbw1A/viewform?usp=dialog) (Google Forms)
-- Wedata.net (Currently unavailable)
-
-Important: Infy Scroll does not collect or transmit your data. These are external websites, so make sure you view their privacy policies and determine if you can trust them before you submit your items.
-
-Thank you so much for contributing! 💜 
+## Contributing to the Databases
+You can contribute to the databases and help other users. To find out how to contribute to the databases, please see the [Contribute](https://github.com/sixcious/infy-scroll/wiki/Contribute) page.
