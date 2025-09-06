@@ -71,4 +71,4 @@ Infy uses the following locations to download the databases. If your databases a
 - https://cdn.statically.io (may redirect to statically.io)
 
 ## Contributing to the Databases
-You can contribute to the databases and help other users. To find out how to contribute to the databases, please see the [Contribute](https://github.com/sixcious/infy-scroll/wiki/Contribute) page.
+You can contribute to the databases and help other users. To find out how to contribute to the databases, please see the [Contributing](https://github.com/sixcious/infy-scroll/wiki/Contributing) page.
