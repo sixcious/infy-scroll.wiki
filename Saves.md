@@ -159,6 +159,7 @@ Note: Prev Link properties are the same as next link, just replace "next" with "
 | - | - | - | -
 | iframePageOne | Boolean | `true` `false` | Indicates whether to load page 1 in an iframe in the Iframe append mode
 | iframeResize | Boolean | `true` `false` | Indicates whether to use the iframe resizer library or not to resize the iframes in the Iframe append mode
+| iframeSandbox | String | `"*disallow-top-navigation*"` | The sandbox tokens to apply to iframes appended by Infy; the most common use-case is to disallow top navigation. A list of all tokens can be found on MDN
 | iframeDelay | Number | `1000` `0`| The delay in ms to await after loading the AJAX Iframe initially; for example, a delay may be useful on some sites if the click element cannot be clicked immediately upon loading the iframe
 | pageElement | String | `"body > *"`<br>`"//body/*"` | The Page Element Path (Selector or XPath)
 | pageElementIframe | String | `"trim"` `"import"` | The Page Element Iframe append mode to use, if selected (Optional)
@@ -184,6 +185,7 @@ Saves can contain select keys from the Scripts and Styles dialog.
 | puppet | String | `"await page.click(\"#popup-button\");\nawait page.click(\"#accordian > .items\");"` | The Puppeteer-like script to execute to bring the AJAX Iframe to the same state as the current page on the screen (Only applies when mirrorPage is puppet)
 | spa | String | `"^https://www\\.example\\.com"` | If this is an SPA, the URL pattern to match as a regular expression; usually the origin/domain of the site (Optional)
 | spaf | String | `"^https://www\\.example\\.com"` | Like spa, but specifically only if the browser is Firefox, due to Firefox not supporting the Navigation API (Optional)
+| xf | Boolean | `true` `false` | Indicates whether XF is enabled or not. Important: This is a sensitive setting and should only be enabled when needed, as a last resort
 
 #### Scroll Options
 Saves can store any of the global infinite scroll options as well. Important: These fields are intentionally not exposed in the UI because they may be updated or removed in the future.
