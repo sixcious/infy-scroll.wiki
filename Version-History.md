@@ -36,7 +36,7 @@
 - New Auto append shortcut command (Appends 10 pages automatically)
 - New Generic URL Blacklist option for a more stable experience
 - New Database Dialog in the UI Window when clicking on the database icon
-- Updating page filters/sort orders on Page 1 will now take effect for appended pages in AJAX Iframe, and Element Iframe append modes by adding `"clickListener": true` to a Save item and in AJAX Native (by appending the AJAX script as late possible)
+- Updating page filters/sort orders on Page 1 will now take effect for appended pages in AJAX Iframe, and Element Iframe append modes by adding `"clickListener": true` to a Save item and in AJAX Native (by appending the AJAX script as late as possible)
 - New star icon for Saves and heart icon for Special
 - Replaced items.scrollBehavior option `auto` with `instant`
 - New `initDelay` property to delay initialization on some problematic websites that replace their content on page load
