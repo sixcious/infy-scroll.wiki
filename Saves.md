@@ -32,7 +32,7 @@ In the Options Screen's `SAVES` section, if you have at least one save, you will
 ## Syncing Saves
 To keep your data as private as possible, the app only stores your saves locally on your device.
 
-Infy Scroll Only: If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing to either the AP or IS Database](https://github.com/sixcious/infy-scroll/wiki/Databases#contributing).
+Infy Scroll Only: If you prefer to sync them online and don't mind sharing them publicly, please consider [contributing your save to the Database](https://github.com/sixcious/infy-scroll/wiki/Contributing).
 
 ## Save Types
 There are three types of saves you can choose from, based on how they match against the URL:
