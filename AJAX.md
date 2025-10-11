@@ -2,7 +2,8 @@ AJAX is Infy's most complex append mode and it comes in two very different versi
 
 Before reading this section, it's really recommended to first read and understand the following sections:
 - [How to tell you're on an AJAX site](https://github.com/sixcious/infy-scroll/wiki/Complex-Websites#ajax-sites-and-spas-single-page-applications) - You'll definitely want to know if you're on an AJAX site (or SPA) to begin with
-- [Append Element Mode](https://github.com/sixcious/infy-scroll/wiki/Append-Modes/#element) - AJAX uses the same concept of there being a "Page Element"
+- [Click Element Action](https://github.com/sixcious/infy-scroll/wiki/Actions#click-element) - AJAX is only compatible with the Click Element action
+- [Element Append Mode](https://github.com/sixcious/infy-scroll/wiki/Append-Modes/#element) - AJAX uses the same concept of there being a "Page Element"
 - [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths) - You'll need to construct the correct paths to the Click Element and Page Element necessary for AJAX
 
 There's (at least) three different ways to handle AJAX sites:
