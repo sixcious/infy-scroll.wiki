@@ -14,7 +14,7 @@ When you click on the toolbar icon, the UI Window will open, and if Infy has alr
 
 <img src="https://github.com/user-attachments/assets/af94e36a-c1ab-494c-9b16-ab1cc9dac449" height="100">
 
-You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID (which allows you to identify it in the Options screen). If it's a database icon, you can also click on it to open a new tab that takes you to the original database website where you can see all its details in full view. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
+You can hover over the icon and see more information, such as the URL pattern, and if it's a save, its numerical ID (which allows you to identify it in the Options screen). If it's a database icon, you can also click on it to open a dialog that lets you see the complete database item in JSON format. Also note that if it's a Database URL, you'll always see a Blacklist/Whitelist button next to the Power button, allowing you to blacklist/whitelist it in one click.
 
 If the UI Window opens in the full Setup view (or if you click the Pencil Icon), a message will appear at the bottom telling you what type of URL (Save or Database) it found and is prepared to activate itself on.
 
