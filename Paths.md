@@ -66,9 +66,9 @@ This path selects a `span`'s next sibling, an `a` element. Selecting the next si
 - XPath: `//span[@class='current']/following-sibling::a`
 
 #### Last Sibling
-Consider a situation where you have a series of `a` elements in a paginated list that have no unique attribute designating the next link other than the next link always being the last element in the subtree. This can be achieved by using XPath's `last()` function or CSS Selector's `:last-child` or `:last-of-type` pseudo classes:
-- XPath: `//div[@class='pagination-list']/a[last()]`
+Consider a situation where you have a series of `a` elements in a paginated list that have no unique attribute designating the next link other than the next link always being the last element in the subtree. This can be achieved by using CSS Selector's `:last-child` or `:last-of-type` pseudo classes or  XPath's `last()` function:
 - Selector: `div.pagination-list > a:last-child`
+- XPath: `//div[@class='pagination-list']/a[last()]`
 
 #### Parent that contains a specific child
 This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element.
