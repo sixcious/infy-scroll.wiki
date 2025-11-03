@@ -39,16 +39,17 @@ This isn't important to understand for beginners, but you will notice that the X
 
 #### ID
 This path selects an `a` (anchor) element with the id of `foo`:
-- Selector: `a#foo`
-- XPath: `//a[@id='foo']` or `id('foo')`
+- Selector: `a#foo` or `a[id='foo']`
+- XPath: `id('foo')` or `//a[@id='foo']`
 
 #### Class
 This path selects an `a` element with the class name of `foo`:
-- Selector: `a.foo`
+- Selector: `a.foo` or `a[class='foo']`
 - XPath: `//a[@class='foo']`
 
-#### Attribute Contains (XPath Only)
+#### Attribute Contains
 This path selects an `a` element that contains the class `foo` (amongst other class names). Note that you could replace `class` with a different attribute or property.
+- Selector: a[class*='foo']
 - XPath: `//a[contains(@class, 'foo')]`
 
 #### Text Equals (XPath Only)
@@ -109,18 +110,19 @@ This is the opposite of the above and selects a parent `li` that doesn't contain
 - XPath: `//li[not(.//a[@class='current-page'])]`
 
 #### Element A, but not B
-This is not common, but you may run into a situation where you want to append certain elements, but not others (say, an ad or a repetitive element like a footer that is part of the Page Element Path). For example, consider a situation where you want to append the following `content` div, but only the divs inside of it that don't have the class `ad`:
+This is not common, but you may run into a situation where you want to target specific elements, but not others (say, an ad or a repetitive element like a footer). For example, consider a situation where you want to target the `div` elements inside the following `section`, but only the `div`s that don't have the class `ad`:
 
 ````html
-<div id="content">
+<section id="section">
   <div class="ad"></div>
   <div>...</div>
   <div>...</div>
   <div>...</div>
-</div>
+</section>
 ````
 
-With XPath, you can do this using the `not()` function. Here's an example:
+With both Selector and XPath, you can do this using the `not()` function. Here's an example:
+- Selector: #content > *:not(.ad)
 - XPath: `//id('content')/*[not(self::div[contains(@class, 'ad')])]`
 
 ## XPath and Multiple Matches
