@@ -69,8 +69,8 @@ Consider a situation where you have a series of `a` elements in a paginated list
 - XPath: `//div[@class='pagination-list']/a[last()]`
 - Selector: `div.pagination-list > a:last-child`
 
-#### Parent that contains a specific child (XPath Only)
-This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this.
+#### Parent that contains a specific child
+This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element.
 
 For example, consider a list of paginated links like `1 2 3 4`. This is a list (`ul`), with each list item (`li`) containing the link (`a`). The HTML looks like this:
 
@@ -91,17 +91,21 @@ For example, consider a list of paginated links like `1 2 3 4`. This is a list (
 </ul>
 ````
 
-We want to target the `li` parent that has the `a` child with the class `current-page`. In this case, that would be the first `li` (Page 1). To do this, we can write our XPath like so:
+We want to target the `li` parent that has the `a` child with the class `current-page`. In this case, that would be the first `li` (Page 1). To do this, we can write our path like so:
+- Selector: `li:has(> a.current-page)`
 - XPath: `//li[./a[@class='current-page']]`
 
 Taking this a step further, to make this more useful, let's say we want to write a path that goes to the next `li`'s `a`, so that it targets the next page. In other words, if the current page is Page 1, then it will give us Page 2. This can be done like so:
+- Selector: `li:has(> a.current-page) + li > a`
 - XPath: `//li[./a[@class='current-page']]/following-sibling::li[1]/a`
 
-Finally, what if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? Simply add two backslashes before the `a` instead of one like so:
+Finally, what if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? If Selector, omit the `>` and if XPath, simply add two backslashes before the `a` instead of one like so:
+- Selector: `li:has(a.current-page)`
 - XPath: `//li[.//a[@class='current-page']]`
 
-#### Parent that doesn't contain a specific child (XPath Only)
+#### Parent that doesn't contain a specific child
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
+- Selector: `li:not(:has(a.current-page))`
 - XPath: `//li[not(.//a[@class='current-page'])]`
 
 #### Element A, but not B
