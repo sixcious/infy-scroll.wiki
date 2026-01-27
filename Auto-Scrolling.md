@@ -6,7 +6,7 @@ If you want to auto-scroll a web page, perform the following steps:
 
 Infy Scroll is designed behind the concept of 1) performing an action, like clicking an element on the page, and 2) appending something, like page elements. If you don't need Infy to perform an action or append anything while auto-scrolling the page, you can do the following (note that this is all explained in the Auto-scroll checkbox tooltip):
 
-1. For the action, select `Click Element` with an empty `Click Element Path` (it might technically be better to select a path to a valid element like `body` or `head`)
+1. For the action, select `Click Element` with an empty `Click Element Path`
 2. For the append mode, select `None`
 
 Unless you need it, you should make sure that the AUTO toggle in the bottom-left corner is *not* toggled on.
