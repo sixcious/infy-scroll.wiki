@@ -13,7 +13,7 @@ First, make sure you have Custom Events enabled by going into Infy's `Options` >
 
 `Trigger custom events so that external custom scripts can be enabled`
 
-Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use. For example, here's a userscript from Greasy Fork that helps with lazily loaded images: [AutoPagerize LazyLoad Assistant](https://greasyfork.org/en/scripts/416710-autopagerize-lazyload-assistant).
+Infy supports the three custom events that the original AutoPagerize uses, and for backwards compatibility, the event names are the exact same in case there's a userscript that you want to use. You can find userscripts from sites like [Greasy Fork](https://greasyfork.org); just make make sure they are safe before installing them.
 
 Supported Events:
 1. AutoPagerize_DOMNodeInserted
