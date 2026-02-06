@@ -1,4 +1,4 @@
-If you're new or need help on getting it to work on a specific page, try out these tips and best practices.
+If you're new or need help on getting it to work on a specific page, try out these tips and strategies.
 
 First, while you're on the page, click the toolbar icon to open the UI Window. Then try the strategies below.
 
