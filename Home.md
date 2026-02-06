@@ -1,7 +1,7 @@
 Welcome to the Infy Scroll Help Guide!
 
 ### Getting Started
-1. View [Tips](Tips) and some recommended strategies you can try to make Infy work on a site
+1. View [Tips](Tips) and strategies you can try to make Infy work on a site
 2. Setup the [Databases](https://github.com/sixcious/infy-scroll/wiki/Databases) and choose your preferred activation mode
 3. Learn how to [Save URLs](https://github.com/sixcious/infy-scroll/wiki/Saves)
 4. Learn about [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths)
