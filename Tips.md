@@ -4,7 +4,7 @@ First, while you're on the page, click the toolbar icon to open the UI Window. T
 
 ## Strategy 1
 1. Try the `Next Link` Action. For the `Link Auto Detect` setting, try both the `Keyword` and `Pattern` options, one at a time, and examine the URL that shows up in the `Next Link` text field; if it looks right, then that's most likely the right action and you can move on to setting the append mode.
-2. Try the `Page` Append Mode to append the full page and then click ACCEPT and see if it works. If it seems to be working and appending pages, but the next page isn't working right or is missing information or images, change to the `Iframe` Append Mode and click ACCEPT and see if that works. If either option works and you want to refine it further, you can try changing the append mode to `Element` (or `Element Iframe`) to make it only append a smaller part of the page.
+2. Try the `Page` Append Mode to append the full page and then click ACCEPT and see if it works. If it seems to be working and appending pages, but the next page is blank or missing images, change to the `Iframe` Append Mode and click ACCEPT and see if that works. If either option works and you want to refine it further, you can try changing the append mode to `Element` (or `Element Iframe`) to make it only append a smaller part of the page.
 
 If Strategy 1 doesn't work, refresh the page so you can try Strategy 2 below on a blank slate.
 
