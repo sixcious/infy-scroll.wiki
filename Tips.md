@@ -9,8 +9,8 @@ First, while you're on the page, click the toolbar icon to open the UI Window. T
 If Strategy 1 doesn't work, refresh the page so you can try Strategy 2 below on a blank slate.
 
 ## Strategy 2
-1. Try the `Click Element` Action. For the `Click Auto Detect` setting, try both the `Keyword` and `Pattern` options, one at a time, and examine the HTML that shows up in the `Click Element` text field; if it looks right, then that's most likely the right action and move on to setting the append mode.
-2. Try the `AJAX` Append Mode and set the `AJAX Mode` to `Iframe` and click ACCEPT and see if that works. If it's not working and all you want it to do is click an element (like a "Load More" Button rather than a "Next" Button), then try the `None` Append Mode instead and click ACCEPT to see if it works.
+1. Try the `Click Element` Action. For the `Click Auto Detect` setting, try both the `Keyword` and `Pattern` options, one at a time, and examine the HTML that shows up in the `Click Element` text field; if it looks right, then that's most likely the right action and you can move on to setting the append mode.
+2. Try the `AJAX` Append Mode and set the `AJAX Mode` to `Iframe` and click ACCEPT and see if that works. (Do *not* try the `Native` option as that is designed for advanced usage.) If it's not working and all you want it to do is click an element (like a "Load More" Button rather than a "Next" Button), then try the `None` Append Mode instead and click ACCEPT to see if it works.
 
 ## If It Works
 If it works, re-open the UI Window and click the Star Button to save a URL pattern it will activate on so that it will remember the settings the next time you visit.
