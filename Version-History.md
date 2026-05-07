@@ -1,3 +1,17 @@
+## Version 10
+*Released on 05/01/2026*
+
+- New Auto Settings Feature (Options > UI) (No AI)
+- New Page Divider/Overlay options (Options > Page)
+- New Page Element Auto Detect Fallback Feature
+- New Extra Settings Dialog (replaces the Scripts Dialog)
+- New USW Feature to further enhance site compatibility
+- New Infix Feature to increment URLs without a starting number
+- Improved Algorithms with scoring and smarter heuristics
+- If you'd like to, you can now support me (Options > Support)
+- A new (but just as friendly) Infy
+- And so many more changes and improvements
+
 ## Version 9
 *Released on 09/05/2025*
 
