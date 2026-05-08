@@ -1,4 +1,6 @@
-If Auto Settings didn't pick the right settings, there's a few easy things you can try to make it work on the site.
+If Auto Settings didn't pick the right settings, there's a few easy strategies you can try to make it work on the site.
+
+(Note: If you wish to disable Auto Settings, you uncheck the Options > UI > Auto Settings checkbox.)
 
 ## Strategy 1 - Next Link Action (Simple Sites)
 1. Try the `Next Link` Action. For the `Link Auto Detect` setting, try both the `Keyword` and `Pagination` options, one at a time, and examine the URL that shows up in the `Next Link` text field; if it looks right, then that's most likely the right action and you can move on to setting the append mode.
