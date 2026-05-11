@@ -16,4 +16,4 @@ If Strategy 1 doesn't work, refresh the page so you can try Strategy 2 below on 
 If it works, re-open the UI Window and click the Star Button to save a URL pattern it will activate on so that it will remember the settings the next time you visit.
 
 ## If It Doesn't Work
-If that still doesn't work, then the website is most likely very complex and you'll need to create a path to the next link or click element manually or by using the [Element Picker](Element Picker). Please see the [Actions](Actions) section for more in-depth details and strategies to try or get [help](Home) by asking a question.
+If that still doesn't work, then the website is most likely very complex and you'll need to create a path to the next link or click element manually or by using the [Element Picker](Element-Picker). Please see the [Actions](Actions) section for more in-depth details and strategies to try or get [help](Home) by asking a question.
