@@ -11,5 +11,3 @@ Welcome to the Infy Scroll Help Guide!
 
 ### Report an Issue
 Is something not working right or do you have a question or feature request? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/infy-scroll/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
-
-Thanks for using Infy. 💜 
