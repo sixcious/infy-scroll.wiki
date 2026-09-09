@@ -49,7 +49,7 @@ That said, you can always override this and have it always fall back on Keywords
 ## Click Element
 If the website you're dealing with doesn't have a next link or incrementable URL, this will be your next-best option. There's two use-cases for using this Action:
 
-1. Some websites have an annoying `Load More Button`, and the app can click that button for you.
+1. Some websites have a `Load More Button`, and the app can click that button for you.
 2. The website is an AJAX site and you will need it to click a `Next` button.
 
 You'll need to provide the path for the click element the same way you did for finding the next link.
